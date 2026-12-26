@@ -63,13 +63,13 @@ test('spoken clues with a called vote that the majority accepts', async ({ page,
   await expect(cat.page.getByRole('heading', { name: 'Discuss!' })).toBeVisible();
 });
 
-test('live vote counter moves on once everyone taps', async ({ page, browser }, testInfo) => {
+test('live vote counter counts all players and moves on at a majority', async ({ page, browser }, testInfo) => {
   const seats = await room(browser, testInfo, page);
   await openSettings(page);
   await pick(page, 'Minimum turn time', 'Off');
   await pick(page, 'Turn time limit', 'Off');
   await pick(page, 'Early vote', 'Live counter');
-  await pick(page, 'Early vote threshold', 'Everyone');
+  await pick(page, 'Early vote threshold', 'Majority');
   await closeSettings(page);
   await page.getByRole('button', { name: /Start game/ }).click();
   await readCards(seats);
@@ -90,10 +90,12 @@ test('live vote counter moves on once everyone taps', async ({ page, browser }, 
       await page.waitForTimeout(150);
     }
   }
-  for (const s of seats.slice(0, 2)) await s.page.getByRole('button', { name: /Vote now\?/ }).click();
-  await expect(page.getByRole('button', { name: /ready to vote/ })).toContainText('2/3');
+  const [ann, ben, cat] = seats as [Seat, Seat, Seat];
+  await ann.page.getByRole('button', { name: /Vote now\?/ }).click();
+  await expect(cat.page.getByRole('button', { name: /Vote now\?/ })).toContainText('1/3');
+  await expect(cat.page.getByText('Voting starts at 2 of 3')).toBeVisible();
   await expect(page.getByRole('heading', { name: 'Discuss!' })).toBeHidden();
-  await (seats[2] as Seat).page.getByRole('button', { name: /Vote now\?/ }).click();
+  await ben.page.getByRole('button', { name: /Vote now\?/ }).click();
   await expect(page.getByRole('heading', { name: 'Discuss!' })).toBeVisible();
 });
 

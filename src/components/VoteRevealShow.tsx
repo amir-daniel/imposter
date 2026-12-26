@@ -85,7 +85,7 @@ export function VoteRevealShow({ record, startedAt, players, ejectedRole, big, w
             className="flex w-full flex-col items-center gap-4"
           >
             <h2 className={`font-display font-bold ${big ? 'text-6xl' : 'text-3xl'}`}>
-              {record.open ? 'The group has decidedâ€¦' : 'The votes are inâ€¦'}
+              {record.open ? 'The group has decided…' : 'The votes are in…'}
             </h2>
             {!record.open && (
               <div className={`grid w-full gap-3 ${big ? 'grid-cols-3 lg:grid-cols-4' : 'grid-cols-2 sm:grid-cols-3'}`}>
@@ -94,7 +94,7 @@ export function VoteRevealShow({ record, startedAt, players, ejectedRole, big, w
                   const n = tally.get(t) ?? 0;
                   return (
                     <motion.div key={t} layout className="panel flex items-center gap-3 p-3">
-                      {t === NONE_VOTE ? <Emoji char="ðŸ™…" size={avatar} /> : p ? <Avatar player={p} size={avatar} /> : null}
+                      {t === NONE_VOTE ? <Emoji char="🙅" size={avatar} /> : p ? <Avatar player={p} size={avatar} /> : null}
                       <div className="min-w-0 flex-1 text-left">
                         <div className={`truncate font-semibold ${big ? 'text-2xl' : ''}`}>{t === NONE_VOTE ? 'No imposter' : p?.name}</div>
                         <div className="flex flex-wrap gap-0.5">
@@ -108,7 +108,7 @@ export function VoteRevealShow({ record, startedAt, players, ejectedRole, big, w
                                 animate={{ scale: 1, rotate: 0 }}
                                 transition={{ type: 'spring', stiffness: 500, damping: 15 }}
                               >
-                                <Emoji char={byId.get(voter)?.emoji ?? 'â”'} size={big ? 40 : 24} />
+                                <Emoji char={byId.get(voter)?.emoji ?? '❔'} size={big ? 40 : 24} />
                               </motion.span>
                             ))}
                         </div>
@@ -126,7 +126,7 @@ export function VoteRevealShow({ record, startedAt, players, ejectedRole, big, w
                 })}
               </div>
             )}
-            {record.open && <Emoji char="ðŸ¥" size={big ? 140 : 96} className="animate-wiggle" />}
+            {record.open && <Emoji char="🥁" size={big ? 140 : 96} className="animate-wiggle" />}
           </motion.div>
         ) : (
           <motion.div
@@ -138,14 +138,14 @@ export function VoteRevealShow({ record, startedAt, players, ejectedRole, big, w
           >
             {ejected ? (
               <>
-                <p className={`font-display font-semibold text-ink-soft ${big ? 'text-4xl' : 'text-xl'}`}>{ejected.name} wasâ€¦</p>
+                <p className={`font-display font-semibold text-ink-soft ${big ? 'text-4xl' : 'text-xl'}`}>{ejected.name} was…</p>
                 <FlipCard
                   flipped={roleShown}
                   className={big ? 'h-[420px] w-[320px]' : 'h-[300px] w-[230px]'}
                   front={
                     <div className="flex h-full flex-col items-center justify-center gap-3 rounded-[1.8rem] border-[3px] border-ink bg-paper shadow-chunky-lg">
                       <Avatar player={ejected} size={big ? 180 : 120} animated />
-                      <Emoji char="â“" size={big ? 64 : 44} className="animate-wiggle" />
+                      <Emoji char="❓" size={big ? 64 : 44} className="animate-wiggle" />
                     </div>
                   }
                   back={
@@ -154,7 +154,7 @@ export function VoteRevealShow({ record, startedAt, players, ejectedRole, big, w
                         ejectedRole === 'imposter' ? 'bg-tomato text-paper' : 'bg-leaf-soft'
                       }`}
                     >
-                      <Emoji char={ejectedRole === 'imposter' ? 'ðŸ˜ˆ' : 'ðŸ˜‡'} size={big ? 150 : 100} animated />
+                      <Emoji char={ejectedRole === 'imposter' ? '😈' : '😇'} size={big ? 150 : 100} animated />
                       <span className={`font-display font-bold uppercase leading-none ${big ? 'text-5xl' : 'text-3xl'}`}>
                         {ejectedRole === 'imposter' ? 'The imposter!' : 'Innocent!'}
                       </span>
@@ -167,21 +167,21 @@ export function VoteRevealShow({ record, startedAt, players, ejectedRole, big, w
                     animate={{ opacity: 1 }}
                     className={`font-display font-semibold ${big ? 'text-3xl' : 'text-lg'}`}
                   >
-                    {ejectedRole === 'imposter' ? 'But there are more impostersâ€¦ keep going!' : 'The imposter is still out thereâ€¦'}
+                    {ejectedRole === 'imposter' ? 'But there are more imposters… keep going!' : 'The imposter is still out there…'}
                   </motion.p>
                 )}
               </>
             ) : record.noneWon ? (
               <>
-                <Emoji char="ðŸ™…" size={big ? 180 : 120} animated />
+                <Emoji char="🙅" size={big ? 180 : 120} animated />
                 <p className={`font-display font-bold ${big ? 'text-6xl' : 'text-3xl'}`}>The room says: no imposter!</p>
               </>
             ) : (
               <>
-                <Emoji char="ðŸ¤" size={big ? 180 : 120} animated />
+                <Emoji char="🤝" size={big ? 180 : 120} animated />
                 <p className={`font-display font-bold ${big ? 'text-6xl' : 'text-3xl'}`}>It's a tie!</p>
                 <p className={`text-ink-soft ${big ? 'text-3xl' : 'text-lg'}`}>
-                  {record.runoff ? 'Still tied. Nobody is ejectedâ€¦' : 'Runoff vote between the tied playersâ€¦'}
+                  {record.runoff ? 'Still tied. Nobody is ejected…' : 'Runoff vote between the tied players…'}
                 </p>
               </>
             )}

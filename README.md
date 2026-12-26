@@ -1,10 +1,10 @@
-# Imposter ðŸ¤«
+# Imposter 🤫
 
 A party game of bluffing. Everyone gets the secret word, except the imposter. Give clues, argue, vote, and climb the podium.
 
 - **Online rooms:** everyone plays on their own phone, in the same room. Join with a 4-letter code, a link, or a QR code.
-- **ðŸ“º TV mode:** a landscape big-screen view for the room. It never shows secrets.
-- **ðŸ“± Pass & play:** one phone passed around. It works offline.
+- **📺 TV mode:** a landscape big-screen view for the room. It never shows secrets.
+- **📱 Pass & play:** one phone passed around. It works offline.
 - **Clues:** typed or spoken out loud. Settings include a minimum turn time, a turn limit, rounds, early votes (live counter or call-a-vote), Classic or Undercover, chaos mode, multiple imposters with elimination, and the imposter's last-chance guess.
 - **Extras:** cumulative scores, an animated podium, session awards, 27 achievements (stored on each device), sounds, haptics and emoji reactions.
 
@@ -51,9 +51,9 @@ E2E_BASE_URL=https://imposter-bluff.vercel.app pnpm test:e2e e2e/online.spec.ts 
 
 ## Deploy (free)
 
-1. **Room server â†’ Cloudflare Workers (free plan).** Run `pnpm deploy:worker` (it builds first). The first time, `pnpm exec cf auth login` opens a browser to sign in. It deploys to `https://imposter-rooms.<subdomain>.workers.dev`. That URL also serves the full app, so it works on its own as well.
-2. **App â†’ Vercel (Hobby).** Import the repo; `vercel.json` sets the build. The room server's address comes from `.env.production` (`VITE_ROOM_SERVER`). Update it if your workers.dev subdomain differs.
-3. **CI.** `.github/workflows/ci.yml` runs the checks and functional e2e tests. `deploy-worker.yml` redeploys the room server on pushes to `main` once the repo has the secrets `CLOUDFLARE_API_TOKEN` (dashboard â†’ My Profile â†’ API Tokens â†’ "Edit Cloudflare Workers" template) and `CLOUDFLARE_ACCOUNT_ID`. Without them it skips with a notice.
+1. **Room server → Cloudflare Workers (free plan).** Run `pnpm deploy:worker` (it builds first). The first time, `pnpm exec cf auth login` opens a browser to sign in. It deploys to `https://imposter-rooms.<subdomain>.workers.dev`. That URL also serves the full app, so it works on its own as well.
+2. **App → Vercel (Hobby).** Import the repo; `vercel.json` sets the build. The room server's address comes from `.env.production` (`VITE_ROOM_SERVER`). Update it if your workers.dev subdomain differs.
+3. **CI.** `.github/workflows/ci.yml` runs the checks and functional e2e tests. `deploy-worker.yml` redeploys the room server on pushes to `main` once the repo has the secrets `CLOUDFLARE_API_TOKEN` (dashboard → My Profile → API Tokens → "Edit Cloudflare Workers" template) and `CLOUDFLARE_ACCOUNT_ID`. Without them it skips with a notice.
 
 ## Credits
 
