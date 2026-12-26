@@ -26,18 +26,14 @@ function room() {
       scheduled = at;
     },
   });
-  const inbox = new Map<string, ServerMessage[]>();
-  let n = 0;
   const connect = () => {
-    const id = `c${n++}`;
     const msgs: ServerMessage[] = [];
-    inbox.set(id, msgs);
-    const conn: Conn = { id, send: (m) => msgs.push(m), close: () => {} };
+    const conn: Conn = { send: (m) => msgs.push(m), close: () => {} };
     core.onConnect(conn);
     return {
-      id,
+      conn,
       msgs,
-      send: (m: unknown) => core.onMessage(id, JSON.stringify(m)),
+      send: (m: unknown) => core.onMessage(conn, JSON.stringify(m)),
       lastView: () => [...msgs].reverse().find((m) => m.t === 'view') as Extract<ServerMessage, { t: 'view' }> | undefined,
       last: () => msgs.at(-1),
     };
@@ -89,7 +85,7 @@ describe('RoomCore', () => {
     const r = room();
     const first = r.join(TOKEN(1), 'Ann', '🦊');
     r.join(TOKEN(2), 'Ben', '🐼');
-    r.core.onClose(first.id);
+    r.core.onClose(first.conn);
     expect(r.core.state.players.find((p) => p.name === 'Ann')?.connected).toBe(false);
     const again = r.connect();
     again.send({ t: 'hello', token: TOKEN(1), kind: 'player' });
@@ -100,11 +96,24 @@ describe('RoomCore', () => {
     expect(r.core.state.players).toHaveLength(2);
   });
 
+  it('keeps a reconnected socket when the old socket closes after it', () => {
+    const r = room();
+    const old = r.join(TOKEN(1), 'Ann', '🦊');
+    const fresh = r.connect();
+    r.core.onClose(old.conn);
+    fresh.send({ t: 'hello', token: TOKEN(1), kind: 'player' });
+    expect(fresh.lastView()?.view.me.id).toBe(old.lastView()?.view.me.id);
+    expect(r.core.state.players[0]?.connected).toBe(true);
+    r.advance(SEAT_HOLD_MS + 1);
+    expect(r.core.state.players).toHaveLength(1);
+    expect(r.core.isIdle()).toBe(false);
+  });
+
   it('frees a seat once the hold expires', () => {
     const r = room();
     r.join(TOKEN(1), 'Ann', '🦊');
     const ben = r.join(TOKEN(2), 'Ben', '🐼');
-    r.core.onClose(ben.id);
+    r.core.onClose(ben.conn);
     r.advance(SEAT_HOLD_MS + 1);
     expect(r.core.state.players.map((p) => p.name)).toEqual(['Ann']);
   });
@@ -132,7 +141,7 @@ describe('RoomCore', () => {
   it('rejects malformed messages without crashing', () => {
     const r = room();
     const c = r.connect();
-    r.core.onMessage(c.id, '{not json');
+    r.core.onMessage(c.conn, '{not json');
     c.send({ t: 'cmd', seq: 1, cmd: { type: 'nope' } });
     expect(c.msgs.every((m) => m.t === 'error')).toBe(true);
   });

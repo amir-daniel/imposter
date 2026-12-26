@@ -9,6 +9,7 @@
       "!**/test-results",
       "!**/playwright-report",
       "!**/.wrangler",
+      "!**/.vercel",
       "!public",
       "!e2e/__screenshots__",
       "!shared/words/data",

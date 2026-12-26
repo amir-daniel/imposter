@@ -41,6 +41,9 @@ let seq = 0;
 const pending = new Map<number, (r: Result) => void>();
 let pingTimer: ReturnType<typeof setInterval> | null = null;
 let bestRtt = Number.POSITIVE_INFINITY;
+let lastHeard = 0;
+/** Pings go out every 20 s, so this much silence means the socket is dead even if it looks open. */
+const SILENT_MS = 45_000;
 
 export const useRoom = create<RoomStore>()((set, get) => ({
   code: null,
@@ -62,6 +65,7 @@ export const useRoom = create<RoomStore>()((set, get) => ({
 
     ws.addEventListener('open', () => {
       if (socket !== ws) return;
+      lastHeard = Date.now();
       set({ status: 'open' });
       get().hello();
       ping();
@@ -70,11 +74,13 @@ export const useRoom = create<RoomStore>()((set, get) => ({
       pingTimer = setInterval(() => {
         n++;
         if (n < 4 || n % 10 === 0) ping();
+        if (ws.readyState === WebSocket.OPEN && Date.now() - lastHeard > SILENT_MS) ws.reconnect();
       }, 2_000);
     });
 
     ws.addEventListener('message', (ev: MessageEvent) => {
       if (socket !== ws || typeof ev.data !== 'string') return;
+      lastHeard = Date.now();
       let msg: ServerMessage;
       try {
         msg = JSON.parse(ev.data) as ServerMessage;
@@ -142,6 +148,19 @@ function raw(msg: unknown) {
 
 function ping() {
   raw({ t: 'ping', at: Date.now() });
+}
+
+// Phones often wake up with a socket that still looks open but is dead: check it straight away.
+if (typeof document !== 'undefined') {
+  document.addEventListener('visibilitychange', () => {
+    const ws = socket;
+    if (document.visibilityState !== 'visible' || !ws || ws.readyState !== WebSocket.OPEN) return;
+    const sent = Date.now();
+    ping();
+    setTimeout(() => {
+      if (socket === ws && ws.readyState === WebSocket.OPEN && lastHeard < sent) ws.reconnect();
+    }, 4_000);
+  });
 }
 
 function handle(msg: ServerMessage) {

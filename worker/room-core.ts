@@ -12,8 +12,11 @@ export const SEAT_HOLD_MS = 60_000;
 const REACTION_WINDOW_MS = 2_000;
 const REACTIONS_PER_WINDOW = 6;
 
+/**
+ * One socket. Tracked by object identity rather than by id: partysocket reuses its id on every
+ * reconnect, and the new socket can open before the old one's close arrives.
+ */
 export interface Conn {
-  id: string;
   send(msg: ServerMessage): void;
   close(): void;
 }
@@ -42,7 +45,7 @@ type Hello = { token: string; kind: 'player' | 'tv'; name?: string | undefined; 
  */
 export class RoomCore {
   readonly engine: Engine;
-  private conns = new Map<string, ConnInfo>();
+  private conns = new Map<Conn, ConnInfo>();
   private tokens = new Map<string, PlayerId>();
   private seatHolds = new Map<PlayerId, number>();
 
@@ -58,24 +61,24 @@ export class RoomCore {
   }
 
   onConnect(conn: Conn): void {
-    this.conns.set(conn.id, { conn, kind: null, token: null, playerId: null, reactions: [] });
+    this.conns.set(conn, { conn, kind: null, token: null, playerId: null, reactions: [] });
   }
 
-  onClose(connId: string): void {
-    const info = this.conns.get(connId);
-    this.conns.delete(connId);
+  onClose(conn: Conn): void {
+    const info = this.conns.get(conn);
     if (!info) return;
+    this.conns.delete(conn);
     const now = this.deps.now();
     if (info.kind === 'tv') this.updateTvCount();
-    if (info.playerId && !this.hasOtherConnection(info.playerId, connId)) {
+    if (info.playerId && !this.hasOtherConnection(info.playerId, conn)) {
       this.engine.setConnected(info.playerId, false, now);
       this.seatHolds.set(info.playerId, now + SEAT_HOLD_MS);
     }
     this.flush();
   }
 
-  onMessage(connId: string, raw: string): void {
-    const info = this.conns.get(connId);
+  onMessage(conn: Conn, raw: string): void {
+    const info = this.conns.get(conn);
     if (!info) return;
     let parsed: unknown;
     try {
@@ -152,8 +155,8 @@ export class RoomCore {
     const existing = known ? this.engine.player(known) : undefined;
     if (known && existing) {
       // Another tab with the same identity takes over this seat.
-      for (const [cid, other] of this.conns) {
-        if (cid !== info.conn.id && other.playerId === known) {
+      for (const other of this.conns.values()) {
+        if (other !== info && other.playerId === known) {
           other.conn.send({ t: 'bye', reason: 'replaced' });
           other.playerId = null;
           other.kind = null;
@@ -202,8 +205,8 @@ export class RoomCore {
     return true;
   }
 
-  private hasOtherConnection(playerId: PlayerId, exceptConnId: string): boolean {
-    for (const [cid, info] of this.conns) if (cid !== exceptConnId && info.playerId === playerId) return true;
+  private hasOtherConnection(playerId: PlayerId, except: Conn): boolean {
+    for (const [conn, info] of this.conns) if (conn !== except && info.playerId === playerId) return true;
     return false;
   }
 

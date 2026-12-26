@@ -4,7 +4,7 @@ import { type Connection, getServerByName, routePartykitRequest, Server, type WS
 import type { Rng } from '../shared/rng';
 import { isRoomCode, roomCode } from '../shared/rng';
 import { wordBank } from '../shared/words/data';
-import { RoomCore } from './room-core';
+import { type Conn, RoomCore } from './room-core';
 
 export interface Env {
   Room: DurableObjectNamespace<Room>;
@@ -25,6 +25,7 @@ export class Room extends Server<Env> {
 
   private core: RoomCore | null = null;
   private timer: ReturnType<typeof setTimeout> | null = null;
+  private conns = new WeakMap<Connection, Conn>();
 
   /** Called through RPC by the create-room endpoint. */
   async open(): Promise<boolean> {
@@ -48,21 +49,29 @@ export class Room extends Server<Env> {
       conn.close(ROOM_NOT_FOUND, 'Room not found');
       return;
     }
-    this.core.onConnect({ id: conn.id, send: (m) => conn.send(JSON.stringify(m)), close: () => conn.close() });
+    const c: Conn = { send: (m) => conn.send(JSON.stringify(m)), close: () => conn.close() };
+    this.conns.set(conn, c);
+    this.core.onConnect(c);
   }
 
   override onMessage(conn: Connection, message: WSMessage): void {
-    if (typeof message !== 'string') return;
-    this.core?.onMessage(conn.id, message);
+    const c = this.conns.get(conn);
+    if (typeof message !== 'string' || !c) return;
+    this.core?.onMessage(c, message);
   }
 
   override onClose(conn: Connection): void {
-    this.core?.onClose(conn.id);
-    this.maybeForget();
+    this.drop(conn);
   }
 
   override onError(conn: Connection): void {
-    this.core?.onClose(conn.id);
+    this.drop(conn);
+  }
+
+  private drop(conn: Connection): void {
+    const c = this.conns.get(conn);
+    this.conns.delete(conn);
+    if (c) this.core?.onClose(c);
     this.maybeForget();
   }
 
