@@ -145,6 +145,19 @@ export function SettingsSheet({ open, onOpenChange, settings: s, editable, maxIm
           />
         </Row>
       )}
+      {s.gameMode === 'classic' && (s.imposterInfo === 'hint' || s.imposterInfo === 'category+hint') && (
+        <Toggle
+          disabled={ro}
+          checked={s.hintOnlyIfFirst}
+          onChange={(hintOnlyIfFirst) => onChange({ hintOnlyIfFirst })}
+          label="Hint only if the imposter goes first"
+          hint={
+            s.imposterCanStart
+              ? 'Imposters who go later have already heard some clues.'
+              : 'The imposter never goes first right now, so nobody gets the hint.'
+          }
+        />
+      )}
       {s.gameMode === 'classic' && (s.imposterCount > 1 || s.chaos) && (
         <Toggle
           disabled={ro}

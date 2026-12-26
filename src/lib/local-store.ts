@@ -1,7 +1,7 @@
 import { type Command, createRoomState, Engine, type Result } from '@shared/engine/engine';
 import type { RoomState } from '@shared/engine/types';
 import type { Rng } from '@shared/rng';
-import type { SettingsPatch } from '@shared/settings';
+import { DEFAULT_SETTINGS, type SettingsPatch } from '@shared/settings';
 import type { WordBank } from '@shared/words/bank';
 import { create } from 'zustand';
 
@@ -82,6 +82,9 @@ export const useLocal = create<LocalStore>()((set, get) => {
           minTurnSec: 5,
           turnLimitSec: 30,
         };
+      } else {
+        // Saves from older versions may miss newer settings.
+        state.settings = { ...DEFAULT_SETTINGS, ...state.settings };
       }
       engine = new Engine(state, { words, rng: cryptoRng });
       engine.tick(Date.now());

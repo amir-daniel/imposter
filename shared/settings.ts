@@ -35,6 +35,8 @@ export interface Settings {
   clueMode: 'typed' | 'spoken';
   gameMode: 'classic' | 'undercover';
   imposterInfo: 'nothing' | 'category' | 'hint' | 'category+hint';
+  /** Only the imposter who takes the very first turn gets the hint; later ones have heard clues already. */
+  hintOnlyIfFirst: boolean;
   imposterCount: number;
   chaos: boolean;
   chaosAllowZero: boolean;
@@ -62,6 +64,7 @@ export const DEFAULT_SETTINGS: Settings = {
   clueMode: 'typed',
   gameMode: 'classic',
   imposterInfo: 'category',
+  hintOnlyIfFirst: true,
   imposterCount: 1,
   chaos: false,
   chaosAllowZero: false,

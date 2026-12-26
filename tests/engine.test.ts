@@ -161,10 +161,25 @@ describe('secret cards', () => {
   });
 
   it('respects the imposter info setting', () => {
-    const t = setup(4, { imposterInfo: 'hint' });
+    const t = setup(4, { imposterInfo: 'hint', hintOnlyIfFirst: false });
     t.start();
     const card = buildView(t.engine.state, { id: t.imposters()[0] as PlayerId, kind: 'player' }, t.now).card;
     expect(card).toMatchObject({ category: null, hint: t.game.hint });
+  });
+
+  it('gives the hint only to an imposter who takes the first turn', () => {
+    let firstImposters = 0;
+    for (let seed = 1; seed < 20; seed++) {
+      const t = setup(5, { imposterInfo: 'category+hint', imposterCount: 2 }, seed);
+      t.start();
+      for (const id of t.imposters()) {
+        const first = id === t.game.firstPlayer;
+        if (first) firstImposters++;
+        const card = buildView(t.engine.state, { id, kind: 'player' }, t.now).card;
+        expect(card).toMatchObject({ category: 'Food & Drinks', hint: first ? t.game.hint : null });
+      }
+    }
+    expect(firstImposters).toBeGreaterThan(0);
   });
 
   it('gives the undercover imposter the decoy on an identical-looking card', () => {

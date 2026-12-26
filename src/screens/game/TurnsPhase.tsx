@@ -224,35 +224,26 @@ function EarlyVote({ view }: { view: RoomView }) {
   if (ev.style === 'counter') {
     const mine = !!me && ev.want.includes(me);
     return (
-      <div className="flex flex-col gap-1.5">
-        <div className="flex items-center gap-3">
-          <Button
-            tone={mine ? 'tomato' : 'paper'}
-            size="lg"
-            className="flex-1"
-            disabled={!canAct}
-            onClick={() => act({ type: 'toggleWantVote' })}
-            aria-pressed={mine}
-          >
-            <Emoji char="🚨" size={26} /> {mine ? "I'm ready to vote" : 'Vote now?'}
-            <span className="rounded-full border-2 border-ink bg-paper px-2 text-base text-ink">
-              {ev.want.length}/{ev.eligible}
-            </span>
-          </Button>
-          <div className="flex -space-x-2">
-            {ev.want.map((id) => {
-              const p = byId.get(id);
-              return p ? <Emoji key={id} char={p.emoji} size={30} className="rounded-full border-2 border-ink bg-paper" /> : null;
-            })}
-          </div>
+      <div className="flex items-center gap-3">
+        <Button
+          tone={mine ? 'tomato' : 'paper'}
+          size="lg"
+          className="flex-1"
+          disabled={!canAct}
+          onClick={() => act({ type: 'toggleWantVote' })}
+          aria-pressed={mine}
+        >
+          <Emoji char="🚨" size={26} /> {mine ? "I'm ready to vote" : 'Vote now?'}
+          <span className="rounded-full border-2 border-ink bg-paper px-2 text-base text-ink">
+            {ev.want.length}/{ev.needed}
+          </span>
+        </Button>
+        <div className="flex -space-x-2">
+          {ev.want.map((id) => {
+            const p = byId.get(id);
+            return p ? <Emoji key={id} char={p.emoji} size={30} className="rounded-full border-2 border-ink bg-paper" /> : null;
+          })}
         </div>
-        <p className="text-center text-sm font-semibold text-ink-soft">
-          {ev.needed <= 1
-            ? 'One tap starts the vote'
-            : ev.needed >= ev.eligible
-              ? `Voting starts when all ${ev.eligible} tap`
-              : `Voting starts at ${ev.needed} of ${ev.eligible}`}
-        </p>
       </div>
     );
   }

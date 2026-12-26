@@ -292,8 +292,7 @@ function TvGame({ view, game: g }: { view: RoomView; game: GameView }) {
         </div>
         {g.phase === 'turns' && g.earlyVote.available && g.earlyVote.style === 'counter' && (
           <div className="panel flex items-center justify-center gap-4 p-5 font-display text-4xl font-bold">
-            <Emoji char="🚨" size={56} /> {g.earlyVote.want.length}/{g.earlyVote.eligible} want to vote
-            <span className="text-2xl font-semibold text-ink-soft">· {g.earlyVote.needed} needed</span>
+            <Emoji char="🚨" size={56} /> {g.earlyVote.want.length}/{g.earlyVote.needed} want to vote
           </div>
         )}
         {g.earlyVote.petition && (
@@ -303,8 +302,7 @@ function TvGame({ view, game: g }: { view: RoomView; game: GameView }) {
               {byId.get(g.earlyVote.petition.callerId)?.emoji} {byId.get(g.earlyVote.petition.callerId)?.name} called a vote!
             </p>
             <p className="font-display text-3xl">
-              {g.earlyVote.petition.agree.length}/{g.earlyVote.eligible} agree · {g.earlyVote.needed} needed ·{' '}
-              <Countdown endsAt={g.earlyVote.petition.endsAt} />
+              {g.earlyVote.petition.agree.length}/{g.earlyVote.needed} agree · <Countdown endsAt={g.earlyVote.petition.endsAt} />
             </p>
           </motion.div>
         )}

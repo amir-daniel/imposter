@@ -16,6 +16,7 @@ export const settingsSchema = z.object({
   clueMode: z.enum(['typed', 'spoken']),
   gameMode: z.enum(['classic', 'undercover']),
   imposterInfo: z.enum(['nothing', 'category', 'hint', 'category+hint']),
+  hintOnlyIfFirst: z.boolean(),
   imposterCount: z.number().int().min(1).max(MAX_IMPOSTERS),
   chaos: z.boolean(),
   chaosAllowZero: z.boolean(),

@@ -171,11 +171,12 @@ export function cardFor(state: RoomState, g: Game, id: PlayerId): SecretCard {
   if (!isImposter) return { kind: 'word', word: g.word, category: g.categoryName, hint: null, teammates: [] };
   if (g.undercover) return { kind: 'word', word: g.decoy, category: g.categoryName, hint: null, teammates: [] };
   const info = state.settings.imposterInfo;
+  const getsHint = (info === 'hint' || info === 'category+hint') && (!state.settings.hintOnlyIfFirst || g.firstPlayer === id);
   return {
     kind: 'imposter',
     word: null,
     category: info === 'category' || info === 'category+hint' ? g.categoryName : null,
-    hint: info === 'hint' || info === 'category+hint' ? (g.hint ?? null) : null,
+    hint: getsHint ? (g.hint ?? null) : null,
     teammates: state.settings.impostersKnowEachOther ? g.imposters.filter((x) => x !== id) : [],
   };
 }
