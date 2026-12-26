@@ -1,18 +1,19 @@
 node_modules
 
-# wrangler files
+# wrangler / cloudflare
 .wrangler
 .dev.vars*
 !.dev.vars.example
+.cloudflare/
+
+# env files (.env.production only holds the public room-server address)
 .env*
 !.env.example
 !.env.production
-.cloudflare/
 
 # build + test output
 dist
-test-results
+test-results*
 playwright-report
 *.tsbuildinfo
 .vercel
-
