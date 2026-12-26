@@ -1,0 +1,1681 @@
+{
+  "id": "household",
+  "name": "Household Items",
+  "emoji": "🛋️",
+  "words": [
+    {
+      "word": "Sofa",
+      "hint": "Lazy Sunday",
+      "decoy": "Armchair",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Armchair",
+      "hint": "Fireside",
+      "decoy": "Sofa",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Bed",
+      "hint": "Monsters",
+      "decoy": "Hammock",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Chair",
+      "hint": "Musical",
+      "decoy": "Stool",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Table",
+      "hint": "Dinner",
+      "decoy": "Desk",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Desk",
+      "hint": "Homework",
+      "decoy": "Table",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Bookshelf",
+      "hint": "Library",
+      "decoy": "Cabinet",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Wardrobe",
+      "hint": "Narnia",
+      "decoy": "Dresser",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Dresser",
+      "hint": "Folded Clothes",
+      "decoy": "Wardrobe",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Nightstand",
+      "hint": "Reading Glasses",
+      "decoy": "Side Table",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Coffee Table",
+      "hint": "Magazines",
+      "decoy": "Ottoman",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Ottoman",
+      "hint": "Empire",
+      "decoy": "Footstool",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Bench",
+      "hint": "Hallway",
+      "decoy": "Stool",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Rocking Chair",
+      "hint": "Porch",
+      "decoy": "Recliner",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Recliner",
+      "hint": "Nap",
+      "decoy": "Armchair",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Bunk Bed",
+      "hint": "Siblings",
+      "decoy": "Crib",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Crib",
+      "hint": "Lullaby",
+      "decoy": "Playpen",
+      "difficulty": "medium"
+    },
+    {
+      "word": "High Chair",
+      "hint": "Messy",
+      "decoy": "Booster Seat",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Hammock",
+      "hint": "Two Trees",
+      "decoy": "Deck Chair",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Mirror",
+      "hint": "Snow White",
+      "decoy": "Window",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Carpet",
+      "hint": "Aladdin",
+      "decoy": "Rug",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Curtains",
+      "hint": "Theater",
+      "decoy": "Blinds",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Blinds",
+      "hint": "Shade",
+      "decoy": "Curtains",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Lamp",
+      "hint": "Moth",
+      "decoy": "Candle",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Chandelier",
+      "hint": "Ballroom",
+      "decoy": "Ceiling Fan",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Ceiling Fan",
+      "hint": "Spinning",
+      "decoy": "Chandelier",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Clock",
+      "hint": "Late",
+      "decoy": "Calendar",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Vase",
+      "hint": "Ming",
+      "decoy": "Flower Pot",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Picture Frame",
+      "hint": "Gallery",
+      "decoy": "Photo Album",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Photo Album",
+      "hint": "Memories",
+      "decoy": "Scrapbook",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Candle",
+      "hint": "Blackout",
+      "decoy": "Lantern",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Lantern",
+      "hint": "Camping",
+      "decoy": "Flashlight",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Pillow",
+      "hint": "Tooth Fairy",
+      "decoy": "Cushion",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Blanket",
+      "hint": "Security",
+      "decoy": "Quilt",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Quilt",
+      "hint": "Patchwork",
+      "decoy": "Blanket",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Mattress",
+      "hint": "Springs",
+      "decoy": "Sleeping Bag",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Hanger",
+      "hint": "Closet",
+      "decoy": "Hook",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Coat Rack",
+      "hint": "Entrance",
+      "decoy": "Umbrella Stand",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Doormat",
+      "hint": "Welcome",
+      "decoy": "Rug",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Key",
+      "hint": "Locksmith",
+      "decoy": "Padlock",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Padlock",
+      "hint": "Combination",
+      "decoy": "Key",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Fireplace",
+      "hint": "Santa",
+      "decoy": "Wood Stove",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Radiator",
+      "hint": "Winter",
+      "decoy": "Space Heater",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Fork",
+      "hint": "Trident",
+      "decoy": "Spoon",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Spoon",
+      "hint": "Medicine",
+      "decoy": "Fork",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Knife",
+      "hint": "Chef",
+      "decoy": "Scissors",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Chopsticks",
+      "hint": "Asia",
+      "decoy": "Fork",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Plate",
+      "hint": "Smash",
+      "decoy": "Bowl",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Bowl",
+      "hint": "Goldfish",
+      "decoy": "Plate",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Mug",
+      "hint": "Shot",
+      "decoy": "Cup",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Teapot",
+      "hint": "Mad Hatter",
+      "decoy": "Kettle",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Kettle",
+      "hint": "Whistle",
+      "decoy": "Teapot",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Frying Pan",
+      "hint": "Sizzle",
+      "decoy": "Wok",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Wok",
+      "hint": "Flames",
+      "decoy": "Frying Pan",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Saucepan",
+      "hint": "Stovetop",
+      "decoy": "Cooking Pot",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Spatula",
+      "hint": "Flipping",
+      "decoy": "Ladle",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Ladle",
+      "hint": "Soup",
+      "decoy": "Spoon",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Whisk",
+      "hint": "Eggs",
+      "decoy": "Hand Mixer",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Rolling Pin",
+      "hint": "Dough",
+      "decoy": "Whisk",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Cutting Board",
+      "hint": "Countertop",
+      "decoy": "Tray",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Tray",
+      "hint": "Room Service",
+      "decoy": "Plate",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Colander",
+      "hint": "Draining",
+      "decoy": "Sieve",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Sieve",
+      "hint": "Memory",
+      "decoy": "Colander",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Grater",
+      "hint": "Shredding",
+      "decoy": "Peeler",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Peeler",
+      "hint": "Skins",
+      "decoy": "Grater",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Can Opener",
+      "hint": "Tin",
+      "decoy": "Corkscrew",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Corkscrew",
+      "hint": "Spiral",
+      "decoy": "Bottle Opener",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Tongs",
+      "hint": "Grill Master",
+      "decoy": "Spatula",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Measuring Cup",
+      "hint": "Recipe",
+      "decoy": "Kitchen Scale",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Oven Mitt",
+      "hint": "Hot Dish",
+      "decoy": "Pot Holder",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Apron",
+      "hint": "Kiss the Cook",
+      "decoy": "Bib",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Toaster",
+      "hint": "Breakfast",
+      "decoy": "Waffle Iron",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Microwave",
+      "hint": "Ding",
+      "decoy": "Oven",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Oven",
+      "hint": "Roast",
+      "decoy": "Microwave",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Fridge",
+      "hint": "Magnets",
+      "decoy": "Freezer",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Dishwasher",
+      "hint": "Dirty Plates",
+      "decoy": "Washing Machine",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Washing Machine",
+      "hint": "Lost Sock",
+      "decoy": "Dishwasher",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Dryer",
+      "hint": "Shrink",
+      "decoy": "Washing Machine",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Blender",
+      "hint": "Smoothie",
+      "decoy": "Juicer",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Juicer",
+      "hint": "Detox",
+      "decoy": "Blender",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Coffee Maker",
+      "hint": "Caffeine",
+      "decoy": "Kettle",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Mixer",
+      "hint": "Baking",
+      "decoy": "Blender",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Slow Cooker",
+      "hint": "All Day",
+      "decoy": "Casserole Dish",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Air Fryer",
+      "hint": "Basket",
+      "decoy": "Toaster Oven",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Waffle Iron",
+      "hint": "Grid",
+      "decoy": "Toaster",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Kitchen Scale",
+      "hint": "Grams",
+      "decoy": "Measuring Cup",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Egg Timer",
+      "hint": "Ticking",
+      "decoy": "Hourglass",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Hourglass",
+      "hint": "Sand",
+      "decoy": "Clock",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Lunchbox",
+      "hint": "Cafeteria",
+      "decoy": "Thermos",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Thermos",
+      "hint": "Road Trip",
+      "decoy": "Water Bottle",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Cookie Jar",
+      "hint": "Caught",
+      "decoy": "Biscuit Tin",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Piggy Bank",
+      "hint": "Coins",
+      "decoy": "Wallet",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Wallet",
+      "hint": "Pickpocket",
+      "decoy": "Purse",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Handbag",
+      "hint": "Shoulder",
+      "decoy": "Backpack",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Umbrella",
+      "hint": "Mary Poppins",
+      "decoy": "Raincoat",
+      "difficulty": "easy"
+    },
+    {
+      "word": "T-Shirt",
+      "hint": "Souvenir",
+      "decoy": "Sweater",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Jeans",
+      "hint": "Faded",
+      "decoy": "Shorts",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Dress",
+      "hint": "Prom",
+      "decoy": "Skirt",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Sweater",
+      "hint": "Itchy",
+      "decoy": "Hoodie",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Hoodie",
+      "hint": "Teenager",
+      "decoy": "Sweater",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Scarf",
+      "hint": "Football Fan",
+      "decoy": "Beanie",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Gloves",
+      "hint": "Snowball",
+      "decoy": "Mittens",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Mittens",
+      "hint": "Toddler",
+      "decoy": "Gloves",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Beanie",
+      "hint": "Ski Trip",
+      "decoy": "Baseball Cap",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Baseball Cap",
+      "hint": "Backwards",
+      "decoy": "Beanie",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Top Hat",
+      "hint": "Magician",
+      "decoy": "Tuxedo",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Tuxedo",
+      "hint": "Penguin",
+      "decoy": "Suit",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Suit",
+      "hint": "Interview",
+      "decoy": "Tuxedo",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Tie",
+      "hint": "Father's Day",
+      "decoy": "Scarf",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Bow Tie",
+      "hint": "Waiter",
+      "decoy": "Suspenders",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Suspenders",
+      "hint": "Firefighter",
+      "decoy": "Belt",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Belt",
+      "hint": "Holes",
+      "decoy": "Suspenders",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Socks",
+      "hint": "Mismatched",
+      "decoy": "Slippers",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Slippers",
+      "hint": "Fuzzy",
+      "decoy": "Socks",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Sneakers",
+      "hint": "Laces",
+      "decoy": "Sandals",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Boots",
+      "hint": "Cowboy",
+      "decoy": "Sneakers",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Sandals",
+      "hint": "Tan Lines",
+      "decoy": "Flip-Flops",
+      "difficulty": "easy"
+    },
+    {
+      "word": "High Heels",
+      "hint": "Blisters",
+      "decoy": "Boots",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Pajamas",
+      "hint": "Sleepover",
+      "decoy": "Bathrobe",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Bathrobe",
+      "hint": "Hotel",
+      "decoy": "Pajamas",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Necklace",
+      "hint": "Clasp",
+      "decoy": "Bracelet",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Bracelet",
+      "hint": "Charms",
+      "decoy": "Necklace",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Wristwatch",
+      "hint": "Punctual",
+      "decoy": "Bracelet",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Sunglasses",
+      "hint": "Celebrity",
+      "decoy": "Baseball Cap",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Zipper",
+      "hint": "Stuck",
+      "decoy": "Button",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Button",
+      "hint": "Belly",
+      "decoy": "Zipper",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Overalls",
+      "hint": "Farmer",
+      "decoy": "Jumpsuit",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Cardigan",
+      "hint": "Librarian",
+      "decoy": "Sweater",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Poncho",
+      "hint": "Festival",
+      "decoy": "Raincoat",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Leggings",
+      "hint": "Yoga",
+      "decoy": "Tights",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Tights",
+      "hint": "Ballet",
+      "decoy": "Leggings",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Toothbrush",
+      "hint": "Two Minutes",
+      "decoy": "Dental Floss",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Toothpaste",
+      "hint": "Fresh Breath",
+      "decoy": "Mouthwash",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Mouthwash",
+      "hint": "Gargle",
+      "decoy": "Toothpaste",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Dental Floss",
+      "hint": "Gums",
+      "decoy": "Toothpick",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Toothpick",
+      "hint": "Party Snacks",
+      "decoy": "Dental Floss",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Hairbrush",
+      "hint": "Tangles",
+      "decoy": "Comb",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Hair Dryer",
+      "hint": "Windy",
+      "decoy": "Curling Iron",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Curling Iron",
+      "hint": "Ringlets",
+      "decoy": "Hair Dryer",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Shampoo",
+      "hint": "Salon",
+      "decoy": "Conditioner",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Conditioner",
+      "hint": "Silky",
+      "decoy": "Shampoo",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Soap",
+      "hint": "Bubbles",
+      "decoy": "Shower Gel",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Towel",
+      "hint": "Throw In",
+      "decoy": "Bathrobe",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Bathtub",
+      "hint": "Eureka",
+      "decoy": "Shower",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Shower",
+      "hint": "Singing",
+      "decoy": "Bathtub",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Rubber Duck",
+      "hint": "Squeak",
+      "decoy": "Bath Bomb",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Bath Bomb",
+      "hint": "Fizzing",
+      "decoy": "Rubber Duck",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Toilet Paper",
+      "hint": "Panic Buying",
+      "decoy": "Tissues",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Plunger",
+      "hint": "Clog",
+      "decoy": "Toilet Brush",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Razor",
+      "hint": "Stubble",
+      "decoy": "Tweezers",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Tweezers",
+      "hint": "Eyebrows",
+      "decoy": "Nail Clippers",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Nail Clippers",
+      "hint": "Toes",
+      "decoy": "Tweezers",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Cotton Swab",
+      "hint": "Ears",
+      "decoy": "Toothpick",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Bath Mat",
+      "hint": "Wet Feet",
+      "decoy": "Towel",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Bathroom Scale",
+      "hint": "New Year",
+      "decoy": "Tape Measure",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Hot Water Bottle",
+      "hint": "Cold Feet",
+      "decoy": "Heating Pad",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Lipstick",
+      "hint": "Kiss",
+      "decoy": "Nail Polish",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Nail Polish",
+      "hint": "Manicure",
+      "decoy": "Lipstick",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Perfume",
+      "hint": "Spritz",
+      "decoy": "Deodorant",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Deodorant",
+      "hint": "Gym Bag",
+      "decoy": "Perfume",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Sunscreen",
+      "hint": "Lifeguard",
+      "decoy": "Moisturizer",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Moisturizer",
+      "hint": "Dry Skin",
+      "decoy": "Sunscreen",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Mascara",
+      "hint": "Lashes",
+      "decoy": "Eyeliner",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Broom",
+      "hint": "Witch",
+      "decoy": "Mop",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Mop",
+      "hint": "Janitor",
+      "decoy": "Broom",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Vacuum Cleaner",
+      "hint": "Pet Hair",
+      "decoy": "Broom",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Dustpan",
+      "hint": "Shards",
+      "decoy": "Mop",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Sponge",
+      "hint": "Absorbent",
+      "decoy": "Dishcloth",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Duster",
+      "hint": "Feather",
+      "decoy": "Broom",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Bleach",
+      "hint": "Strong Smell",
+      "decoy": "Detergent",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Detergent",
+      "hint": "Laundry Day",
+      "decoy": "Fabric Softener",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Laundry Basket",
+      "hint": "Overflowing",
+      "decoy": "Trash Can",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Trash Can",
+      "hint": "Raccoon",
+      "decoy": "Recycling Bin",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Recycling Bin",
+      "hint": "Plastic",
+      "decoy": "Trash Can",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Clothespin",
+      "hint": "Washing Line",
+      "decoy": "Hanger",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Iron",
+      "hint": "Wrinkles",
+      "decoy": "Steamer",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Lint Roller",
+      "hint": "Cat Owner",
+      "decoy": "Duster",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Hammer",
+      "hint": "Thor",
+      "decoy": "Mallet",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Screwdriver",
+      "hint": "IKEA",
+      "decoy": "Wrench",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Wrench",
+      "hint": "Plumber",
+      "decoy": "Pliers",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Pliers",
+      "hint": "Grip",
+      "decoy": "Wrench",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Saw",
+      "hint": "Lumberjack",
+      "decoy": "Axe",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Drill",
+      "hint": "Dentist",
+      "decoy": "Screwdriver",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Tape Measure",
+      "hint": "Inches",
+      "decoy": "Ruler",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Ruler",
+      "hint": "Geometry",
+      "decoy": "Tape Measure",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Ladder",
+      "hint": "Bad Luck",
+      "decoy": "Step Stool",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Screws",
+      "hint": "Threads",
+      "decoy": "Nails",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Duct Tape",
+      "hint": "Fix Anything",
+      "decoy": "Glue",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Glue",
+      "hint": "Kindergarten",
+      "decoy": "Sticky Tape",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Paintbrush",
+      "hint": "Artist",
+      "decoy": "Pencil",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Wallpaper",
+      "hint": "Peeling",
+      "decoy": "Poster",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Light Bulb",
+      "hint": "Idea",
+      "decoy": "Lamp",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Extension Cord",
+      "hint": "Tripping",
+      "decoy": "Power Strip",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Sandpaper",
+      "hint": "Smooth",
+      "decoy": "Steel Wool",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Spirit Level",
+      "hint": "Bubble",
+      "decoy": "Tape Measure",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Chisel",
+      "hint": "Sculptor",
+      "decoy": "Screwdriver",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Crowbar",
+      "hint": "Leverage",
+      "decoy": "Hammer",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Mallet",
+      "hint": "Whack",
+      "decoy": "Hammer",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Workbench",
+      "hint": "Sawdust",
+      "decoy": "Desk",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Zip Tie",
+      "hint": "Cables",
+      "decoy": "Rubber Band",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Watering Can",
+      "hint": "Thirsty",
+      "decoy": "Hose",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Sprinkler",
+      "hint": "Lawn",
+      "decoy": "Hose",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Lawn Mower",
+      "hint": "Suburbs",
+      "decoy": "Leaf Blower",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Leaf Blower",
+      "hint": "Autumn",
+      "decoy": "Lawn Mower",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Rake",
+      "hint": "Fallen Leaves",
+      "decoy": "Shovel",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Shovel",
+      "hint": "Buried Treasure",
+      "decoy": "Rake",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Wheelbarrow",
+      "hint": "Gardener",
+      "decoy": "Wagon",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Garden Gnome",
+      "hint": "Pointy Hat",
+      "decoy": "Scarecrow",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Hedge Trimmer",
+      "hint": "Topiary",
+      "decoy": "Lawn Mower",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Trowel",
+      "hint": "Seedlings",
+      "decoy": "Shovel",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Compost Bin",
+      "hint": "Worms",
+      "decoy": "Trash Can",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Picnic Basket",
+      "hint": "Yogi Bear",
+      "decoy": "Cooler",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Cooler",
+      "hint": "Tailgate",
+      "decoy": "Picnic Basket",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Deck Chair",
+      "hint": "Sunbathing",
+      "decoy": "Hammock",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Wind Chime",
+      "hint": "Breeze",
+      "decoy": "Dreamcatcher",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Dreamcatcher",
+      "hint": "Nightmares",
+      "decoy": "Wind Chime",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Snow Globe",
+      "hint": "Shake",
+      "decoy": "Music Box",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Music Box",
+      "hint": "Ballerina",
+      "decoy": "Snow Globe",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Lava Lamp",
+      "hint": "Groovy",
+      "decoy": "Disco Ball",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Cupboard",
+      "hint": "Skeletons",
+      "decoy": "Pantry",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Drawer",
+      "hint": "Junk",
+      "decoy": "Cupboard",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Pencil",
+      "hint": "Lead",
+      "decoy": "Pen",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Pen",
+      "hint": "Signature",
+      "decoy": "Pencil",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Eraser",
+      "hint": "Mistake",
+      "decoy": "Sharpener",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Pencil Sharpener",
+      "hint": "Shavings",
+      "decoy": "Eraser",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Diary",
+      "hint": "Secrets",
+      "decoy": "Notebook",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Stapler",
+      "hint": "Office",
+      "decoy": "Paper Clip",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Paper Clip",
+      "hint": "Lock Pick",
+      "decoy": "Stapler",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Scissors",
+      "hint": "Haircut",
+      "decoy": "Knife",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Highlighter",
+      "hint": "Neon",
+      "decoy": "Marker",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Crayons",
+      "hint": "Wax",
+      "decoy": "Chalk",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Postcard",
+      "hint": "Vacation",
+      "decoy": "Envelope",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Sticky Notes",
+      "hint": "Reminders",
+      "decoy": "Index Cards",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Globe",
+      "hint": "Geography",
+      "decoy": "Map",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Bookmark",
+      "hint": "Chapter",
+      "decoy": "Sticky Notes",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Hole Punch",
+      "hint": "Confetti",
+      "decoy": "Stapler",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Binder",
+      "hint": "Tabs",
+      "decoy": "Folder",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Thumbtack",
+      "hint": "Bulletin Board",
+      "decoy": "Paper Clip",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Wrapping Paper",
+      "hint": "Torn",
+      "decoy": "Gift Bag",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Napkin",
+      "hint": "Lap",
+      "decoy": "Paper Towel",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Tin Foil",
+      "hint": "Leftovers",
+      "decoy": "Plastic Wrap",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Coaster",
+      "hint": "Water Rings",
+      "decoy": "Placemat",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Placemat",
+      "hint": "Dining",
+      "decoy": "Coaster",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Tablecloth",
+      "hint": "Magic Trick",
+      "decoy": "Placemat",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Pizza Cutter",
+      "hint": "Wheel",
+      "decoy": "Knife",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Salad Spinner",
+      "hint": "Centrifuge",
+      "decoy": "Colander",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Mortar and Pestle",
+      "hint": "Apothecary",
+      "decoy": "Rolling Pin",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Garlic Press",
+      "hint": "Cloves",
+      "decoy": "Grater",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Pressure Cooker",
+      "hint": "Steam Valve",
+      "decoy": "Dutch Oven",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Faucet",
+      "hint": "Drip",
+      "decoy": "Shower Head",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Jewelry Box",
+      "hint": "Velvet",
+      "decoy": "Treasure Chest",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Night Light",
+      "hint": "Scared",
+      "decoy": "Lamp",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Loofah",
+      "hint": "Exfoliate",
+      "decoy": "Sponge",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Fire Extinguisher",
+      "hint": "Emergency",
+      "decoy": "Smoke Detector",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Smoke Detector",
+      "hint": "Burnt Toast",
+      "decoy": "Fire Extinguisher",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Mousetrap",
+      "hint": "Cheese",
+      "decoy": "Fly Swatter",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Fly Swatter",
+      "hint": "Buzzing",
+      "decoy": "Mousetrap",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Doorstop",
+      "hint": "Draft",
+      "decoy": "Paperweight",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Paperweight",
+      "hint": "Heavy Glass",
+      "decoy": "Doorstop",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Sewing Machine",
+      "hint": "Tailor",
+      "decoy": "Knitting Needles",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Knitting Needles",
+      "hint": "Yarn",
+      "decoy": "Crochet Hook",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Thimble",
+      "hint": "Monopoly",
+      "decoy": "Pincushion",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Safety Pin",
+      "hint": "Diaper",
+      "decoy": "Paper Clip",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Wreath",
+      "hint": "Front Door",
+      "decoy": "Garland",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Fairy Lights",
+      "hint": "Dorm Room",
+      "decoy": "Lantern",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Bookends",
+      "hint": "Shelf",
+      "decoy": "Paperweight",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Air Freshener",
+      "hint": "Lavender",
+      "decoy": "Perfume",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Beanbag",
+      "hint": "Slouch",
+      "decoy": "Recliner",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Cufflinks",
+      "hint": "Shirt Sleeves",
+      "decoy": "Tie Clip",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Fedora",
+      "hint": "Detective",
+      "decoy": "Top Hat",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Bandana",
+      "hint": "Western",
+      "decoy": "Scarf",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Onesie",
+      "hint": "Zip-Up",
+      "decoy": "Pajamas",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Blazer",
+      "hint": "Elbow Patches",
+      "decoy": "Cardigan",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Clogs",
+      "hint": "Netherlands",
+      "decoy": "Slippers",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Earmuffs",
+      "hint": "Fluffy",
+      "decoy": "Beanie",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Locket",
+      "hint": "Keepsake",
+      "decoy": "Necklace",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Brooch",
+      "hint": "Lapel",
+      "decoy": "Locket",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Bobby Pin",
+      "hint": "Updo",
+      "decoy": "Hair Clip",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Headband",
+      "hint": "Aerobics",
+      "decoy": "Hair Clip",
+      "difficulty": "hard"
+    }
+  ]
+}

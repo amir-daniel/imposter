@@ -1,0 +1,1471 @@
+{
+  "id": "sports",
+  "name": "Sports & Games",
+  "emoji": "⚽",
+  "words": [
+    {
+      "word": "Soccer",
+      "hint": "Halftime",
+      "decoy": "Rugby",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Basketball",
+      "hint": "Sneakers",
+      "decoy": "Volleyball",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Tennis",
+      "hint": "Serve",
+      "decoy": "Badminton",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Badminton",
+      "hint": "Feathers",
+      "decoy": "Tennis",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Volleyball",
+      "hint": "Beach",
+      "decoy": "Basketball",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Baseball",
+      "hint": "Peanuts",
+      "decoy": "Cricket",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Cricket",
+      "hint": "Tea Break",
+      "decoy": "Baseball",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Golf",
+      "hint": "Country Club",
+      "decoy": "Croquet",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Swimming",
+      "hint": "Goggles",
+      "decoy": "Diving",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Diving",
+      "hint": "Splash",
+      "decoy": "Swimming",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Marathon",
+      "hint": "Blisters",
+      "decoy": "Triathlon",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Cycling",
+      "hint": "Spandex",
+      "decoy": "Mountain Biking",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Surfing",
+      "hint": "Summer",
+      "decoy": "Windsurfing",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Skiing",
+      "hint": "Chairlift",
+      "decoy": "Snowboarding",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Snowboarding",
+      "hint": "Powder",
+      "decoy": "Skiing",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Skateboarding",
+      "hint": "Scraped Knees",
+      "decoy": "Snowboarding",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Archery",
+      "hint": "Bullseye",
+      "decoy": "Darts",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Darts",
+      "hint": "Pub",
+      "decoy": "Archery",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Boxing",
+      "hint": "Corner",
+      "decoy": "Wrestling",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Wrestling",
+      "hint": "Mat",
+      "decoy": "Judo",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Karate",
+      "hint": "Dojo",
+      "decoy": "Taekwondo",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Bowling",
+      "hint": "Rental Shoes",
+      "decoy": "Curling",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Mini Golf",
+      "hint": "Windmill",
+      "decoy": "Bowling",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Rugby",
+      "hint": "Tackles",
+      "decoy": "American Football",
+      "difficulty": "easy"
+    },
+    {
+      "word": "American Football",
+      "hint": "Shoulder Pads",
+      "decoy": "Rugby",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Ice Hockey",
+      "hint": "Penalty Box",
+      "decoy": "Lacrosse",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Formula One",
+      "hint": "Pit Stop",
+      "decoy": "Go-Karting",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Ping Pong",
+      "hint": "Basement",
+      "decoy": "Air Hockey",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Air Hockey",
+      "hint": "Arcade",
+      "decoy": "Foosball",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Figure Skating",
+      "hint": "Sequins",
+      "decoy": "Gymnastics",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Gymnastics",
+      "hint": "Chalk",
+      "decoy": "Figure Skating",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Yoga",
+      "hint": "Barefoot",
+      "decoy": "Pilates",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Hiking",
+      "hint": "Trail Mix",
+      "decoy": "Mountaineering",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Ice Skating",
+      "hint": "Wobbly Ankles",
+      "decoy": "Skiing",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Sledding",
+      "hint": "Snow Day",
+      "decoy": "Skiing",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Skydiving",
+      "hint": "Jumpsuit",
+      "decoy": "Bungee Jumping",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Horse Racing",
+      "hint": "Big Hats",
+      "decoy": "Show Jumping",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Hide and Seek",
+      "hint": "Counting",
+      "decoy": "Tag",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Tag",
+      "hint": "Recess",
+      "decoy": "Hide and Seek",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Hopscotch",
+      "hint": "Sidewalk",
+      "decoy": "Jump Rope",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Jump Rope",
+      "hint": "Rhymes",
+      "decoy": "Hopscotch",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Musical Chairs",
+      "hint": "Scramble",
+      "decoy": "Hot Potato",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Hot Potato",
+      "hint": "Passing",
+      "decoy": "Musical Chairs",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Simon Says",
+      "hint": "Instructions",
+      "decoy": "Follow the Leader",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Rock Paper Scissors",
+      "hint": "Tie Breaker",
+      "decoy": "Thumb War",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Tug of War",
+      "hint": "Teamwork",
+      "decoy": "Sack Race",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Dodgeball",
+      "hint": "Gym Class",
+      "decoy": "Capture the Flag",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Snowball Fight",
+      "hint": "Mittens",
+      "decoy": "Dodgeball",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Charades",
+      "hint": "Gestures",
+      "decoy": "Pictionary",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Pictionary",
+      "hint": "Whiteboard",
+      "decoy": "Charades",
+      "difficulty": "easy"
+    },
+    {
+      "word": "I Spy",
+      "hint": "Road Trip",
+      "decoy": "Twenty Questions",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Truth or Dare",
+      "hint": "Sleepover",
+      "decoy": "Would You Rather",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Karaoke",
+      "hint": "Off Key",
+      "decoy": "Just Dance",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Laser Tag",
+      "hint": "Glowing Vests",
+      "decoy": "Paintball",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Paintball",
+      "hint": "Bruises",
+      "decoy": "Laser Tag",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Bingo",
+      "hint": "Community Hall",
+      "decoy": "Yahtzee",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Monopoly",
+      "hint": "Bankruptcy",
+      "decoy": "Game of Life",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Scrabble",
+      "hint": "Tiles",
+      "decoy": "Boggle",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Chess",
+      "hint": "Strategy",
+      "decoy": "Checkers",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Checkers",
+      "hint": "Diagonal",
+      "decoy": "Chess",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Snakes and Ladders",
+      "hint": "Luck",
+      "decoy": "Ludo",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Guess Who",
+      "hint": "Mustache",
+      "decoy": "Twenty Questions",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Connect Four",
+      "hint": "Gravity",
+      "decoy": "Tic-Tac-Toe",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Tic-Tac-Toe",
+      "hint": "Grid",
+      "decoy": "Connect Four",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Battleship",
+      "hint": "Coordinates",
+      "decoy": "Minesweeper",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Jenga",
+      "hint": "Wobbly",
+      "decoy": "Dominoes",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Dominoes",
+      "hint": "Dots",
+      "decoy": "Mahjong",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Uno",
+      "hint": "Shouting",
+      "decoy": "Crazy Eights",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Poker",
+      "hint": "Bluffing",
+      "decoy": "Blackjack",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Solitaire",
+      "hint": "Rainy Day",
+      "decoy": "Minesweeper",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Go Fish",
+      "hint": "Pairs",
+      "decoy": "Snap",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Hangman",
+      "hint": "Stick Figure",
+      "decoy": "Wordle",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Crossword",
+      "hint": "Newspaper",
+      "decoy": "Sudoku",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Sudoku",
+      "hint": "Pencil",
+      "decoy": "Crossword",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Jigsaw Puzzle",
+      "hint": "Missing Piece",
+      "decoy": "Rubik's Cube",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Rubik's Cube",
+      "hint": "Twisting",
+      "decoy": "Jigsaw Puzzle",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Twister",
+      "hint": "Spinner",
+      "decoy": "Limbo",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Tetris",
+      "hint": "Stacking",
+      "decoy": "Candy Crush",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Pac-Man",
+      "hint": "Maze",
+      "decoy": "Space Invaders",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Super Mario",
+      "hint": "Princess",
+      "decoy": "Sonic the Hedgehog",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Sonic the Hedgehog",
+      "hint": "Speed",
+      "decoy": "Super Mario",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Mario Kart",
+      "hint": "Shortcuts",
+      "decoy": "Go-Karting",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Minecraft",
+      "hint": "Pickaxe",
+      "decoy": "Roblox",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Fortnite",
+      "hint": "Dance Moves",
+      "decoy": "Roblox",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Angry Birds",
+      "hint": "Physics",
+      "decoy": "Candy Crush",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Candy Crush",
+      "hint": "Matching",
+      "decoy": "Tetris",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Among Us",
+      "hint": "Spaceship",
+      "decoy": "Cluedo",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Dice",
+      "hint": "Snake Eyes",
+      "decoy": "Playing Cards",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Playing Cards",
+      "hint": "Shuffle",
+      "decoy": "Dice",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Trophy",
+      "hint": "Display Case",
+      "decoy": "Medal",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Medal",
+      "hint": "Podium",
+      "decoy": "Trophy",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Tennis Racket",
+      "hint": "Grip Tape",
+      "decoy": "Ping Pong Paddle",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Baseball Bat",
+      "hint": "Swing",
+      "decoy": "Golf Club",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Dumbbell",
+      "hint": "Reps",
+      "decoy": "Kettlebell",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Hula Hoop",
+      "hint": "Hips",
+      "decoy": "Jump Rope",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Frisbee",
+      "hint": "Park",
+      "decoy": "Boomerang",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Triathlon",
+      "hint": "Wetsuit",
+      "decoy": "Marathon",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Sprinting",
+      "hint": "Starting Blocks",
+      "decoy": "Hurdles",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Hurdles",
+      "hint": "Lanes",
+      "decoy": "Sprinting",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Relay Race",
+      "hint": "Handoff",
+      "decoy": "Sprinting",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Long Jump",
+      "hint": "Sandpit",
+      "decoy": "Pole Vault",
+      "difficulty": "medium"
+    },
+    {
+      "word": "High Jump",
+      "hint": "Backwards",
+      "decoy": "Pole Vault",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Pole Vault",
+      "hint": "Crossbar",
+      "decoy": "High Jump",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Javelin",
+      "hint": "Run-Up",
+      "decoy": "Discus",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Discus",
+      "hint": "Spin",
+      "decoy": "Shot Put",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Shot Put",
+      "hint": "Heavy",
+      "decoy": "Discus",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Mountain Biking",
+      "hint": "Trails",
+      "decoy": "BMX",
+      "difficulty": "medium"
+    },
+    {
+      "word": "BMX",
+      "hint": "Ramps",
+      "decoy": "Skateboarding",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Motocross",
+      "hint": "Mud",
+      "decoy": "BMX",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Go-Karting",
+      "hint": "Birthday Party",
+      "decoy": "Formula One",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Windsurfing",
+      "hint": "Breeze",
+      "decoy": "Surfing",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Sailing",
+      "hint": "Life Jacket",
+      "decoy": "Rowing",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Rowing",
+      "hint": "Rhythm",
+      "decoy": "Kayaking",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Kayaking",
+      "hint": "River",
+      "decoy": "Rowing",
+      "difficulty": "medium"
+    },
+    {
+      "word": "White Water Rafting",
+      "hint": "Helmets",
+      "decoy": "Kayaking",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Water Polo",
+      "hint": "Swim Cap",
+      "decoy": "Handball",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Water Skiing",
+      "hint": "Speedboat",
+      "decoy": "Surfing",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Scuba Diving",
+      "hint": "Oxygen Tank",
+      "decoy": "Snorkeling",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Snorkeling",
+      "hint": "Reef",
+      "decoy": "Scuba Diving",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Synchronized Swimming",
+      "hint": "Nose Clips",
+      "decoy": "Diving",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Handball",
+      "hint": "Indoor Court",
+      "decoy": "Basketball",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Field Hockey",
+      "hint": "Shin Guards",
+      "decoy": "Lacrosse",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Curling",
+      "hint": "Sweeping",
+      "decoy": "Bowling",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Ski Jumping",
+      "hint": "Takeoff",
+      "decoy": "Snowboarding",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Bobsled",
+      "hint": "Push Start",
+      "decoy": "Luge",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Roller Skating",
+      "hint": "Knee Pads",
+      "decoy": "Skateboarding",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Fencing",
+      "hint": "Mask",
+      "decoy": "Boxing",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Judo",
+      "hint": "Black Belt",
+      "decoy": "Karate",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Taekwondo",
+      "hint": "High Kicks",
+      "decoy": "Karate",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Kung Fu",
+      "hint": "Temple",
+      "decoy": "Karate",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Sumo",
+      "hint": "Heavyweight",
+      "decoy": "Wrestling",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Kickboxing",
+      "hint": "Shin Pads",
+      "decoy": "Boxing",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Mixed Martial Arts",
+      "hint": "Cage",
+      "decoy": "Kickboxing",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Breakdancing",
+      "hint": "Cardboard",
+      "decoy": "Gymnastics",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Cheerleading",
+      "hint": "Pyramid",
+      "decoy": "Gymnastics",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Trampolining",
+      "hint": "Backyard",
+      "decoy": "Gymnastics",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Rock Climbing",
+      "hint": "Harness",
+      "decoy": "Mountaineering",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Mountaineering",
+      "hint": "Base Camp",
+      "decoy": "Rock Climbing",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Parkour",
+      "hint": "Rooftops",
+      "decoy": "Skateboarding",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Paragliding",
+      "hint": "Cliff Launch",
+      "decoy": "Skydiving",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Bungee Jumping",
+      "hint": "Bridge",
+      "decoy": "Skydiving",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Pilates",
+      "hint": "Core Strength",
+      "decoy": "Yoga",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Aerobics",
+      "hint": "Leg Warmers",
+      "decoy": "Pilates",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Weightlifting",
+      "hint": "Protein Shake",
+      "decoy": "Bodybuilding",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Bodybuilding",
+      "hint": "Spray Tan",
+      "decoy": "Weightlifting",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Billiards",
+      "hint": "Green Felt",
+      "decoy": "Snooker",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Snooker",
+      "hint": "Bow Tie",
+      "decoy": "Billiards",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Foosball",
+      "hint": "Break Room",
+      "decoy": "Air Hockey",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Polo",
+      "hint": "Ponies",
+      "decoy": "Horse Racing",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Show Jumping",
+      "hint": "Fences",
+      "decoy": "Horse Racing",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Rodeo",
+      "hint": "Eight Seconds",
+      "decoy": "Horse Racing",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Softball",
+      "hint": "Underhand",
+      "decoy": "Baseball",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Squash",
+      "hint": "Glass Wall",
+      "decoy": "Tennis",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Pickleball",
+      "hint": "Paddles",
+      "decoy": "Ping Pong",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Croquet",
+      "hint": "Garden Party",
+      "decoy": "Mini Golf",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Limbo",
+      "hint": "Beach Party",
+      "decoy": "Twister",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Duck Duck Goose",
+      "hint": "Circle",
+      "decoy": "Tag",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Marco Polo",
+      "hint": "Eyes Closed",
+      "decoy": "Hide and Seek",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Capture the Flag",
+      "hint": "Territory",
+      "decoy": "Dodgeball",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Leapfrog",
+      "hint": "Crouching",
+      "decoy": "Hopscotch",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Sack Race",
+      "hint": "Field Day",
+      "decoy": "Hopscotch",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Three-Legged Race",
+      "hint": "Partner",
+      "decoy": "Tug of War",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Freeze Dance",
+      "hint": "Statue",
+      "decoy": "Musical Chairs",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Pass the Parcel",
+      "hint": "Wrapping Paper",
+      "decoy": "Hot Potato",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Pinata",
+      "hint": "Blindfold",
+      "decoy": "Pin the Tail",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Pin the Tail",
+      "hint": "Dizzy",
+      "decoy": "Pinata",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Bobbing for Apples",
+      "hint": "Halloween",
+      "decoy": "Pinata",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Thumb War",
+      "hint": "Pinning",
+      "decoy": "Arm Wrestling",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Arm Wrestling",
+      "hint": "Elbows",
+      "decoy": "Thumb War",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Marbles",
+      "hint": "Glass",
+      "decoy": "Hopscotch",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Twenty Questions",
+      "hint": "Guessing",
+      "decoy": "I Spy",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Would You Rather",
+      "hint": "Tough Choices",
+      "decoy": "Truth or Dare",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Scavenger Hunt",
+      "hint": "Checklist",
+      "decoy": "Escape Room",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Trivia Night",
+      "hint": "Team Names",
+      "decoy": "Trivial Pursuit",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Trivial Pursuit",
+      "hint": "Wedges",
+      "decoy": "Trivia Night",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Spelling Bee",
+      "hint": "Stage Fright",
+      "decoy": "Trivia Night",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Word Search",
+      "hint": "Highlighter",
+      "decoy": "Crossword",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Wordle",
+      "hint": "Daily Puzzle",
+      "decoy": "Hangman",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Boggle",
+      "hint": "Sand Timer",
+      "decoy": "Scrabble",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Backgammon",
+      "hint": "Dice Cup",
+      "decoy": "Checkers",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Ludo",
+      "hint": "Four Players",
+      "decoy": "Snakes and Ladders",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Cluedo",
+      "hint": "Mansion",
+      "decoy": "Guess Who",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Game of Life",
+      "hint": "Retirement",
+      "decoy": "Monopoly",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Risk",
+      "hint": "World Map",
+      "decoy": "Catan",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Catan",
+      "hint": "Hexagons",
+      "decoy": "Risk",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Operation",
+      "hint": "Buzzer",
+      "decoy": "Jenga",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Mahjong",
+      "hint": "Clacking",
+      "decoy": "Dominoes",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Taboo",
+      "hint": "Describing",
+      "decoy": "Charades",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Yahtzee",
+      "hint": "Score Sheet",
+      "decoy": "Bingo",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Crazy Eights",
+      "hint": "Suits",
+      "decoy": "Uno",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Blackjack",
+      "hint": "Dealer",
+      "decoy": "Poker",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Snap",
+      "hint": "Reflexes",
+      "decoy": "Go Fish",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Rummy",
+      "hint": "Matching Sets",
+      "decoy": "Go Fish",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Space Invaders",
+      "hint": "Retro",
+      "decoy": "Pac-Man",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Donkey Kong",
+      "hint": "Barrels",
+      "decoy": "Pac-Man",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Street Fighter",
+      "hint": "Combos",
+      "decoy": "Tekken",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Roblox",
+      "hint": "Avatars",
+      "decoy": "Minecraft",
+      "difficulty": "medium"
+    },
+    {
+      "word": "The Sims",
+      "hint": "Dollhouse",
+      "decoy": "Animal Crossing",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Animal Crossing",
+      "hint": "Island",
+      "decoy": "The Sims",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Pokemon Go",
+      "hint": "Walking",
+      "decoy": "Geocaching",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Fruit Ninja",
+      "hint": "Swiping",
+      "decoy": "Angry Birds",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Just Dance",
+      "hint": "Living Room",
+      "decoy": "Guitar Hero",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Guitar Hero",
+      "hint": "Rock Songs",
+      "decoy": "Just Dance",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Minesweeper",
+      "hint": "Flags",
+      "decoy": "Solitaire",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Pinball",
+      "hint": "Tilt",
+      "decoy": "Air Hockey",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Claw Machine",
+      "hint": "Stuffed Toys",
+      "decoy": "Pinball",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Skee-Ball",
+      "hint": "Prize Tickets",
+      "decoy": "Bowling",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Whack-a-Mole",
+      "hint": "Popping Up",
+      "decoy": "Skee-Ball",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Boomerang",
+      "hint": "Outback",
+      "decoy": "Frisbee",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Kettlebell",
+      "hint": "Handle",
+      "decoy": "Dumbbell",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Treadmill",
+      "hint": "Cardio",
+      "decoy": "Exercise Bike",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Boxing Gloves",
+      "hint": "Padding",
+      "decoy": "Punching Bag",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Punching Bag",
+      "hint": "Stress Relief",
+      "decoy": "Boxing Gloves",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Hockey Stick",
+      "hint": "Curved",
+      "decoy": "Golf Club",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Chess Clock",
+      "hint": "Tournament",
+      "decoy": "Stopwatch",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Stopwatch",
+      "hint": "Lap Times",
+      "decoy": "Chess Clock",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Whistle",
+      "hint": "Lanyard",
+      "decoy": "Stopwatch",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Shuttlecock",
+      "hint": "Cork",
+      "decoy": "Ping Pong Ball",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Hammer Throw",
+      "hint": "Safety Cage",
+      "decoy": "Shot Put",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Decathlon",
+      "hint": "Two Days",
+      "decoy": "Triathlon",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Steeplechase",
+      "hint": "Water Jump",
+      "decoy": "Hurdles",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Race Walking",
+      "hint": "Hip Wiggle",
+      "decoy": "Marathon",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Biathlon",
+      "hint": "Target Practice",
+      "decoy": "Triathlon",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Luge",
+      "hint": "Feet First",
+      "decoy": "Bobsled",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Lacrosse",
+      "hint": "Helmet",
+      "decoy": "Field Hockey",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Netball",
+      "hint": "Bibs",
+      "decoy": "Basketball",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Futsal",
+      "hint": "Small Pitch",
+      "decoy": "Soccer",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Jiu-Jitsu",
+      "hint": "Ground Fighting",
+      "decoy": "Judo",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Capoeira",
+      "hint": "Music",
+      "decoy": "Breakdancing",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Jousting",
+      "hint": "Knights",
+      "decoy": "Fencing",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Disc Golf",
+      "hint": "Park Course",
+      "decoy": "Frisbee",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Rummikub",
+      "hint": "Number Tiles",
+      "decoy": "Mahjong",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Mancala",
+      "hint": "Pebbles",
+      "decoy": "Backgammon",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Scattergories",
+      "hint": "Alphabet",
+      "decoy": "Boggle",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Hearts",
+      "hint": "Tricks",
+      "decoy": "Rummy",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Cribbage",
+      "hint": "Pegs",
+      "decoy": "Rummy",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Codenames",
+      "hint": "Word Grid",
+      "decoy": "Taboo",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Ticket to Ride",
+      "hint": "Railways",
+      "decoy": "Catan",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Mastermind",
+      "hint": "Code Breaking",
+      "decoy": "Battleship",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Dots and Boxes",
+      "hint": "Graph Paper",
+      "decoy": "Tic-Tac-Toe",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Cat's Cradle",
+      "hint": "String Loop",
+      "decoy": "Thumb War",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Geocaching",
+      "hint": "Hidden Box",
+      "decoy": "Scavenger Hunt",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Frogger",
+      "hint": "Busy Road",
+      "decoy": "Pac-Man",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Rocket League",
+      "hint": "Flying Cars",
+      "decoy": "Mario Kart",
+      "difficulty": "hard"
+    }
+  ]
+}

@@ -1,0 +1,1309 @@
+{
+  "id": "nature",
+  "name": "Nature",
+  "emoji": "🌿",
+  "words": [
+    {
+      "word": "Volcano",
+      "hint": "Island",
+      "decoy": "Geyser",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Mountain",
+      "hint": "Hiking Boots",
+      "decoy": "Hill",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Hill",
+      "hint": "Sledding",
+      "decoy": "Mountain",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Valley",
+      "hint": "Echo",
+      "decoy": "Canyon",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Canyon",
+      "hint": "Arizona",
+      "decoy": "Valley",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Waterfall",
+      "hint": "Mist",
+      "decoy": "Rapids",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Rapids",
+      "hint": "Rafting",
+      "decoy": "Waterfall",
+      "difficulty": "medium"
+    },
+    {
+      "word": "River",
+      "hint": "Bridge",
+      "decoy": "Lake",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Lake",
+      "hint": "Canoe",
+      "decoy": "Pond",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Pond",
+      "hint": "Ducks",
+      "decoy": "Lake",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Lagoon",
+      "hint": "Tropical",
+      "decoy": "Coral Reef",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Ocean",
+      "hint": "Voyage",
+      "decoy": "Lake",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Island",
+      "hint": "Castaway",
+      "decoy": "Peninsula",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Peninsula",
+      "hint": "Florida",
+      "decoy": "Island",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Archipelago",
+      "hint": "Ferry Hopping",
+      "decoy": "Island",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Desert",
+      "hint": "Camel",
+      "decoy": "Tundra",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Oasis",
+      "hint": "Thirsty",
+      "decoy": "Mirage",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Mirage",
+      "hint": "Optical",
+      "decoy": "Rainbow",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Glacier",
+      "hint": "Melting",
+      "decoy": "Iceberg",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Iceberg",
+      "hint": "Shipwreck",
+      "decoy": "Glacier",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Cave",
+      "hint": "Bats",
+      "decoy": "Canyon",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Stalactite",
+      "hint": "Dripping",
+      "decoy": "Stalagmite",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Stalagmite",
+      "hint": "Cave Floor",
+      "decoy": "Stalactite",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Swamp",
+      "hint": "Mosquitoes",
+      "decoy": "Jungle",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Jungle",
+      "hint": "Explorer",
+      "decoy": "Forest",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Forest",
+      "hint": "Lumberjack",
+      "decoy": "Jungle",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Savanna",
+      "hint": "Safari",
+      "decoy": "Prairie",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Prairie",
+      "hint": "Wagon",
+      "decoy": "Savanna",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Meadow",
+      "hint": "Wildflowers",
+      "decoy": "Prairie",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Tundra",
+      "hint": "Siberia",
+      "decoy": "Desert",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Cliff",
+      "hint": "Edge",
+      "decoy": "Canyon",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Coral Reef",
+      "hint": "Snorkeling",
+      "decoy": "Lagoon",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Dune",
+      "hint": "Sahara",
+      "decoy": "Hill",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Delta",
+      "hint": "Nile",
+      "decoy": "River",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Fjord",
+      "hint": "Vikings",
+      "decoy": "Glacier",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Geyser",
+      "hint": "Steam",
+      "decoy": "Volcano",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Hot Spring",
+      "hint": "Spa",
+      "decoy": "Geyser",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Plateau",
+      "hint": "Tibet",
+      "decoy": "Mountain",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Crater",
+      "hint": "Impact",
+      "decoy": "Sinkhole",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Sinkhole",
+      "hint": "Collapse",
+      "decoy": "Crater",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Quicksand",
+      "hint": "Sinking",
+      "decoy": "Mud",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Mud",
+      "hint": "Pigs",
+      "decoy": "Clay",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Clay",
+      "hint": "Pottery",
+      "decoy": "Mud",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Whirlpool",
+      "hint": "Spinning",
+      "decoy": "Tornado",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Tide",
+      "hint": "Moon",
+      "decoy": "Wave",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Wave",
+      "hint": "Surfer",
+      "decoy": "Tide",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Tsunami",
+      "hint": "Evacuation",
+      "decoy": "Flood",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Flood",
+      "hint": "Sandbags",
+      "decoy": "Tsunami",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Puddle",
+      "hint": "Rain Boots",
+      "decoy": "Pond",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Rain",
+      "hint": "Umbrella",
+      "decoy": "Snow",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Snow",
+      "hint": "Mittens",
+      "decoy": "Hail",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Hail",
+      "hint": "Car Dents",
+      "decoy": "Sleet",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Sleet",
+      "hint": "Slushy Roads",
+      "decoy": "Hail",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Thunder",
+      "hint": "Rumble",
+      "decoy": "Lightning",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Lightning",
+      "hint": "Zigzag",
+      "decoy": "Thunder",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Tornado",
+      "hint": "Storm Chaser",
+      "decoy": "Hurricane",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Hurricane",
+      "hint": "Eye",
+      "decoy": "Tornado",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Monsoon",
+      "hint": "India",
+      "decoy": "Flood",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Blizzard",
+      "hint": "Whiteout",
+      "decoy": "Avalanche",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Avalanche",
+      "hint": "Ski Patrol",
+      "decoy": "Landslide",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Landslide",
+      "hint": "Heavy Rain",
+      "decoy": "Avalanche",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Fog",
+      "hint": "Lighthouse",
+      "decoy": "Cloud",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Cloud",
+      "hint": "Fluffy",
+      "decoy": "Fog",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Rainbow",
+      "hint": "Colors",
+      "decoy": "Aurora",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Aurora",
+      "hint": "Lapland",
+      "decoy": "Rainbow",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Earthquake",
+      "hint": "Fault",
+      "decoy": "Volcano",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Sunrise",
+      "hint": "Rooster",
+      "decoy": "Sunset",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Sunset",
+      "hint": "Horizon",
+      "decoy": "Sunrise",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Twilight",
+      "hint": "Vampires",
+      "decoy": "Sunset",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Wind",
+      "hint": "Kite",
+      "decoy": "Breeze",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Breeze",
+      "hint": "Sailing",
+      "decoy": "Wind",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Frost",
+      "hint": "Windshield",
+      "decoy": "Dew",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Dew",
+      "hint": "Morning Grass",
+      "decoy": "Frost",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Icicle",
+      "hint": "Rooftop",
+      "decoy": "Stalactite",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Snowflake",
+      "hint": "Unique",
+      "decoy": "Raindrop",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Heatwave",
+      "hint": "Ice Cream",
+      "decoy": "Drought",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Drought",
+      "hint": "Farmers",
+      "decoy": "Heatwave",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Sandstorm",
+      "hint": "Goggles",
+      "decoy": "Blizzard",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Wildfire",
+      "hint": "Smoke",
+      "decoy": "Lava",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Static",
+      "hint": "Balloon Hair",
+      "decoy": "Lightning",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Drizzle",
+      "hint": "Grey Sky",
+      "decoy": "Fog",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Humidity",
+      "hint": "Frizzy Hair",
+      "decoy": "Heatwave",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Gravity",
+      "hint": "Apple",
+      "decoy": "Magnetism",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Spring",
+      "hint": "Easter",
+      "decoy": "Summer",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Summer",
+      "hint": "Vacation",
+      "decoy": "Spring",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Autumn",
+      "hint": "Back To School",
+      "decoy": "Winter",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Winter",
+      "hint": "Scarf",
+      "decoy": "Autumn",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Solstice",
+      "hint": "Stonehenge",
+      "decoy": "Equinox",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Equinox",
+      "hint": "Balance",
+      "decoy": "Solstice",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Sun",
+      "hint": "Tanning",
+      "decoy": "Moon",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Moon",
+      "hint": "Astronaut",
+      "decoy": "Sun",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Full Moon",
+      "hint": "Werewolf",
+      "decoy": "Crescent",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Crescent",
+      "hint": "Croissant",
+      "decoy": "Full Moon",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Star",
+      "hint": "Telescope",
+      "decoy": "Planet",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Comet",
+      "hint": "Tail",
+      "decoy": "Meteor",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Meteor",
+      "hint": "Dinosaurs",
+      "decoy": "Comet",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Asteroid",
+      "hint": "Mining",
+      "decoy": "Meteor",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Black Hole",
+      "hint": "No Escape",
+      "decoy": "Supernova",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Supernova",
+      "hint": "Explosion",
+      "decoy": "Black Hole",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Galaxy",
+      "hint": "Spiral",
+      "decoy": "Nebula",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Nebula",
+      "hint": "Hubble",
+      "decoy": "Galaxy",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Eclipse",
+      "hint": "Shadow",
+      "decoy": "Full Moon",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Constellation",
+      "hint": "Connect Dots",
+      "decoy": "Galaxy",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Big Dipper",
+      "hint": "Ladle",
+      "decoy": "Orion",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Orion",
+      "hint": "Hunter",
+      "decoy": "Big Dipper",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Solar Flare",
+      "hint": "Radio Blackout",
+      "decoy": "Aurora",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Ozone Layer",
+      "hint": "Aerosol",
+      "decoy": "Atmosphere",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Earth",
+      "hint": "Home",
+      "decoy": "Mars",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Mars",
+      "hint": "Rover",
+      "decoy": "Venus",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Venus",
+      "hint": "Love",
+      "decoy": "Mars",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Jupiter",
+      "hint": "Gas Giant",
+      "decoy": "Saturn",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Saturn",
+      "hint": "Hula Hoop",
+      "decoy": "Jupiter",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Mercury",
+      "hint": "Thermometer",
+      "decoy": "Venus",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Neptune",
+      "hint": "Trident",
+      "decoy": "Pluto",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Pluto",
+      "hint": "Demoted",
+      "decoy": "Neptune",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Oak",
+      "hint": "Barrel",
+      "decoy": "Maple",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Maple",
+      "hint": "Canada",
+      "decoy": "Oak",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Elm",
+      "hint": "Shade",
+      "decoy": "Oak",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Pine",
+      "hint": "Air Freshener",
+      "decoy": "Cedar",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Pine Cone",
+      "hint": "Wreath",
+      "decoy": "Acorn",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Acorn",
+      "hint": "Squirrel",
+      "decoy": "Pine Cone",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Palm Tree",
+      "hint": "Hammock",
+      "decoy": "Bamboo",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Bamboo",
+      "hint": "Chopsticks",
+      "decoy": "Palm Tree",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Willow",
+      "hint": "Riverbank",
+      "decoy": "Birch",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Birch",
+      "hint": "White Bark",
+      "decoy": "Willow",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Redwood",
+      "hint": "Giant",
+      "decoy": "Pine",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Eucalyptus",
+      "hint": "Australia",
+      "decoy": "Bamboo",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Cactus",
+      "hint": "Desert",
+      "decoy": "Aloe Vera",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Aloe Vera",
+      "hint": "Sunburn",
+      "decoy": "Cactus",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Bonsai",
+      "hint": "Pruning",
+      "decoy": "Cactus",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Ivy",
+      "hint": "Brick Wall",
+      "decoy": "Moss",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Vine",
+      "hint": "Tarzan",
+      "decoy": "Ivy",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Moss",
+      "hint": "Damp",
+      "decoy": "Fern",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Fern",
+      "hint": "Forest Floor",
+      "decoy": "Moss",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Algae",
+      "hint": "Fish Tank",
+      "decoy": "Seaweed",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Seaweed",
+      "hint": "Sushi",
+      "decoy": "Algae",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Grass",
+      "hint": "Lawnmower",
+      "decoy": "Clover",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Clover",
+      "hint": "Lucky",
+      "decoy": "Dandelion",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Dandelion",
+      "hint": "Wish",
+      "decoy": "Daisy",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Daisy",
+      "hint": "Loves Me Not",
+      "decoy": "Sunflower",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Sunflower",
+      "hint": "Van Gogh",
+      "decoy": "Daisy",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Rose",
+      "hint": "Valentine",
+      "decoy": "Tulip",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Tulip",
+      "hint": "Holland",
+      "decoy": "Daffodil",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Daffodil",
+      "hint": "Trumpet",
+      "decoy": "Tulip",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Lily",
+      "hint": "Pond",
+      "decoy": "Lotus",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Lotus",
+      "hint": "Meditation",
+      "decoy": "Lily",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Orchid",
+      "hint": "Exotic",
+      "decoy": "Hibiscus",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Lavender",
+      "hint": "Bath Salts",
+      "decoy": "Jasmine",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Jasmine",
+      "hint": "Tea",
+      "decoy": "Lavender",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Poppy",
+      "hint": "Remembrance",
+      "decoy": "Tulip",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Violet",
+      "hint": "Poem",
+      "decoy": "Lavender",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Bluebell",
+      "hint": "Woodland",
+      "decoy": "Violet",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Carnation",
+      "hint": "Buttonhole",
+      "decoy": "Rose",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Hibiscus",
+      "hint": "Hawaii",
+      "decoy": "Orchid",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Cherry Blossom",
+      "hint": "Japan",
+      "decoy": "Magnolia",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Edelweiss",
+      "hint": "Alps",
+      "decoy": "Daisy",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Venus Flytrap",
+      "hint": "Carnivore",
+      "decoy": "Cactus",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Marigold",
+      "hint": "Garland",
+      "decoy": "Sunflower",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Buttercup",
+      "hint": "Under Chin",
+      "decoy": "Daisy",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Holly",
+      "hint": "Red Berries",
+      "decoy": "Mistletoe",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Mistletoe",
+      "hint": "Kissing",
+      "decoy": "Holly",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Thistle",
+      "hint": "Scotland",
+      "decoy": "Nettle",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Nettle",
+      "hint": "Itchy Rash",
+      "decoy": "Thistle",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Thorn",
+      "hint": "Sleeping Beauty",
+      "decoy": "Thistle",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Tumbleweed",
+      "hint": "Western",
+      "decoy": "Cactus",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Toadstool",
+      "hint": "Fairies",
+      "decoy": "Mushroom",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Mold",
+      "hint": "Old Bread",
+      "decoy": "Moss",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Pollen",
+      "hint": "Sneezing",
+      "decoy": "Nectar",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Sap",
+      "hint": "Maple Syrup",
+      "decoy": "Amber",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Bark",
+      "hint": "Cinnamon",
+      "decoy": "Moss",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Leaf",
+      "hint": "Rake",
+      "decoy": "Petal",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Petal",
+      "hint": "Flower Girl",
+      "decoy": "Leaf",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Seed",
+      "hint": "Watering Can",
+      "decoy": "Acorn",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Hay",
+      "hint": "Needle",
+      "decoy": "Straw",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Driftwood",
+      "hint": "Beachcomber",
+      "decoy": "Pebble",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Diamond",
+      "hint": "Proposal",
+      "decoy": "Sapphire",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Ruby",
+      "hint": "Slippers",
+      "decoy": "Sapphire",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Sapphire",
+      "hint": "Royal Blue",
+      "decoy": "Ruby",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Emerald",
+      "hint": "Ireland",
+      "decoy": "Jade",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Jade",
+      "hint": "China",
+      "decoy": "Emerald",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Pearl",
+      "hint": "Necklace",
+      "decoy": "Opal",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Opal",
+      "hint": "Shimmer",
+      "decoy": "Pearl",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Amethyst",
+      "hint": "Purple",
+      "decoy": "Quartz",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Topaz",
+      "hint": "Birthstone",
+      "decoy": "Amethyst",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Turquoise",
+      "hint": "Desert Jewelry",
+      "decoy": "Jade",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Crystal",
+      "hint": "Fortune Teller",
+      "decoy": "Quartz",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Quartz",
+      "hint": "Watch",
+      "decoy": "Crystal",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Geode",
+      "hint": "Surprise Inside",
+      "decoy": "Crystal",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Gold",
+      "hint": "Treasure",
+      "decoy": "Silver",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Silver",
+      "hint": "Cutlery",
+      "decoy": "Gold",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Copper",
+      "hint": "Electric Wire",
+      "decoy": "Iron",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Platinum",
+      "hint": "Record Sales",
+      "decoy": "Silver",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Marble",
+      "hint": "Statues",
+      "decoy": "Granite",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Granite",
+      "hint": "Kitchen Counter",
+      "decoy": "Marble",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Slate",
+      "hint": "Roof Tiles",
+      "decoy": "Granite",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Limestone",
+      "hint": "Pyramids",
+      "decoy": "Marble",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Chalk",
+      "hint": "Blackboard",
+      "decoy": "Limestone",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Coal",
+      "hint": "Naughty List",
+      "decoy": "Diamond",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Graphite",
+      "hint": "Pencil",
+      "decoy": "Coal",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Obsidian",
+      "hint": "Minecraft",
+      "decoy": "Flint",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Flint",
+      "hint": "Spark",
+      "decoy": "Obsidian",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Pumice",
+      "hint": "Pedicure",
+      "decoy": "Obsidian",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Lava",
+      "hint": "Lamp",
+      "decoy": "Magma",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Magma",
+      "hint": "Earth Core",
+      "decoy": "Lava",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Sand",
+      "hint": "Hourglass",
+      "decoy": "Gravel",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Gravel",
+      "hint": "Driveway",
+      "decoy": "Sand",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Pebble",
+      "hint": "Skipping",
+      "decoy": "Boulder",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Boulder",
+      "hint": "Rolling",
+      "decoy": "Pebble",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Fossil",
+      "hint": "Museum",
+      "decoy": "Amber",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Amber",
+      "hint": "Mosquito",
+      "decoy": "Fossil",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Soil",
+      "hint": "Earthworm",
+      "decoy": "Clay",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Ice",
+      "hint": "Skating Rink",
+      "decoy": "Snow",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Steam",
+      "hint": "Kettle",
+      "decoy": "Fog",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Fire",
+      "hint": "Marshmallows",
+      "decoy": "Lava",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Oxygen",
+      "hint": "Scuba Tank",
+      "decoy": "Helium",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Helium",
+      "hint": "Balloons",
+      "decoy": "Oxygen",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Uranium",
+      "hint": "Nuclear",
+      "decoy": "Plutonium",
+      "difficulty": "hard"
+    }
+  ]
+}

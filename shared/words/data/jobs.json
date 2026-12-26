@@ -1,0 +1,1447 @@
+{
+  "id": "jobs",
+  "name": "Jobs",
+  "emoji": "👩‍🚒",
+  "words": [
+    {
+      "word": "Doctor",
+      "hint": "Waiting Room",
+      "decoy": "Nurse",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Nurse",
+      "hint": "Night Shift",
+      "decoy": "Doctor",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Teacher",
+      "hint": "Homework",
+      "decoy": "Principal",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Firefighter",
+      "hint": "Ladder",
+      "decoy": "Police Officer",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Police Officer",
+      "hint": "Patrol",
+      "decoy": "Security Guard",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Pilot",
+      "hint": "Uniform",
+      "decoy": "Flight Attendant",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Chef",
+      "hint": "Apron",
+      "decoy": "Baker",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Baker",
+      "hint": "Early Morning",
+      "decoy": "Chef",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Dentist",
+      "hint": "Smile",
+      "decoy": "Orthodontist",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Farmer",
+      "hint": "Sunrise",
+      "decoy": "Gardener",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Mechanic",
+      "hint": "Grease",
+      "decoy": "Plumber",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Plumber",
+      "hint": "Wrench",
+      "decoy": "Electrician",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Electrician",
+      "hint": "Safety Gloves",
+      "decoy": "Plumber",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Carpenter",
+      "hint": "Sawdust",
+      "decoy": "Builder",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Builder",
+      "hint": "Hard Hat",
+      "decoy": "Carpenter",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Painter",
+      "hint": "Overalls",
+      "decoy": "Artist",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Artist",
+      "hint": "Gallery",
+      "decoy": "Sculptor",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Singer",
+      "hint": "Stage",
+      "decoy": "Rapper",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Dancer",
+      "hint": "Rehearsal",
+      "decoy": "Choreographer",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Actor",
+      "hint": "Audition",
+      "decoy": "Film Director",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Waiter",
+      "hint": "Tips",
+      "decoy": "Bartender",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Bartender",
+      "hint": "Ice Cubes",
+      "decoy": "Waiter",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Cashier",
+      "hint": "Queue",
+      "decoy": "Bank Teller",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Hairdresser",
+      "hint": "Appointment",
+      "decoy": "Barber",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Barber",
+      "hint": "Mirror",
+      "decoy": "Hairdresser",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Lawyer",
+      "hint": "Briefcase",
+      "decoy": "Judge",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Judge",
+      "hint": "Robe",
+      "decoy": "Lawyer",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Postman",
+      "hint": "Doorstep",
+      "decoy": "Delivery Driver",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Delivery Driver",
+      "hint": "Tracking Number",
+      "decoy": "Postman",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Taxi Driver",
+      "hint": "Meter",
+      "decoy": "Chauffeur",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Bus Driver",
+      "hint": "Timetable",
+      "decoy": "Trucker",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Trucker",
+      "hint": "Highway",
+      "decoy": "Bus Driver",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Librarian",
+      "hint": "Due Date",
+      "decoy": "Teacher",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Scientist",
+      "hint": "Lab Coat",
+      "decoy": "Inventor",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Astronaut",
+      "hint": "Helmet",
+      "decoy": "Pilot",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Soldier",
+      "hint": "Camouflage",
+      "decoy": "Sailor",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Sailor",
+      "hint": "Knots",
+      "decoy": "Fisherman",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Fisherman",
+      "hint": "Harbor",
+      "decoy": "Sailor",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Lifeguard",
+      "hint": "Whistle",
+      "decoy": "Swim Coach",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Referee",
+      "hint": "Rulebook",
+      "decoy": "Umpire",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Magician",
+      "hint": "Volunteer",
+      "decoy": "Juggler",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Clown",
+      "hint": "Birthday Party",
+      "decoy": "Magician",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Zookeeper",
+      "hint": "Feeding Time",
+      "decoy": "Vet",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Vet",
+      "hint": "Leash",
+      "decoy": "Zookeeper",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Babysitter",
+      "hint": "Bedtime",
+      "decoy": "Nanny",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Nanny",
+      "hint": "Stroller",
+      "decoy": "Babysitter",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Dog Walker",
+      "hint": "Park",
+      "decoy": "Pet Sitter",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Photographer",
+      "hint": "Wedding",
+      "decoy": "Cameraman",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Cameraman",
+      "hint": "Live Broadcast",
+      "decoy": "Photographer",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Journalist",
+      "hint": "Deadline",
+      "decoy": "News Anchor",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Author",
+      "hint": "Publisher",
+      "decoy": "Poet",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Musician",
+      "hint": "Tour Bus",
+      "decoy": "Singer",
+      "difficulty": "easy"
+    },
+    {
+      "word": "DJ",
+      "hint": "Headphones",
+      "decoy": "Radio Host",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Paramedic",
+      "hint": "Siren",
+      "decoy": "Nurse",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Surgeon",
+      "hint": "Steady Hands",
+      "decoy": "Doctor",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Pharmacist",
+      "hint": "Side Effects",
+      "decoy": "Doctor",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Coach",
+      "hint": "Clipboard",
+      "decoy": "Referee",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Garbage Collector",
+      "hint": "Recycling",
+      "decoy": "Janitor",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Janitor",
+      "hint": "Keys",
+      "decoy": "Housekeeper",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Receptionist",
+      "hint": "Visitors",
+      "decoy": "Secretary",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Secretary",
+      "hint": "Calendar",
+      "decoy": "Receptionist",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Accountant",
+      "hint": "Spreadsheet",
+      "decoy": "Banker",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Banker",
+      "hint": "Suit",
+      "decoy": "Accountant",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Architect",
+      "hint": "Blueprint",
+      "decoy": "Engineer",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Engineer",
+      "hint": "Calculator",
+      "decoy": "Architect",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Programmer",
+      "hint": "Bugs",
+      "decoy": "Game Developer",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Influencer",
+      "hint": "Selfie",
+      "decoy": "YouTuber",
+      "difficulty": "easy"
+    },
+    {
+      "word": "YouTuber",
+      "hint": "Thumbnail",
+      "decoy": "Streamer",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Model",
+      "hint": "Runway",
+      "decoy": "Actor",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Butcher",
+      "hint": "Sausages",
+      "decoy": "Baker",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Flight Attendant",
+      "hint": "Safety Demo",
+      "decoy": "Pilot",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Detective",
+      "hint": "Trench Coat",
+      "decoy": "Police Officer",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Spy",
+      "hint": "Disguise",
+      "decoy": "Detective",
+      "difficulty": "easy"
+    },
+    {
+      "word": "President",
+      "hint": "Motorcade",
+      "decoy": "Prime Minister",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Prime Minister",
+      "hint": "Debate",
+      "decoy": "President",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Mayor",
+      "hint": "Ribbon",
+      "decoy": "Politician",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Principal",
+      "hint": "Assembly",
+      "decoy": "Teacher",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Security Guard",
+      "hint": "Flashlight",
+      "decoy": "Bodyguard",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Bodyguard",
+      "hint": "Sunglasses",
+      "decoy": "Bouncer",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Lumberjack",
+      "hint": "Flannel",
+      "decoy": "Carpenter",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Gardener",
+      "hint": "Wheelbarrow",
+      "decoy": "Florist",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Florist",
+      "hint": "Valentine's Day",
+      "decoy": "Gardener",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Cowboy",
+      "hint": "Dust",
+      "decoy": "Shepherd",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Tour Guide",
+      "hint": "Umbrella",
+      "decoy": "Travel Agent",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Film Director",
+      "hint": "Megaphone",
+      "decoy": "Producer",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Comedian",
+      "hint": "Open Mic",
+      "decoy": "Clown",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Barista",
+      "hint": "Morning Rush",
+      "decoy": "Bartender",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Personal Trainer",
+      "hint": "Protein",
+      "decoy": "Yoga Instructor",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Professor",
+      "hint": "Office Hours",
+      "decoy": "Teacher",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Rapper",
+      "hint": "Mixtape",
+      "decoy": "Singer",
+      "difficulty": "easy"
+    },
+    {
+      "word": "News Anchor",
+      "hint": "Teleprompter",
+      "decoy": "Weather Forecaster",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Weather Forecaster",
+      "hint": "Green Screen",
+      "decoy": "News Anchor",
+      "difficulty": "easy"
+    },
+    {
+      "word": "CEO",
+      "hint": "Corner Office",
+      "decoy": "Entrepreneur",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Handyman",
+      "hint": "Toolbox",
+      "decoy": "Carpenter",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Tailor",
+      "hint": "Measuring Tape",
+      "decoy": "Fashion Designer",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Fashion Designer",
+      "hint": "Fabric",
+      "decoy": "Tailor",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Juggler",
+      "hint": "Coordination",
+      "decoy": "Acrobat",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Drummer",
+      "hint": "Earplugs",
+      "decoy": "Guitarist",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Guitarist",
+      "hint": "Fingertips",
+      "decoy": "Drummer",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Pianist",
+      "hint": "Recital",
+      "decoy": "Violinist",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Ship Captain",
+      "hint": "Compass",
+      "decoy": "Sailor",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Mascot",
+      "hint": "Hot Costume",
+      "decoy": "Clown",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Real Estate Agent",
+      "hint": "Open House",
+      "decoy": "Car Salesman",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Car Salesman",
+      "hint": "Handshake",
+      "decoy": "Real Estate Agent",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Bank Teller",
+      "hint": "Counter",
+      "decoy": "Cashier",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Web Designer",
+      "hint": "Fonts",
+      "decoy": "Programmer",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Graphic Designer",
+      "hint": "Logo",
+      "decoy": "Illustrator",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Illustrator",
+      "hint": "Sketchbook",
+      "decoy": "Cartoonist",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Cartoonist",
+      "hint": "Newspaper",
+      "decoy": "Animator",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Animator",
+      "hint": "Storyboard",
+      "decoy": "Cartoonist",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Game Developer",
+      "hint": "Playtesting",
+      "decoy": "Programmer",
+      "difficulty": "medium"
+    },
+    {
+      "word": "IT Support",
+      "hint": "Password Reset",
+      "decoy": "Programmer",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Streamer",
+      "hint": "Webcam",
+      "decoy": "YouTuber",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Butler",
+      "hint": "Silver Tray",
+      "decoy": "Housekeeper",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Housekeeper",
+      "hint": "Fresh Towels",
+      "decoy": "Janitor",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Chauffeur",
+      "hint": "Back Seat",
+      "decoy": "Taxi Driver",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Window Cleaner",
+      "hint": "Skyscraper",
+      "decoy": "Painter",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Roofer",
+      "hint": "Rain Gutter",
+      "decoy": "Builder",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Bricklayer",
+      "hint": "Cement",
+      "decoy": "Builder",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Welder",
+      "hint": "Sparks",
+      "decoy": "Blacksmith",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Blacksmith",
+      "hint": "Horseshoes",
+      "decoy": "Welder",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Locksmith",
+      "hint": "Spare Key",
+      "decoy": "Handyman",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Potter",
+      "hint": "Muddy Hands",
+      "decoy": "Sculptor",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Sculptor",
+      "hint": "Marble",
+      "decoy": "Potter",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Jeweler",
+      "hint": "Engagement",
+      "decoy": "Watchmaker",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Archaeologist",
+      "hint": "Dig Site",
+      "decoy": "Historian",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Astronomer",
+      "hint": "Late Nights",
+      "decoy": "Astronaut",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Inventor",
+      "hint": "Patent",
+      "decoy": "Scientist",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Tutor",
+      "hint": "One-on-One",
+      "decoy": "Teacher",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Driving Instructor",
+      "hint": "Parallel Parking",
+      "decoy": "Taxi Driver",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Travel Agent",
+      "hint": "Brochure",
+      "decoy": "Tour Guide",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Translator",
+      "hint": "Dictionary",
+      "decoy": "Tour Guide",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Doorman",
+      "hint": "White Gloves",
+      "decoy": "Bouncer",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Valet",
+      "hint": "Car Keys",
+      "decoy": "Chauffeur",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Bouncer",
+      "hint": "Guest List",
+      "decoy": "Bodyguard",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Politician",
+      "hint": "Campaign",
+      "decoy": "Diplomat",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Producer",
+      "hint": "Budget",
+      "decoy": "Film Director",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Screenwriter",
+      "hint": "Plot Twist",
+      "decoy": "Author",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Mime",
+      "hint": "Face Paint",
+      "decoy": "Clown",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Busker",
+      "hint": "Coins",
+      "decoy": "Musician",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Conductor",
+      "hint": "Tuxedo",
+      "decoy": "Composer",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Composer",
+      "hint": "Sheet Music",
+      "decoy": "Conductor",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Acrobat",
+      "hint": "Flexibility",
+      "decoy": "Tightrope Walker",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Lion Tamer",
+      "hint": "Courage",
+      "decoy": "Ringmaster",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Tattoo Artist",
+      "hint": "Stencil",
+      "decoy": "Barber",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Makeup Artist",
+      "hint": "Brushes",
+      "decoy": "Hairdresser",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Massage Therapist",
+      "hint": "Relaxation",
+      "decoy": "Physiotherapist",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Physiotherapist",
+      "hint": "Stretches",
+      "decoy": "Massage Therapist",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Therapist",
+      "hint": "Couch",
+      "decoy": "Life Coach",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Life Coach",
+      "hint": "Goals",
+      "decoy": "Therapist",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Yoga Instructor",
+      "hint": "Breathing",
+      "decoy": "Personal Trainer",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Swim Coach",
+      "hint": "Stopwatch",
+      "decoy": "Lifeguard",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Midwife",
+      "hint": "Newborn",
+      "decoy": "Nurse",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Optician",
+      "hint": "Blurry",
+      "decoy": "Pharmacist",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Dog Groomer",
+      "hint": "Bath Time",
+      "decoy": "Vet",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Pet Sitter",
+      "hint": "Vacation",
+      "decoy": "Dog Walker",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Beekeeper",
+      "hint": "Smoke",
+      "decoy": "Farmer",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Shepherd",
+      "hint": "Hillside",
+      "decoy": "Cowboy",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Jockey",
+      "hint": "Weight Limit",
+      "decoy": "Cowboy",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Stunt Double",
+      "hint": "Bruises",
+      "decoy": "Actor",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Talk Show Host",
+      "hint": "Late Night",
+      "decoy": "News Anchor",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Game Show Host",
+      "hint": "Contestants",
+      "decoy": "News Anchor",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Radio Host",
+      "hint": "Commercial Break",
+      "decoy": "DJ",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Podcaster",
+      "hint": "Episodes",
+      "decoy": "Radio Host",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Voice Actor",
+      "hint": "Cartoons",
+      "decoy": "Podcaster",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Blogger",
+      "hint": "Comments",
+      "decoy": "Journalist",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Editor",
+      "hint": "Red Pen",
+      "decoy": "Journalist",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Poet",
+      "hint": "Notebook",
+      "decoy": "Author",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Violinist",
+      "hint": "Orchestra",
+      "decoy": "Pianist",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Commentator",
+      "hint": "Press Box",
+      "decoy": "Radio Host",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Umpire",
+      "hint": "Decision",
+      "decoy": "Referee",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Miner",
+      "hint": "Headlamp",
+      "decoy": "Geologist",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Park Ranger",
+      "hint": "Binoculars",
+      "decoy": "Lumberjack",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Ski Instructor",
+      "hint": "Goggles",
+      "decoy": "Mountain Guide",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Mountain Guide",
+      "hint": "Summit",
+      "decoy": "Park Ranger",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Scuba Instructor",
+      "hint": "Hand Signals",
+      "decoy": "Swim Coach",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Ice Cream Man",
+      "hint": "Jingle",
+      "decoy": "Hot Dog Vendor",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Hot Dog Vendor",
+      "hint": "Street Corner",
+      "decoy": "Ice Cream Man",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Caterer",
+      "hint": "Buffet",
+      "decoy": "Chef",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Wedding Planner",
+      "hint": "Seating Chart",
+      "decoy": "Caterer",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Food Critic",
+      "hint": "Tasting",
+      "decoy": "Journalist",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Entrepreneur",
+      "hint": "Startup",
+      "decoy": "CEO",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Interior Designer",
+      "hint": "Mood Board",
+      "decoy": "Architect",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Fortune Teller",
+      "hint": "Tarot Cards",
+      "decoy": "Hypnotist",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Hypnotist",
+      "hint": "Pocket Watch",
+      "decoy": "Magician",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Crossing Guard",
+      "hint": "Stop Sign",
+      "decoy": "Police Officer",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Sheriff",
+      "hint": "Small Town",
+      "decoy": "Police Officer",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Pool Cleaner",
+      "hint": "Chlorine",
+      "decoy": "Gardener",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Face Painter",
+      "hint": "Glitter",
+      "decoy": "Makeup Artist",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Air Traffic Controller",
+      "hint": "Headset",
+      "decoy": "Pilot",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Lighthouse Keeper",
+      "hint": "Storms",
+      "decoy": "Fisherman",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Bellhop",
+      "hint": "Luggage",
+      "decoy": "Concierge",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Concierge",
+      "hint": "Lobby",
+      "decoy": "Receptionist",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Glassblower",
+      "hint": "Furnace",
+      "decoy": "Potter",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Watchmaker",
+      "hint": "Tiny Gears",
+      "decoy": "Jeweler",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Shoemaker",
+      "hint": "Heels",
+      "decoy": "Tailor",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Paleontologist",
+      "hint": "Museum",
+      "decoy": "Archaeologist",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Historian",
+      "hint": "Old Documents",
+      "decoy": "Archaeologist",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Geologist",
+      "hint": "Volcano",
+      "decoy": "Archaeologist",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Curator",
+      "hint": "Exhibition",
+      "decoy": "Historian",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Diplomat",
+      "hint": "Embassy",
+      "decoy": "Politician",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Notary",
+      "hint": "Stamp",
+      "decoy": "Lawyer",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Economist",
+      "hint": "Inflation",
+      "decoy": "Accountant",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Auditor",
+      "hint": "Receipts",
+      "decoy": "Accountant",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Chiropractor",
+      "hint": "Back Pain",
+      "decoy": "Physiotherapist",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Pediatrician",
+      "hint": "Growth Chart",
+      "decoy": "Midwife",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Orthodontist",
+      "hint": "Teenagers",
+      "decoy": "Dentist",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Dental Hygienist",
+      "hint": "Floss",
+      "decoy": "Orthodontist",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Choreographer",
+      "hint": "Eight Count",
+      "decoy": "Dancer",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Ventriloquist",
+      "hint": "Lips",
+      "decoy": "Puppeteer",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Puppeteer",
+      "hint": "Strings",
+      "decoy": "Ventriloquist",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Ringmaster",
+      "hint": "Spotlight",
+      "decoy": "Lion Tamer",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Tightrope Walker",
+      "hint": "Height",
+      "decoy": "Acrobat",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Manicurist",
+      "hint": "Polish",
+      "decoy": "Hairdresser",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Fishmonger",
+      "hint": "Crushed Ice",
+      "decoy": "Butcher",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Botanist",
+      "hint": "Greenhouse",
+      "decoy": "Gardener",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Gondolier",
+      "hint": "Striped Shirt",
+      "decoy": "Sailor",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Chimney Sweep",
+      "hint": "Rooftops",
+      "decoy": "Window Cleaner",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Sound Engineer",
+      "hint": "Mixing Desk",
+      "decoy": "DJ",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Bounty Hunter",
+      "hint": "Wanted Poster",
+      "decoy": "Sheriff",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Stonemason",
+      "hint": "Chisel",
+      "decoy": "Sculptor",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Surveyor",
+      "hint": "Tripod",
+      "decoy": "Architect",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Calligrapher",
+      "hint": "Ink Pen",
+      "decoy": "Illustrator",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Stenographer",
+      "hint": "Courtroom",
+      "decoy": "Secretary",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Toymaker",
+      "hint": "Workshop",
+      "decoy": "Carpenter",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Chocolatier",
+      "hint": "Truffles",
+      "decoy": "Baker",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Tree Surgeon",
+      "hint": "Chainsaw",
+      "decoy": "Lumberjack",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Marine Biologist",
+      "hint": "Wetsuit",
+      "decoy": "Scuba Instructor",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Telemarketer",
+      "hint": "Dinner Time",
+      "decoy": "Receptionist",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Auctioneer",
+      "hint": "Fast Talking",
+      "decoy": "Car Salesman",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Stockbroker",
+      "hint": "Bull Market",
+      "decoy": "Banker",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Insurance Agent",
+      "hint": "Fine Print",
+      "decoy": "Banker",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Customs Officer",
+      "hint": "Declaration",
+      "decoy": "Security Guard",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Lab Technician",
+      "hint": "Samples",
+      "decoy": "Scientist",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Nutritionist",
+      "hint": "Food Diary",
+      "decoy": "Personal Trainer",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Exterminator",
+      "hint": "Spray Can",
+      "decoy": "Janitor",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Groundskeeper",
+      "hint": "Lawn Mower",
+      "decoy": "Gardener",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Crane Operator",
+      "hint": "Heights",
+      "decoy": "Builder",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Forklift Driver",
+      "hint": "Warehouse",
+      "decoy": "Trucker",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Social Worker",
+      "hint": "Home Visit",
+      "decoy": "Therapist",
+      "difficulty": "hard"
+    }
+  ]
+}

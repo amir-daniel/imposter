@@ -1,0 +1,1507 @@
+{
+  "id": "places",
+  "name": "Places",
+  "emoji": "🏛️",
+  "words": [
+    {
+      "word": "Library",
+      "hint": "Silence",
+      "decoy": "Bookstore",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Airport",
+      "hint": "Passport",
+      "decoy": "Train Station",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Hospital",
+      "hint": "Visiting Hours",
+      "decoy": "Clinic",
+      "difficulty": "easy"
+    },
+    {
+      "word": "School",
+      "hint": "Homework",
+      "decoy": "University",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Zoo",
+      "hint": "Feeding Time",
+      "decoy": "Aquarium",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Casino",
+      "hint": "Jackpot",
+      "decoy": "Arcade",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Prison",
+      "hint": "Sentence",
+      "decoy": "Police Station",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Bakery",
+      "hint": "Flour",
+      "decoy": "Cafe",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Gym",
+      "hint": "Sweat",
+      "decoy": "Yoga Studio",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Kitchen",
+      "hint": "Apron",
+      "decoy": "Dining Room",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Attic",
+      "hint": "Dust",
+      "decoy": "Basement",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Basement",
+      "hint": "Spiders",
+      "decoy": "Attic",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Beach",
+      "hint": "Sunburn",
+      "decoy": "Swimming Pool",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Campsite",
+      "hint": "Sleeping Bag",
+      "decoy": "Cabin",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Ski Resort",
+      "hint": "Goggles",
+      "decoy": "Ice Rink",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Theme Park",
+      "hint": "Long Lines",
+      "decoy": "Carnival",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Train Station",
+      "hint": "Timetable",
+      "decoy": "Airport",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Gas Station",
+      "hint": "Road Trip",
+      "decoy": "Car Wash",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Supermarket",
+      "hint": "Receipt",
+      "decoy": "Convenience Store",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Restaurant",
+      "hint": "Reservation",
+      "decoy": "Diner",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Cafe",
+      "hint": "Free Wi-Fi",
+      "decoy": "Bakery",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Cinema",
+      "hint": "Usher",
+      "decoy": "Theater",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Theater",
+      "hint": "Applause",
+      "decoy": "Opera House",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Museum",
+      "hint": "Glass Case",
+      "decoy": "Art Gallery",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Art Gallery",
+      "hint": "Canvas",
+      "decoy": "Museum",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Aquarium",
+      "hint": "Jellyfish",
+      "decoy": "Zoo",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Bank",
+      "hint": "Interest",
+      "decoy": "Post Office",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Post Office",
+      "hint": "Parcels",
+      "decoy": "Bank",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Police Station",
+      "hint": "Uniform",
+      "decoy": "Prison",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Fire Station",
+      "hint": "Siren",
+      "decoy": "Hospital",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Church",
+      "hint": "Sunday",
+      "decoy": "Cathedral",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Hotel",
+      "hint": "Check-In",
+      "decoy": "Hostel",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Motel",
+      "hint": "Vacancy",
+      "decoy": "Hotel",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Hostel",
+      "hint": "Backpacker",
+      "decoy": "Dormitory",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Farm",
+      "hint": "Harvest",
+      "decoy": "Ranch",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Barn",
+      "hint": "Pitchfork",
+      "decoy": "Stable",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Vineyard",
+      "hint": "Barrels",
+      "decoy": "Brewery",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Brewery",
+      "hint": "Tasting",
+      "decoy": "Vineyard",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Pub",
+      "hint": "Darts",
+      "decoy": "Sports Bar",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Nightclub",
+      "hint": "Bouncer",
+      "decoy": "Karaoke Bar",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Karaoke Bar",
+      "hint": "Off-Key",
+      "decoy": "Nightclub",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Bowling Alley",
+      "hint": "Rental Shoes",
+      "decoy": "Arcade",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Arcade",
+      "hint": "Tokens",
+      "decoy": "Bowling Alley",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Stadium",
+      "hint": "Floodlights",
+      "decoy": "Racetrack",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Racetrack",
+      "hint": "Grandstand",
+      "decoy": "Stadium",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Golf Course",
+      "hint": "Polo Shirt",
+      "decoy": "Tennis Court",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Tennis Court",
+      "hint": "Net",
+      "decoy": "Golf Course",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Swimming Pool",
+      "hint": "Lifeguard",
+      "decoy": "Water Park",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Water Park",
+      "hint": "Flip-Flops",
+      "decoy": "Swimming Pool",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Ice Rink",
+      "hint": "Wobbly Legs",
+      "decoy": "Skate Park",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Skate Park",
+      "hint": "Helmets",
+      "decoy": "Playground",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Playground",
+      "hint": "Scraped Knee",
+      "decoy": "Kindergarten",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Kindergarten",
+      "hint": "Nap Time",
+      "decoy": "Playground",
+      "difficulty": "easy"
+    },
+    {
+      "word": "University",
+      "hint": "Graduation",
+      "decoy": "High School",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Classroom",
+      "hint": "Raised Hand",
+      "decoy": "Lecture Hall",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Office",
+      "hint": "Deadline",
+      "decoy": "Call Center",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Conference Room",
+      "hint": "Projector",
+      "decoy": "Classroom",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Bathroom",
+      "hint": "Toothbrush",
+      "decoy": "Laundry Room",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Bedroom",
+      "hint": "Alarm Clock",
+      "decoy": "Living Room",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Living Room",
+      "hint": "Remote Control",
+      "decoy": "Bedroom",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Dining Room",
+      "hint": "Tablecloth",
+      "decoy": "Kitchen",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Garage",
+      "hint": "Toolbox",
+      "decoy": "Workshop",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Garden Shed",
+      "hint": "Lawnmower",
+      "decoy": "Garage",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Laundromat",
+      "hint": "Lost Socks",
+      "decoy": "Dry Cleaner",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Dry Cleaner",
+      "hint": "Stains",
+      "decoy": "Laundromat",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Hair Salon",
+      "hint": "Gossip",
+      "decoy": "Barbershop",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Barbershop",
+      "hint": "Razor",
+      "decoy": "Hair Salon",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Spa",
+      "hint": "Cucumber",
+      "decoy": "Sauna",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Sauna",
+      "hint": "Wooden Bench",
+      "decoy": "Steam Room",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Dentist Office",
+      "hint": "Open Wide",
+      "decoy": "Clinic",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Clinic",
+      "hint": "Appointment",
+      "decoy": "Hospital",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Pharmacy",
+      "hint": "Cough Syrup",
+      "decoy": "Clinic",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Vet Clinic",
+      "hint": "Leash",
+      "decoy": "Pet Shop",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Pet Shop",
+      "hint": "Goldfish",
+      "decoy": "Vet Clinic",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Bookstore",
+      "hint": "Paperback",
+      "decoy": "Library",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Toy Shop",
+      "hint": "Wish List",
+      "decoy": "Candy Store",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Candy Store",
+      "hint": "Sweet Tooth",
+      "decoy": "Ice Cream Shop",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Ice Cream Shop",
+      "hint": "Brain Freeze",
+      "decoy": "Candy Store",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Flower Shop",
+      "hint": "Valentine",
+      "decoy": "Garden Center",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Greenhouse",
+      "hint": "Seedlings",
+      "decoy": "Botanical Garden",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Botanical Garden",
+      "hint": "Orchids",
+      "decoy": "Greenhouse",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Butcher Shop",
+      "hint": "Cleaver",
+      "decoy": "Deli",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Deli",
+      "hint": "Pickles",
+      "decoy": "Butcher Shop",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Fish Market",
+      "hint": "Seagulls",
+      "decoy": "Harbor",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Farmers Market",
+      "hint": "Organic",
+      "decoy": "Grocery Store",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Flea Market",
+      "hint": "Haggling",
+      "decoy": "Antique Shop",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Antique Shop",
+      "hint": "Grandfather Clock",
+      "decoy": "Thrift Store",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Thrift Store",
+      "hint": "Donations",
+      "decoy": "Flea Market",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Pawn Shop",
+      "hint": "Quick Cash",
+      "decoy": "Thrift Store",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Shopping Mall",
+      "hint": "Escalator",
+      "decoy": "Department Store",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Department Store",
+      "hint": "Perfume",
+      "decoy": "Shopping Mall",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Food Court",
+      "hint": "Plastic Trays",
+      "decoy": "Cafeteria",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Cafeteria",
+      "hint": "Lunch Line",
+      "decoy": "Food Court",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Diner",
+      "hint": "Jukebox",
+      "decoy": "Cafe",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Pizzeria",
+      "hint": "Delivery",
+      "decoy": "Bakery",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Sushi Bar",
+      "hint": "Conveyor Belt",
+      "decoy": "Pizzeria",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Steakhouse",
+      "hint": "Medium Rare",
+      "decoy": "Diner",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Bus Stop",
+      "hint": "Bench",
+      "decoy": "Taxi Stand",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Subway Station",
+      "hint": "Rush Hour",
+      "decoy": "Bus Stop",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Harbor",
+      "hint": "Anchor",
+      "decoy": "Marina",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Marina",
+      "hint": "Yachts",
+      "decoy": "Harbor",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Lighthouse",
+      "hint": "Spiral Stairs",
+      "decoy": "Windmill",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Windmill",
+      "hint": "Tulips",
+      "decoy": "Lighthouse",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Castle",
+      "hint": "Knights",
+      "decoy": "Palace",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Palace",
+      "hint": "Throne",
+      "decoy": "Mansion",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Mansion",
+      "hint": "Butler",
+      "decoy": "Palace",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Cabin",
+      "hint": "Firewood",
+      "decoy": "Treehouse",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Treehouse",
+      "hint": "Secret Club",
+      "decoy": "Cabin",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Igloo",
+      "hint": "Arctic",
+      "decoy": "Tent",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Haunted House",
+      "hint": "Cobwebs",
+      "decoy": "Cemetery",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Cemetery",
+      "hint": "Wreath",
+      "decoy": "Haunted House",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Courthouse",
+      "hint": "Oath",
+      "decoy": "Police Station",
+      "difficulty": "medium"
+    },
+    {
+      "word": "City Hall",
+      "hint": "Red Tape",
+      "decoy": "Courthouse",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Embassy",
+      "hint": "Flagpole",
+      "decoy": "Consulate",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Army Base",
+      "hint": "Salute",
+      "decoy": "Boot Camp",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Space Station",
+      "hint": "Orbit",
+      "decoy": "Observatory",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Observatory",
+      "hint": "Dome",
+      "decoy": "Planetarium",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Planetarium",
+      "hint": "Reclining Seats",
+      "decoy": "Observatory",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Laboratory",
+      "hint": "White Coat",
+      "decoy": "Pharmacy",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Factory",
+      "hint": "Night Shift",
+      "decoy": "Warehouse",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Warehouse",
+      "hint": "Forklift",
+      "decoy": "Factory",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Construction Site",
+      "hint": "Hard Hat",
+      "decoy": "Coal Mine",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Junkyard",
+      "hint": "Rust",
+      "decoy": "Recycling Center",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Recycling Center",
+      "hint": "Bottles",
+      "decoy": "Junkyard",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Coal Mine",
+      "hint": "Headlamp",
+      "decoy": "Quarry",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Oil Rig",
+      "hint": "Drilling",
+      "decoy": "Coal Mine",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Power Plant",
+      "hint": "Turbines",
+      "decoy": "Wind Farm",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Sewer",
+      "hint": "Rats",
+      "decoy": "Basement",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Bunker",
+      "hint": "Canned Food",
+      "decoy": "Basement",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Wine Cellar",
+      "hint": "Cork",
+      "decoy": "Vineyard",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Circus",
+      "hint": "Tightrope",
+      "decoy": "Carnival",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Carnival",
+      "hint": "Cotton Candy",
+      "decoy": "Theme Park",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Escape Room",
+      "hint": "Countdown",
+      "decoy": "Haunted House",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Movie Set",
+      "hint": "Retakes",
+      "decoy": "TV Studio",
+      "difficulty": "medium"
+    },
+    {
+      "word": "TV Studio",
+      "hint": "Live Audience",
+      "decoy": "Movie Set",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Radio Station",
+      "hint": "Headphones",
+      "decoy": "Recording Studio",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Recording Studio",
+      "hint": "Mixing Desk",
+      "decoy": "Radio Station",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Concert Hall",
+      "hint": "Encore",
+      "decoy": "Opera House",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Opera House",
+      "hint": "Tuxedo",
+      "decoy": "Concert Hall",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Ballroom",
+      "hint": "Waltz",
+      "decoy": "Dance Studio",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Dance Studio",
+      "hint": "Mirrors",
+      "decoy": "Gym",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Yoga Studio",
+      "hint": "Bare Feet",
+      "decoy": "Spa",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Locker Room",
+      "hint": "Smelly Socks",
+      "decoy": "Gym",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Waiting Room",
+      "hint": "Old Magazines",
+      "decoy": "Lobby",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Lobby",
+      "hint": "Revolving Door",
+      "decoy": "Waiting Room",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Nursery",
+      "hint": "Lullaby",
+      "decoy": "Bedroom",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Closet",
+      "hint": "Hangers",
+      "decoy": "Pantry",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Pantry",
+      "hint": "Midnight Snack",
+      "decoy": "Kitchen",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Balcony",
+      "hint": "Potted Plants",
+      "decoy": "Rooftop",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Rooftop",
+      "hint": "Skyline",
+      "decoy": "Balcony",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Porch",
+      "hint": "Rocking Chair",
+      "decoy": "Balcony",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Backyard",
+      "hint": "Barbecue",
+      "decoy": "Garden",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Parking Lot",
+      "hint": "Car Alarm",
+      "decoy": "Gas Station",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Car Wash",
+      "hint": "Bubbles",
+      "decoy": "Gas Station",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Rest Stop",
+      "hint": "Vending Machine",
+      "decoy": "Gas Station",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Cathedral",
+      "hint": "Stained Glass",
+      "decoy": "Monastery",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Monastery",
+      "hint": "Chanting",
+      "decoy": "Cathedral",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Temple",
+      "hint": "Incense",
+      "decoy": "Monastery",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Operating Room",
+      "hint": "Scrubs",
+      "decoy": "Dentist Office",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Retirement Home",
+      "hint": "Bingo",
+      "decoy": "Hospital",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Boarding School",
+      "hint": "Homesick",
+      "decoy": "Summer Camp",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Summer Camp",
+      "hint": "Bunk Beds",
+      "decoy": "Boarding School",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Dormitory",
+      "hint": "Roommate",
+      "decoy": "Hostel",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Apartment",
+      "hint": "Landlord",
+      "decoy": "Dormitory",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Penthouse",
+      "hint": "Private Elevator",
+      "decoy": "Mansion",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Dungeon",
+      "hint": "Chains",
+      "decoy": "Prison",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Wax Museum",
+      "hint": "Selfies",
+      "decoy": "Art Gallery",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Ranch",
+      "hint": "Lasso",
+      "decoy": "Farm",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Stable",
+      "hint": "Saddle",
+      "decoy": "Barn",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Kennel",
+      "hint": "Barking",
+      "decoy": "Pet Shop",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Chicken Coop",
+      "hint": "Feathers",
+      "decoy": "Barn",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Orchard",
+      "hint": "Cider",
+      "decoy": "Vineyard",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Pier",
+      "hint": "Fishing Rods",
+      "decoy": "Boardwalk",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Boardwalk",
+      "hint": "Planks",
+      "decoy": "Pier",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Stock Exchange",
+      "hint": "Ticker Tape",
+      "decoy": "Bank",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Auction House",
+      "hint": "Gavel",
+      "decoy": "Antique Shop",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Newsroom",
+      "hint": "Scoop",
+      "decoy": "TV Studio",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Call Center",
+      "hint": "On Hold",
+      "decoy": "Office",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Car Dealership",
+      "hint": "Test Drive",
+      "decoy": "Garage",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Hardware Store",
+      "hint": "Nails",
+      "decoy": "Garden Center",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Tattoo Parlor",
+      "hint": "Ink",
+      "decoy": "Barbershop",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Jewelry Store",
+      "hint": "Engagement",
+      "decoy": "Pawn Shop",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Boutique",
+      "hint": "Mannequin",
+      "decoy": "Department Store",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Gift Shop",
+      "hint": "Postcards",
+      "decoy": "Duty Free",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Clock Tower",
+      "hint": "Pigeons",
+      "decoy": "Lighthouse",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Border Crossing",
+      "hint": "Customs",
+      "decoy": "Airport",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Safari Park",
+      "hint": "Binoculars",
+      "decoy": "Zoo",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Boxing Ring",
+      "hint": "Bell",
+      "decoy": "Dojo",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Dojo",
+      "hint": "Bowing",
+      "decoy": "Boxing Ring",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Bazaar",
+      "hint": "Spices",
+      "decoy": "Flea Market",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Control Tower",
+      "hint": "Radar",
+      "decoy": "Lighthouse",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Hangar",
+      "hint": "Propellers",
+      "decoy": "Warehouse",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Shipyard",
+      "hint": "Welding",
+      "decoy": "Harbor",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Chocolate Factory",
+      "hint": "Sweet Smell",
+      "decoy": "Candy Store",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Parliament",
+      "hint": "Debate",
+      "decoy": "City Hall",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Wedding Venue",
+      "hint": "First Dance",
+      "decoy": "Ballroom",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Lemonade Stand",
+      "hint": "Pocket Money",
+      "decoy": "Food Truck",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Eiffel Tower",
+      "hint": "Iron",
+      "decoy": "Big Ben",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Big Ben",
+      "hint": "Chimes",
+      "decoy": "Tower Bridge",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Statue of Liberty",
+      "hint": "Torch",
+      "decoy": "Christ the Redeemer",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Great Wall",
+      "hint": "Dynasty",
+      "decoy": "Forbidden City",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Pyramids",
+      "hint": "Camels",
+      "decoy": "Sphinx",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Sphinx",
+      "hint": "Riddle",
+      "decoy": "Pyramids",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Colosseum",
+      "hint": "Lions",
+      "decoy": "Parthenon",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Stonehenge",
+      "hint": "Solstice",
+      "decoy": "Pyramids",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Taj Mahal",
+      "hint": "Marble",
+      "decoy": "Angkor Wat",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Machu Picchu",
+      "hint": "Terraces",
+      "decoy": "Chichen Itza",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Chichen Itza",
+      "hint": "Jungle",
+      "decoy": "Machu Picchu",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Mount Rushmore",
+      "hint": "Granite",
+      "decoy": "Statue of Liberty",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Golden Gate Bridge",
+      "hint": "Fog",
+      "decoy": "Alcatraz",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Alcatraz",
+      "hint": "Escape",
+      "decoy": "Tower of London",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Tower of London",
+      "hint": "Ravens",
+      "decoy": "Buckingham Palace",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Buckingham Palace",
+      "hint": "Corgis",
+      "decoy": "Windsor Castle",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Palace of Versailles",
+      "hint": "Chandeliers",
+      "decoy": "Windsor Castle",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Leaning Tower",
+      "hint": "Gravity",
+      "decoy": "Big Ben",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Sydney Opera House",
+      "hint": "Sails",
+      "decoy": "Burj Khalifa",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Burj Khalifa",
+      "hint": "Elevators",
+      "decoy": "Empire State Building",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Empire State Building",
+      "hint": "Observation Deck",
+      "decoy": "Burj Khalifa",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Times Square",
+      "hint": "Billboards",
+      "decoy": "Piccadilly Circus",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Hollywood Sign",
+      "hint": "Movie Stars",
+      "decoy": "Walk of Fame",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Central Park",
+      "hint": "Joggers",
+      "decoy": "Times Square",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Christ the Redeemer",
+      "hint": "Open Arms",
+      "decoy": "Statue of Liberty",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Parthenon",
+      "hint": "Columns",
+      "decoy": "Colosseum",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Notre Dame",
+      "hint": "Gargoyles",
+      "decoy": "Sagrada Familia",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Sagrada Familia",
+      "hint": "Unfinished",
+      "decoy": "Notre Dame",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Louvre",
+      "hint": "Masterpieces",
+      "decoy": "British Museum",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Arc de Triomphe",
+      "hint": "Roundabout",
+      "decoy": "Brandenburg Gate",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Brandenburg Gate",
+      "hint": "Chariot",
+      "decoy": "Arc de Triomphe",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Berlin Wall",
+      "hint": "Graffiti",
+      "decoy": "Brandenburg Gate",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Kremlin",
+      "hint": "Onion Domes",
+      "decoy": "Forbidden City",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Red Square",
+      "hint": "Parade",
+      "decoy": "Kremlin",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Forbidden City",
+      "hint": "Emperor",
+      "decoy": "Kremlin",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Petra",
+      "hint": "Pink Stone",
+      "decoy": "Machu Picchu",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Angkor Wat",
+      "hint": "Tree Roots",
+      "decoy": "Taj Mahal",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Tower Bridge",
+      "hint": "Thames",
+      "decoy": "Big Ben",
+      "difficulty": "medium"
+    },
+    {
+      "word": "London Eye",
+      "hint": "Capsules",
+      "decoy": "Tower Bridge",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Trevi Fountain",
+      "hint": "Wishes",
+      "decoy": "Colosseum",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Sistine Chapel",
+      "hint": "Neck Ache",
+      "decoy": "Notre Dame",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Hagia Sophia",
+      "hint": "Mosaics",
+      "decoy": "Blue Mosque",
+      "difficulty": "hard"
+    },
+    {
+      "word": "White House",
+      "hint": "Bodyguards",
+      "decoy": "Buckingham Palace",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Pentagon",
+      "hint": "Generals",
+      "decoy": "White House",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Disneyland",
+      "hint": "Fireworks",
+      "decoy": "Universal Studios",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Space Needle",
+      "hint": "Revolving Restaurant",
+      "decoy": "CN Tower",
+      "difficulty": "hard"
+    },
+    {
+      "word": "CN Tower",
+      "hint": "Glass Floor",
+      "decoy": "Space Needle",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Petronas Towers",
+      "hint": "Steel Spires",
+      "decoy": "Burj Khalifa",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Hoover Dam",
+      "hint": "Concrete",
+      "decoy": "Golden Gate Bridge",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Westminster Abbey",
+      "hint": "Royal Wedding",
+      "decoy": "Notre Dame",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Terracotta Army",
+      "hint": "Excavation",
+      "decoy": "Pyramids",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Lincoln Memorial",
+      "hint": "Reflecting Pool",
+      "decoy": "Mount Rushmore",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Pompeii",
+      "hint": "Lost City",
+      "decoy": "Colosseum",
+      "difficulty": "medium"
+    }
+  ]
+}

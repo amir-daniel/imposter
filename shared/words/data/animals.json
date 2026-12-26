@@ -1,0 +1,1327 @@
+{
+  "id": "animals",
+  "name": "Animals",
+  "emoji": "🦊",
+  "words": [
+    {
+      "word": "Dog",
+      "hint": "Loyal",
+      "decoy": "Cat",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Cat",
+      "hint": "Yarn",
+      "decoy": "Dog",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Lion",
+      "hint": "Savanna",
+      "decoy": "Tiger",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Tiger",
+      "hint": "Jungle",
+      "decoy": "Leopard",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Elephant",
+      "hint": "Circus",
+      "decoy": "Rhino",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Giraffe",
+      "hint": "Treetops",
+      "decoy": "Zebra",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Zebra",
+      "hint": "Stripes",
+      "decoy": "Horse",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Monkey",
+      "hint": "Banana",
+      "decoy": "Chimpanzee",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Gorilla",
+      "hint": "Strength",
+      "decoy": "Orangutan",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Chimpanzee",
+      "hint": "Grooming",
+      "decoy": "Gorilla",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Orangutan",
+      "hint": "Long Arms",
+      "decoy": "Chimpanzee",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Lemur",
+      "hint": "Striped Tail",
+      "decoy": "Monkey",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Baboon",
+      "hint": "Troop",
+      "decoy": "Monkey",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Gibbon",
+      "hint": "Swinging",
+      "decoy": "Orangutan",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Polar Bear",
+      "hint": "Iceberg",
+      "decoy": "Penguin",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Grizzly Bear",
+      "hint": "Salmon",
+      "decoy": "Wolf",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Panda",
+      "hint": "Black And White",
+      "decoy": "Koala",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Koala",
+      "hint": "Sleepy",
+      "decoy": "Kangaroo",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Kangaroo",
+      "hint": "Boxing",
+      "decoy": "Koala",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Wombat",
+      "hint": "Australia",
+      "decoy": "Badger",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Platypus",
+      "hint": "Egg Laying",
+      "decoy": "Beaver",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Tasmanian Devil",
+      "hint": "Whirlwind",
+      "decoy": "Wolverine",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Dingo",
+      "hint": "Outback",
+      "decoy": "Coyote",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Sloth",
+      "hint": "Upside Down",
+      "decoy": "Koala",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Bat",
+      "hint": "Cave",
+      "decoy": "Owl",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Owl",
+      "hint": "Wisdom",
+      "decoy": "Hawk",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Horse",
+      "hint": "Saddle",
+      "decoy": "Donkey",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Pony",
+      "hint": "Birthday Party",
+      "decoy": "Horse",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Donkey",
+      "hint": "Stubborn",
+      "decoy": "Horse",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Mule",
+      "hint": "Mountain Trail",
+      "decoy": "Donkey",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Cow",
+      "hint": "Pasture",
+      "decoy": "Goat",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Bull",
+      "hint": "Rodeo",
+      "decoy": "Bison",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Pig",
+      "hint": "Mud",
+      "decoy": "Boar",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Sheep",
+      "hint": "Counting",
+      "decoy": "Goat",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Goat",
+      "hint": "Climbing",
+      "decoy": "Sheep",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Chicken",
+      "hint": "Barnyard",
+      "decoy": "Turkey",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Rooster",
+      "hint": "Sunrise",
+      "decoy": "Chicken",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Duck",
+      "hint": "Pond",
+      "decoy": "Goose",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Goose",
+      "hint": "Honking",
+      "decoy": "Swan",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Swan",
+      "hint": "Ballet",
+      "decoy": "Goose",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Flamingo",
+      "hint": "One Leg",
+      "decoy": "Pelican",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Pelican",
+      "hint": "Pier",
+      "decoy": "Seagull",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Stork",
+      "hint": "Newborn",
+      "decoy": "Crane",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Crane",
+      "hint": "Origami",
+      "decoy": "Stork",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Parrot",
+      "hint": "Rainforest",
+      "decoy": "Toucan",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Toucan",
+      "hint": "Cereal",
+      "decoy": "Parrot",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Cockatoo",
+      "hint": "Crest",
+      "decoy": "Parrot",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Parakeet",
+      "hint": "Cage",
+      "decoy": "Canary",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Penguin",
+      "hint": "Ice",
+      "decoy": "Puffin",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Puffin",
+      "hint": "Sea Cliff",
+      "decoy": "Penguin",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Eagle",
+      "hint": "Freedom",
+      "decoy": "Hawk",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Hawk",
+      "hint": "Eyesight",
+      "decoy": "Falcon",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Falcon",
+      "hint": "Fastest",
+      "decoy": "Eagle",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Vulture",
+      "hint": "Circling",
+      "decoy": "Crow",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Crow",
+      "hint": "Cornfield",
+      "decoy": "Raven",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Raven",
+      "hint": "Gothic",
+      "decoy": "Crow",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Magpie",
+      "hint": "Shiny Things",
+      "decoy": "Raven",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Pigeon",
+      "hint": "Statue",
+      "decoy": "Dove",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Dove",
+      "hint": "Wedding",
+      "decoy": "Pigeon",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Peacock",
+      "hint": "Show Off",
+      "decoy": "Turkey",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Pheasant",
+      "hint": "Hunting Season",
+      "decoy": "Quail",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Hummingbird",
+      "hint": "Nectar",
+      "decoy": "Butterfly",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Woodpecker",
+      "hint": "Drilling",
+      "decoy": "Robin",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Robin",
+      "hint": "Spring",
+      "decoy": "Sparrow",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Sparrow",
+      "hint": "Rooftop",
+      "decoy": "Robin",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Seagull",
+      "hint": "Fries",
+      "decoy": "Pigeon",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Ostrich",
+      "hint": "Sand",
+      "decoy": "Emu",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Emu",
+      "hint": "Long Legs",
+      "decoy": "Ostrich",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Canary",
+      "hint": "Coal Mine",
+      "decoy": "Parakeet",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Nightingale",
+      "hint": "Serenade",
+      "decoy": "Canary",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Albatross",
+      "hint": "Wingspan",
+      "decoy": "Seagull",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Kingfisher",
+      "hint": "Riverbank",
+      "decoy": "Hummingbird",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Shark",
+      "hint": "Fin",
+      "decoy": "Dolphin",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Dolphin",
+      "hint": "Clever",
+      "decoy": "Orca",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Orca",
+      "hint": "Pod",
+      "decoy": "Dolphin",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Whale",
+      "hint": "Harpoon",
+      "decoy": "Shark",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Beluga",
+      "hint": "Smiling",
+      "decoy": "Narwhal",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Narwhal",
+      "hint": "Arctic",
+      "decoy": "Walrus",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Walrus",
+      "hint": "Mustache",
+      "decoy": "Seal",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Seal",
+      "hint": "Clapping",
+      "decoy": "Sea Lion",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Manatee",
+      "hint": "Gentle Giant",
+      "decoy": "Walrus",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Octopus",
+      "hint": "Ink",
+      "decoy": "Squid",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Squid",
+      "hint": "Deep Sea",
+      "decoy": "Octopus",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Jellyfish",
+      "hint": "Sting",
+      "decoy": "Octopus",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Starfish",
+      "hint": "Tide Pool",
+      "decoy": "Crab",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Crab",
+      "hint": "Sideways",
+      "decoy": "Lobster",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Lobster",
+      "hint": "Pinch",
+      "decoy": "Crab",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Seahorse",
+      "hint": "Dad",
+      "decoy": "Starfish",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Clownfish",
+      "hint": "Coral",
+      "decoy": "Goldfish",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Goldfish",
+      "hint": "Short Memory",
+      "decoy": "Clownfish",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Koi",
+      "hint": "Japanese Garden",
+      "decoy": "Goldfish",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Salmon",
+      "hint": "Upstream",
+      "decoy": "Trout",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Trout",
+      "hint": "Fly Fishing",
+      "decoy": "Salmon",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Piranha",
+      "hint": "Frenzy",
+      "decoy": "Shark",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Eel",
+      "hint": "Slippery",
+      "decoy": "Snake",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Catfish",
+      "hint": "Whiskers",
+      "decoy": "Carp",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Swordfish",
+      "hint": "Fencing",
+      "decoy": "Narwhal",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Hammerhead",
+      "hint": "Toolbox",
+      "decoy": "Swordfish",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Pufferfish",
+      "hint": "Balloon",
+      "decoy": "Sea Urchin",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Stingray",
+      "hint": "Gliding",
+      "decoy": "Manta Ray",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Anglerfish",
+      "hint": "Lantern",
+      "decoy": "Jellyfish",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Blobfish",
+      "hint": "Ugliest",
+      "decoy": "Anglerfish",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Sea Urchin",
+      "hint": "Pincushion",
+      "decoy": "Starfish",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Barnacle",
+      "hint": "Ship Hull",
+      "decoy": "Mussel",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Krill",
+      "hint": "Whale Snack",
+      "decoy": "Shrimp",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Turtle",
+      "hint": "Shell",
+      "decoy": "Tortoise",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Tortoise",
+      "hint": "Slow And Steady",
+      "decoy": "Turtle",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Frog",
+      "hint": "Lily Pad",
+      "decoy": "Toad",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Toad",
+      "hint": "Warts",
+      "decoy": "Frog",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Tadpole",
+      "hint": "Transformation",
+      "decoy": "Caterpillar",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Salamander",
+      "hint": "Damp Log",
+      "decoy": "Lizard",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Axolotl",
+      "hint": "Mexico",
+      "decoy": "Salamander",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Snake",
+      "hint": "Hiss",
+      "decoy": "Lizard",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Cobra",
+      "hint": "Flute",
+      "decoy": "Rattlesnake",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Python",
+      "hint": "Squeeze",
+      "decoy": "Anaconda",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Rattlesnake",
+      "hint": "Maraca",
+      "decoy": "Cobra",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Lizard",
+      "hint": "Sunbathing",
+      "decoy": "Gecko",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Gecko",
+      "hint": "Sticky",
+      "decoy": "Chameleon",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Chameleon",
+      "hint": "Disguise",
+      "decoy": "Gecko",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Iguana",
+      "hint": "Heat Lamp",
+      "decoy": "Chameleon",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Komodo Dragon",
+      "hint": "Island",
+      "decoy": "Iguana",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Crocodile",
+      "hint": "Tears",
+      "decoy": "Alligator",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Alligator",
+      "hint": "Swamp",
+      "decoy": "Crocodile",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Dinosaur",
+      "hint": "Museum",
+      "decoy": "Mammoth",
+      "difficulty": "easy"
+    },
+    {
+      "word": "T-Rex",
+      "hint": "Roar",
+      "decoy": "Velociraptor",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Velociraptor",
+      "hint": "Pack Hunter",
+      "decoy": "T-Rex",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Triceratops",
+      "hint": "Horns",
+      "decoy": "Stegosaurus",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Stegosaurus",
+      "hint": "Plates",
+      "decoy": "Triceratops",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Brachiosaurus",
+      "hint": "Long Neck",
+      "decoy": "Giraffe",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Pterodactyl",
+      "hint": "Soaring",
+      "decoy": "Bat",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Mammoth",
+      "hint": "Ice Age",
+      "decoy": "Elephant",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Dodo",
+      "hint": "Extinct",
+      "decoy": "Penguin",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Bee",
+      "hint": "Flowers",
+      "decoy": "Wasp",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Wasp",
+      "hint": "Picnic",
+      "decoy": "Bee",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Hornet",
+      "hint": "Nest",
+      "decoy": "Wasp",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Butterfly",
+      "hint": "Garden",
+      "decoy": "Moth",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Moth",
+      "hint": "Lamp",
+      "decoy": "Butterfly",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Caterpillar",
+      "hint": "Hungry",
+      "decoy": "Worm",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Worm",
+      "hint": "Early Bird",
+      "decoy": "Slug",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Slug",
+      "hint": "Salt",
+      "decoy": "Snail",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Snail",
+      "hint": "Slime",
+      "decoy": "Slug",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Ant",
+      "hint": "Colony",
+      "decoy": "Termite",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Termite",
+      "hint": "Woodwork",
+      "decoy": "Ant",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Spider",
+      "hint": "Halloween",
+      "decoy": "Scorpion",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Tarantula",
+      "hint": "Hairy",
+      "decoy": "Scorpion",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Scorpion",
+      "hint": "Desert",
+      "decoy": "Tarantula",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Mosquito",
+      "hint": "Itchy",
+      "decoy": "Fly",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Fly",
+      "hint": "Swatter",
+      "decoy": "Mosquito",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Flea",
+      "hint": "Scratching",
+      "decoy": "Tick",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Tick",
+      "hint": "Long Grass",
+      "decoy": "Flea",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Lice",
+      "hint": "Comb",
+      "decoy": "Flea",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Ladybug",
+      "hint": "Lucky",
+      "decoy": "Beetle",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Beetle",
+      "hint": "Hard Shell",
+      "decoy": "Cockroach",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Firefly",
+      "hint": "Summer Night",
+      "decoy": "Moth",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Grasshopper",
+      "hint": "Chirping",
+      "decoy": "Cricket",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Locust",
+      "hint": "Plague",
+      "decoy": "Grasshopper",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Cicada",
+      "hint": "Summer Noise",
+      "decoy": "Cricket",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Dragonfly",
+      "hint": "Helicopter",
+      "decoy": "Butterfly",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Cockroach",
+      "hint": "Survivor",
+      "decoy": "Beetle",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Praying Mantis",
+      "hint": "Kung Fu",
+      "decoy": "Grasshopper",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Stick Insect",
+      "hint": "Camouflage",
+      "decoy": "Praying Mantis",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Centipede",
+      "hint": "Under Rocks",
+      "decoy": "Millipede",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Silkworm",
+      "hint": "Fabric",
+      "decoy": "Caterpillar",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Leech",
+      "hint": "Clingy",
+      "decoy": "Tick",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Wolf",
+      "hint": "Full Moon",
+      "decoy": "Coyote",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Coyote",
+      "hint": "Prairie",
+      "decoy": "Wolf",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Fox",
+      "hint": "Henhouse",
+      "decoy": "Wolf",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Hyena",
+      "hint": "Laughter",
+      "decoy": "Jackal",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Jackal",
+      "hint": "Scavenger",
+      "decoy": "Hyena",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Rabbit",
+      "hint": "Magician",
+      "decoy": "Hare",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Hare",
+      "hint": "Fable",
+      "decoy": "Rabbit",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Hamster",
+      "hint": "Wheel",
+      "decoy": "Guinea Pig",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Guinea Pig",
+      "hint": "Lab Test",
+      "decoy": "Hamster",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Gerbil",
+      "hint": "Sawdust",
+      "decoy": "Hamster",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Chinchilla",
+      "hint": "Dust Bath",
+      "decoy": "Hamster",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Mouse",
+      "hint": "Cheese",
+      "decoy": "Rat",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Rat",
+      "hint": "Sewer",
+      "decoy": "Mouse",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Squirrel",
+      "hint": "Acorn",
+      "decoy": "Chipmunk",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Chipmunk",
+      "hint": "Cheeks",
+      "decoy": "Squirrel",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Hedgehog",
+      "hint": "Curled Up",
+      "decoy": "Porcupine",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Porcupine",
+      "hint": "Needles",
+      "decoy": "Hedgehog",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Raccoon",
+      "hint": "Bandit",
+      "decoy": "Skunk",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Skunk",
+      "hint": "Perfume",
+      "decoy": "Raccoon",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Opossum",
+      "hint": "Playing Dead",
+      "decoy": "Raccoon",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Badger",
+      "hint": "Burrow",
+      "decoy": "Mole",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Mole",
+      "hint": "Tunnels",
+      "decoy": "Badger",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Otter",
+      "hint": "Holding Hands",
+      "decoy": "Beaver",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Beaver",
+      "hint": "Lumberjack",
+      "decoy": "Otter",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Ferret",
+      "hint": "Sneaky",
+      "decoy": "Weasel",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Mongoose",
+      "hint": "Snake Fighter",
+      "decoy": "Meerkat",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Meerkat",
+      "hint": "Lookout",
+      "decoy": "Prairie Dog",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Warthog",
+      "hint": "Tusks",
+      "decoy": "Boar",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Gazelle",
+      "hint": "Leaping",
+      "decoy": "Antelope",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Antelope",
+      "hint": "Herd",
+      "decoy": "Gazelle",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Wildebeest",
+      "hint": "Migration",
+      "decoy": "Buffalo",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Deer",
+      "hint": "Headlights",
+      "decoy": "Moose",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Moose",
+      "hint": "Canada",
+      "decoy": "Deer",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Reindeer",
+      "hint": "Sleigh",
+      "decoy": "Moose",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Bison",
+      "hint": "Stampede",
+      "decoy": "Yak",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Yak",
+      "hint": "Tibet",
+      "decoy": "Bison",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Camel",
+      "hint": "Oasis",
+      "decoy": "Llama",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Llama",
+      "hint": "Spitting",
+      "decoy": "Alpaca",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Alpaca",
+      "hint": "Sweater",
+      "decoy": "Llama",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Hippo",
+      "hint": "River",
+      "decoy": "Rhino",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Rhino",
+      "hint": "Armor",
+      "decoy": "Hippo",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Cheetah",
+      "hint": "Sprinter",
+      "decoy": "Leopard",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Leopard",
+      "hint": "Tree Branch",
+      "decoy": "Jaguar",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Jaguar",
+      "hint": "Amazon",
+      "decoy": "Leopard",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Panther",
+      "hint": "Night Prowler",
+      "decoy": "Jaguar",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Snow Leopard",
+      "hint": "Himalayas",
+      "decoy": "Lynx",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Lynx",
+      "hint": "Snowy Forest",
+      "decoy": "Bobcat",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Armadillo",
+      "hint": "Texas",
+      "decoy": "Hedgehog",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Anteater",
+      "hint": "Long Tongue",
+      "decoy": "Aardvark",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Aardvark",
+      "hint": "Dictionary",
+      "decoy": "Anteater",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Wolverine",
+      "hint": "Superhero",
+      "decoy": "Badger",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Dalmatian",
+      "hint": "Fire Station",
+      "decoy": "Beagle",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Poodle",
+      "hint": "Paris",
+      "decoy": "Chihuahua",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Chihuahua",
+      "hint": "Handbag",
+      "decoy": "Poodle",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Husky",
+      "hint": "Sled",
+      "decoy": "Wolf",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Bulldog",
+      "hint": "Grumpy",
+      "decoy": "Pug",
+      "difficulty": "medium"
+    }
+  ]
+}

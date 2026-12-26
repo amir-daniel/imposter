@@ -1,0 +1,1381 @@
+{
+  "id": "geography",
+  "name": "Countries & Cities",
+  "emoji": "🌍",
+  "words": [
+    {
+      "word": "Japan",
+      "hint": "Cherry Blossom",
+      "decoy": "South Korea",
+      "difficulty": "easy"
+    },
+    {
+      "word": "China",
+      "hint": "Lanterns",
+      "decoy": "Japan",
+      "difficulty": "easy"
+    },
+    {
+      "word": "India",
+      "hint": "Spices",
+      "decoy": "Sri Lanka",
+      "difficulty": "easy"
+    },
+    {
+      "word": "France",
+      "hint": "Wine",
+      "decoy": "Italy",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Italy",
+      "hint": "Espresso",
+      "decoy": "Spain",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Spain",
+      "hint": "Siesta",
+      "decoy": "Portugal",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Portugal",
+      "hint": "Explorers",
+      "decoy": "Spain",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Germany",
+      "hint": "Engineering",
+      "decoy": "Austria",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Austria",
+      "hint": "Alps",
+      "decoy": "Switzerland",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Switzerland",
+      "hint": "Watches",
+      "decoy": "Austria",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Netherlands",
+      "hint": "Bicycles",
+      "decoy": "Belgium",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Belgium",
+      "hint": "Chocolate",
+      "decoy": "Netherlands",
+      "difficulty": "easy"
+    },
+    {
+      "word": "England",
+      "hint": "Tea Time",
+      "decoy": "Scotland",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Scotland",
+      "hint": "Misty Hills",
+      "decoy": "Ireland",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Ireland",
+      "hint": "Green Fields",
+      "decoy": "Scotland",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Wales",
+      "hint": "Sheep",
+      "decoy": "Ireland",
+      "difficulty": "medium"
+    },
+    {
+      "word": "United States",
+      "hint": "Fast Food",
+      "decoy": "Canada",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Canada",
+      "hint": "Moose",
+      "decoy": "United States",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Mexico",
+      "hint": "Chili Peppers",
+      "decoy": "Colombia",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Brazil",
+      "hint": "Rainforest",
+      "decoy": "Argentina",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Argentina",
+      "hint": "Steak",
+      "decoy": "Chile",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Chile",
+      "hint": "Andes",
+      "decoy": "Peru",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Peru",
+      "hint": "Llamas",
+      "decoy": "Bolivia",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Bolivia",
+      "hint": "Salt Flats",
+      "decoy": "Peru",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Colombia",
+      "hint": "Coffee",
+      "decoy": "Venezuela",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Venezuela",
+      "hint": "Beauty Queens",
+      "decoy": "Colombia",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Ecuador",
+      "hint": "Bananas",
+      "decoy": "Colombia",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Uruguay",
+      "hint": "Mate Tea",
+      "decoy": "Argentina",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Costa Rica",
+      "hint": "Sloths",
+      "decoy": "Panama",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Panama",
+      "hint": "Cargo Ships",
+      "decoy": "Costa Rica",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Cuba",
+      "hint": "Salsa",
+      "decoy": "Jamaica",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Jamaica",
+      "hint": "Sprinters",
+      "decoy": "Cuba",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Puerto Rico",
+      "hint": "Reggaeton",
+      "decoy": "Dominican Republic",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Dominican Republic",
+      "hint": "Baseball",
+      "decoy": "Puerto Rico",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Bahamas",
+      "hint": "Cruise Ships",
+      "decoy": "Jamaica",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Bermuda",
+      "hint": "Pink Sand",
+      "decoy": "Bahamas",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Australia",
+      "hint": "Upside Down",
+      "decoy": "New Zealand",
+      "difficulty": "easy"
+    },
+    {
+      "word": "New Zealand",
+      "hint": "Rugby",
+      "decoy": "Australia",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Egypt",
+      "hint": "Sand Dunes",
+      "decoy": "Morocco",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Morocco",
+      "hint": "Mint Tea",
+      "decoy": "Egypt",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Tunisia",
+      "hint": "Couscous",
+      "decoy": "Morocco",
+      "difficulty": "hard"
+    },
+    {
+      "word": "South Africa",
+      "hint": "Safari",
+      "decoy": "Kenya",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Kenya",
+      "hint": "Runners",
+      "decoy": "Tanzania",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Tanzania",
+      "hint": "Zebras",
+      "decoy": "Kenya",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Uganda",
+      "hint": "Gorillas",
+      "decoy": "Tanzania",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Ethiopia",
+      "hint": "Highlands",
+      "decoy": "Kenya",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Nigeria",
+      "hint": "Afrobeats",
+      "decoy": "Ghana",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Ghana",
+      "hint": "Cocoa",
+      "decoy": "Nigeria",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Madagascar",
+      "hint": "Baobab Trees",
+      "decoy": "Mauritius",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Mauritius",
+      "hint": "Dodo",
+      "decoy": "Madagascar",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Russia",
+      "hint": "Ballet",
+      "decoy": "Poland",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Poland",
+      "hint": "Dumplings",
+      "decoy": "Czech Republic",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Czech Republic",
+      "hint": "Puppets",
+      "decoy": "Hungary",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Hungary",
+      "hint": "Paprika",
+      "decoy": "Romania",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Romania",
+      "hint": "Dark Forests",
+      "decoy": "Hungary",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Croatia",
+      "hint": "Dalmatians",
+      "decoy": "Greece",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Greece",
+      "hint": "Myths",
+      "decoy": "Italy",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Turkey",
+      "hint": "Carpets",
+      "decoy": "Greece",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Iran",
+      "hint": "Saffron",
+      "decoy": "Turkey",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Sweden",
+      "hint": "Meatballs",
+      "decoy": "Norway",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Norway",
+      "hint": "Vikings",
+      "decoy": "Sweden",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Denmark",
+      "hint": "Pastries",
+      "decoy": "Norway",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Finland",
+      "hint": "Saunas",
+      "decoy": "Sweden",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Iceland",
+      "hint": "Geysers",
+      "decoy": "Greenland",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Greenland",
+      "hint": "Ice Sheet",
+      "decoy": "Iceland",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Saudi Arabia",
+      "hint": "Oil",
+      "decoy": "Qatar",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Qatar",
+      "hint": "World Cup",
+      "decoy": "Saudi Arabia",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Jordan",
+      "hint": "Dead Sea",
+      "decoy": "Egypt",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Pakistan",
+      "hint": "Cricket",
+      "decoy": "Bangladesh",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Bangladesh",
+      "hint": "Tigers",
+      "decoy": "Pakistan",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Sri Lanka",
+      "hint": "Elephants",
+      "decoy": "India",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Nepal",
+      "hint": "Prayer Flags",
+      "decoy": "Tibet",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Bhutan",
+      "hint": "Happiness",
+      "decoy": "Nepal",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Thailand",
+      "hint": "Kickboxing",
+      "decoy": "Vietnam",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Vietnam",
+      "hint": "Rice Paddies",
+      "decoy": "Thailand",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Cambodia",
+      "hint": "Temples",
+      "decoy": "Vietnam",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Indonesia",
+      "hint": "Volcanoes",
+      "decoy": "Philippines",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Philippines",
+      "hint": "Karaoke",
+      "decoy": "Indonesia",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Malaysia",
+      "hint": "Monsoon",
+      "decoy": "Singapore",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Singapore",
+      "hint": "Clean Streets",
+      "decoy": "Hong Kong",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Hong Kong",
+      "hint": "Neon Signs",
+      "decoy": "Singapore",
+      "difficulty": "easy"
+    },
+    {
+      "word": "South Korea",
+      "hint": "Skincare",
+      "decoy": "Japan",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Mongolia",
+      "hint": "Nomads",
+      "decoy": "Kazakhstan",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Kazakhstan",
+      "hint": "Horses",
+      "decoy": "Mongolia",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Fiji",
+      "hint": "Lagoon",
+      "decoy": "Tahiti",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Tahiti",
+      "hint": "Black Pearls",
+      "decoy": "Bora Bora",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Maldives",
+      "hint": "Honeymoon",
+      "decoy": "Bali",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Vatican City",
+      "hint": "Frescoes",
+      "decoy": "Monaco",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Monaco",
+      "hint": "Grand Prix",
+      "decoy": "Las Vegas",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Luxembourg",
+      "hint": "Grand Duke",
+      "decoy": "Monaco",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Malta",
+      "hint": "Knights",
+      "decoy": "Cyprus",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Cyprus",
+      "hint": "Aphrodite",
+      "decoy": "Malta",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Antarctica",
+      "hint": "Research Base",
+      "decoy": "Arctic",
+      "difficulty": "easy"
+    },
+    {
+      "word": "New York",
+      "hint": "Bagels",
+      "decoy": "Chicago",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Los Angeles",
+      "hint": "Traffic Jams",
+      "decoy": "Miami",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Chicago",
+      "hint": "Strong Winds",
+      "decoy": "Toronto",
+      "difficulty": "easy"
+    },
+    {
+      "word": "San Francisco",
+      "hint": "Steep Hills",
+      "decoy": "Seattle",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Seattle",
+      "hint": "Rainy Days",
+      "decoy": "Vancouver",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Las Vegas",
+      "hint": "Slot Machines",
+      "decoy": "Monaco",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Miami",
+      "hint": "Palm Trees",
+      "decoy": "Los Angeles",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Washington DC",
+      "hint": "Monuments",
+      "decoy": "New York",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Boston",
+      "hint": "Universities",
+      "decoy": "Philadelphia",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Philadelphia",
+      "hint": "Founding Fathers",
+      "decoy": "Boston",
+      "difficulty": "medium"
+    },
+    {
+      "word": "New Orleans",
+      "hint": "Jazz",
+      "decoy": "Nashville",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Nashville",
+      "hint": "Cowboy Boots",
+      "decoy": "New Orleans",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Orlando",
+      "hint": "Theme Parks",
+      "decoy": "Miami",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Houston",
+      "hint": "Astronauts",
+      "decoy": "Dallas",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Detroit",
+      "hint": "Assembly Lines",
+      "decoy": "Chicago",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Toronto",
+      "hint": "Hockey",
+      "decoy": "Montreal",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Vancouver",
+      "hint": "Totem Poles",
+      "decoy": "Seattle",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Montreal",
+      "hint": "Bilingual",
+      "decoy": "Toronto",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Quebec City",
+      "hint": "Winter Carnival",
+      "decoy": "Montreal",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Mexico City",
+      "hint": "Aztecs",
+      "decoy": "Havana",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Havana",
+      "hint": "Classic Cars",
+      "decoy": "Miami",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Cancun",
+      "hint": "Spring Break",
+      "decoy": "Bahamas",
+      "difficulty": "medium"
+    },
+    {
+      "word": "London",
+      "hint": "Double Decker",
+      "decoy": "Paris",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Paris",
+      "hint": "Romance",
+      "decoy": "Rome",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Rome",
+      "hint": "Scooters",
+      "decoy": "Athens",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Athens",
+      "hint": "Philosophers",
+      "decoy": "Rome",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Venice",
+      "hint": "Canals",
+      "decoy": "Amsterdam",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Amsterdam",
+      "hint": "Houseboats",
+      "decoy": "Copenhagen",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Berlin",
+      "hint": "Techno",
+      "decoy": "Munich",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Munich",
+      "hint": "Pretzels",
+      "decoy": "Vienna",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Vienna",
+      "hint": "Coffee Houses",
+      "decoy": "Budapest",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Prague",
+      "hint": "Gothic Spires",
+      "decoy": "Budapest",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Budapest",
+      "hint": "Thermal Baths",
+      "decoy": "Prague",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Madrid",
+      "hint": "Tapas Bars",
+      "decoy": "Barcelona",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Barcelona",
+      "hint": "Mosaics",
+      "decoy": "Madrid",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Lisbon",
+      "hint": "Yellow Trams",
+      "decoy": "Barcelona",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Seville",
+      "hint": "Flamenco",
+      "decoy": "Valencia",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Valencia",
+      "hint": "Orange Groves",
+      "decoy": "Seville",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Dublin",
+      "hint": "Poets",
+      "decoy": "Edinburgh",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Edinburgh",
+      "hint": "Bagpipes",
+      "decoy": "Dublin",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Belfast",
+      "hint": "Shipyards",
+      "decoy": "Dublin",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Liverpool",
+      "hint": "Rock Bands",
+      "decoy": "Manchester",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Manchester",
+      "hint": "Football",
+      "decoy": "Liverpool",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Oxford",
+      "hint": "Rowing",
+      "decoy": "Cambridge",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Cambridge",
+      "hint": "Professors",
+      "decoy": "Oxford",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Moscow",
+      "hint": "Fur Hats",
+      "decoy": "Saint Petersburg",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Saint Petersburg",
+      "hint": "White Nights",
+      "decoy": "Moscow",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Istanbul",
+      "hint": "Bazaars",
+      "decoy": "Athens",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Cairo",
+      "hint": "Papyrus",
+      "decoy": "Istanbul",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Marrakech",
+      "hint": "Snake Charmers",
+      "decoy": "Cairo",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Casablanca",
+      "hint": "Classic Film",
+      "decoy": "Marrakech",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Timbuktu",
+      "hint": "Faraway",
+      "decoy": "Casablanca",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Dubai",
+      "hint": "Luxury Malls",
+      "decoy": "Abu Dhabi",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Tokyo",
+      "hint": "Crowded Trains",
+      "decoy": "Seoul",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Kyoto",
+      "hint": "Tea Ceremony",
+      "decoy": "Osaka",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Osaka",
+      "hint": "Street Food",
+      "decoy": "Kyoto",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Seoul",
+      "hint": "Night Markets",
+      "decoy": "Tokyo",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Beijing",
+      "hint": "Emperors",
+      "decoy": "Shanghai",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Shanghai",
+      "hint": "Skyscrapers",
+      "decoy": "Hong Kong",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Bangkok",
+      "hint": "Tuk-Tuks",
+      "decoy": "Hanoi",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Hanoi",
+      "hint": "Motorbikes",
+      "decoy": "Bangkok",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Mumbai",
+      "hint": "Film Industry",
+      "decoy": "New Delhi",
+      "difficulty": "easy"
+    },
+    {
+      "word": "New Delhi",
+      "hint": "Rickshaws",
+      "decoy": "Mumbai",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Goa",
+      "hint": "Beach Parties",
+      "decoy": "Bali",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Sydney",
+      "hint": "Fireworks",
+      "decoy": "Melbourne",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Melbourne",
+      "hint": "Trams",
+      "decoy": "Sydney",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Auckland",
+      "hint": "Sailing",
+      "decoy": "Sydney",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Rio de Janeiro",
+      "hint": "Samba",
+      "decoy": "Sao Paulo",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Sao Paulo",
+      "hint": "Megacity",
+      "decoy": "Rio de Janeiro",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Buenos Aires",
+      "hint": "Tango",
+      "decoy": "Rio de Janeiro",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Lima",
+      "hint": "Ceviche",
+      "decoy": "Bogota",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Bogota",
+      "hint": "Emeralds",
+      "decoy": "Lima",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Cape Town",
+      "hint": "Penguins",
+      "decoy": "Johannesburg",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Nairobi",
+      "hint": "Giraffes",
+      "decoy": "Cape Town",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Lagos",
+      "hint": "Street Markets",
+      "decoy": "Nairobi",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Reykjavik",
+      "hint": "Northern Lights",
+      "decoy": "Oslo",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Oslo",
+      "hint": "Nobel Prize",
+      "decoy": "Stockholm",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Stockholm",
+      "hint": "Pop Music",
+      "decoy": "Copenhagen",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Copenhagen",
+      "hint": "Fairy Tales",
+      "decoy": "Stockholm",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Brussels",
+      "hint": "Waffles",
+      "decoy": "Amsterdam",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Geneva",
+      "hint": "Diplomats",
+      "decoy": "Zurich",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Zurich",
+      "hint": "Bankers",
+      "decoy": "Geneva",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Salzburg",
+      "hint": "Mozart",
+      "decoy": "Vienna",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Florence",
+      "hint": "Renaissance",
+      "decoy": "Venice",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Milan",
+      "hint": "Fashion",
+      "decoy": "Paris",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Naples",
+      "hint": "Pizza",
+      "decoy": "Rome",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Verona",
+      "hint": "Balcony",
+      "decoy": "Florence",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Cannes",
+      "hint": "Red Carpet",
+      "decoy": "Venice",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Dubrovnik",
+      "hint": "City Walls",
+      "decoy": "Santorini",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Warsaw",
+      "hint": "Old Town",
+      "decoy": "Prague",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Hawaii",
+      "hint": "Pineapples",
+      "decoy": "Fiji",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Texas",
+      "hint": "Rodeo",
+      "decoy": "Arizona",
+      "difficulty": "easy"
+    },
+    {
+      "word": "California",
+      "hint": "Surfers",
+      "decoy": "Florida",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Florida",
+      "hint": "Retirees",
+      "decoy": "California",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Alaska",
+      "hint": "Grizzly Bears",
+      "decoy": "Siberia",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Arizona",
+      "hint": "Cactus",
+      "decoy": "Nevada",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Nevada",
+      "hint": "Alien Sightings",
+      "decoy": "Arizona",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Kentucky",
+      "hint": "Horse Racing",
+      "decoy": "Tennessee",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Louisiana",
+      "hint": "Swamps",
+      "decoy": "Florida",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Colorado",
+      "hint": "Ski Towns",
+      "decoy": "Montana",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Siberia",
+      "hint": "Permafrost",
+      "decoy": "Alaska",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Silicon Valley",
+      "hint": "Startups",
+      "decoy": "San Francisco",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Brooklyn",
+      "hint": "Hipsters",
+      "decoy": "Manhattan",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Beverly Hills",
+      "hint": "Mansions",
+      "decoy": "Malibu",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Sicily",
+      "hint": "Lemons",
+      "decoy": "Sardinia",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Sardinia",
+      "hint": "Turquoise Sea",
+      "decoy": "Corsica",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Corsica",
+      "hint": "Napoleon",
+      "decoy": "Sardinia",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Bali",
+      "hint": "Yoga Retreat",
+      "decoy": "Fiji",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Santorini",
+      "hint": "Sunsets",
+      "decoy": "Mykonos",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Mykonos",
+      "hint": "Windmills",
+      "decoy": "Santorini",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Crete",
+      "hint": "Labyrinth",
+      "decoy": "Santorini",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Ibiza",
+      "hint": "Dance Parties",
+      "decoy": "Mallorca",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Mallorca",
+      "hint": "Package Holidays",
+      "decoy": "Ibiza",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Canary Islands",
+      "hint": "Black Sand",
+      "decoy": "Hawaii",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Gibraltar",
+      "hint": "Monkeys",
+      "decoy": "Malta",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Galapagos",
+      "hint": "Evolution",
+      "decoy": "Madagascar",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Easter Island",
+      "hint": "Statues",
+      "decoy": "Galapagos",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Bora Bora",
+      "hint": "Bungalows",
+      "decoy": "Maldives",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Borneo",
+      "hint": "Orangutans",
+      "decoy": "Madagascar",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Tasmania",
+      "hint": "Wilderness",
+      "decoy": "New Zealand",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Patagonia",
+      "hint": "Glaciers",
+      "decoy": "Alaska",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Lapland",
+      "hint": "Reindeer",
+      "decoy": "Greenland",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Transylvania",
+      "hint": "Garlic",
+      "decoy": "Bavaria",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Bavaria",
+      "hint": "Lederhosen",
+      "decoy": "Austria",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Tuscany",
+      "hint": "Rolling Hills",
+      "decoy": "Provence",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Provence",
+      "hint": "Lavender",
+      "decoy": "Tuscany",
+      "difficulty": "hard"
+    },
+    {
+      "word": "French Riviera",
+      "hint": "Yachts",
+      "decoy": "Amalfi Coast",
+      "difficulty": "hard"
+    },
+    {
+      "word": "San Diego",
+      "hint": "Sea Lions",
+      "decoy": "Los Angeles",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Johannesburg",
+      "hint": "Gold Mines",
+      "decoy": "Cape Town",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Abu Dhabi",
+      "hint": "Falcons",
+      "decoy": "Dubai",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Kathmandu",
+      "hint": "Trekkers",
+      "decoy": "Tibet",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Frankfurt",
+      "hint": "Stock Market",
+      "decoy": "Munich",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Manhattan",
+      "hint": "Yellow Cabs",
+      "decoy": "Brooklyn",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Amalfi Coast",
+      "hint": "Cliff Roads",
+      "decoy": "French Riviera",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Malibu",
+      "hint": "Beach Houses",
+      "decoy": "Beverly Hills",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Macau",
+      "hint": "Casinos",
+      "decoy": "Hong Kong",
+      "difficulty": "hard"
+    }
+  ]
+}

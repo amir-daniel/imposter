@@ -1,0 +1,1375 @@
+{
+  "id": "tech",
+  "name": "Tech & Gadgets",
+  "emoji": "📱",
+  "words": [
+    {
+      "word": "Smartphone",
+      "hint": "Screen Time",
+      "decoy": "Tablet",
+      "difficulty": "easy"
+    },
+    {
+      "word": "iPhone",
+      "hint": "Steve Jobs",
+      "decoy": "Android",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Android",
+      "hint": "Google Play",
+      "decoy": "iPhone",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Tablet",
+      "hint": "Long Flight",
+      "decoy": "Laptop",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Laptop",
+      "hint": "Coffee Shop",
+      "decoy": "Tablet",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Desktop Computer",
+      "hint": "Office Cubicle",
+      "decoy": "Laptop",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Keyboard",
+      "hint": "Desk Job",
+      "decoy": "Computer Mouse",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Computer Mouse",
+      "hint": "Double Click",
+      "decoy": "Trackpad",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Trackpad",
+      "hint": "Swipe",
+      "decoy": "Computer Mouse",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Monitor",
+      "hint": "Desk Setup",
+      "decoy": "Projector",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Printer",
+      "hint": "Paper Jam",
+      "decoy": "Scanner",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Scanner",
+      "hint": "Old Photos",
+      "decoy": "Printer",
+      "difficulty": "easy"
+    },
+    {
+      "word": "3D Printer",
+      "hint": "Prototype",
+      "decoy": "Laser Cutter",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Webcam",
+      "hint": "Video Call",
+      "decoy": "Ring Light",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Bluetooth Speaker",
+      "hint": "Beach Party",
+      "decoy": "Headphones",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Headphones",
+      "hint": "Commute",
+      "decoy": "Earbuds",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Earbuds",
+      "hint": "Jogging",
+      "decoy": "Headphones",
+      "difficulty": "easy"
+    },
+    {
+      "word": "AirPods",
+      "hint": "Charging Case",
+      "decoy": "Earbuds",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Smartwatch",
+      "hint": "Fitness",
+      "decoy": "Fitness Tracker",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Fitness Tracker",
+      "hint": "Step Count",
+      "decoy": "Smartwatch",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Drone",
+      "hint": "Wedding Video",
+      "decoy": "GoPro",
+      "difficulty": "easy"
+    },
+    {
+      "word": "GoPro",
+      "hint": "Extreme Sports",
+      "decoy": "Drone",
+      "difficulty": "easy"
+    },
+    {
+      "word": "VR Headset",
+      "hint": "Motion Sickness",
+      "decoy": "Smart Glasses",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Smart Glasses",
+      "hint": "Privacy",
+      "decoy": "VR Headset",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Game Console",
+      "hint": "Sleepover",
+      "decoy": "Gaming PC",
+      "difficulty": "easy"
+    },
+    {
+      "word": "PlayStation",
+      "hint": "Console War",
+      "decoy": "Xbox",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Xbox",
+      "hint": "Microsoft",
+      "decoy": "PlayStation",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Nintendo Switch",
+      "hint": "Family Fun",
+      "decoy": "Game Boy",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Game Boy",
+      "hint": "Tetris",
+      "decoy": "Nintendo Switch",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Tamagotchi",
+      "hint": "Keychain",
+      "decoy": "Game Boy",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Joystick",
+      "hint": "Flight Simulator",
+      "decoy": "Game Controller",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Game Controller",
+      "hint": "Thumbs",
+      "decoy": "Joystick",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Arcade Machine",
+      "hint": "High Score",
+      "decoy": "Game Console",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Gaming PC",
+      "hint": "RGB Lights",
+      "decoy": "Game Console",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Gaming Headset",
+      "hint": "Team Chat",
+      "decoy": "Headphones",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Smart TV",
+      "hint": "Couch Potato",
+      "decoy": "Projector",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Remote Control",
+      "hint": "Couch Cushions",
+      "decoy": "Game Controller",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Projector",
+      "hint": "Movie Night",
+      "decoy": "Smart TV",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Polaroid",
+      "hint": "Scrapbook",
+      "decoy": "Disposable Camera",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Disposable Camera",
+      "hint": "Film Roll",
+      "decoy": "Polaroid",
+      "difficulty": "medium"
+    },
+    {
+      "word": "DSLR",
+      "hint": "Wedding Photographer",
+      "decoy": "Camcorder",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Camcorder",
+      "hint": "Home Videos",
+      "decoy": "Digital Camera",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Digital Camera",
+      "hint": "Tourist",
+      "decoy": "Camcorder",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Security Camera",
+      "hint": "Burglar",
+      "decoy": "Smart Doorbell",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Smart Doorbell",
+      "hint": "Package Thief",
+      "decoy": "Security Camera",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Dashcam",
+      "hint": "Insurance Claim",
+      "decoy": "Security Camera",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Selfie",
+      "hint": "Duck Face",
+      "decoy": "Group Photo",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Selfie Stick",
+      "hint": "Tourists",
+      "decoy": "Tripod",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Ring Light",
+      "hint": "Influencer",
+      "decoy": "Selfie Stick",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Power Bank",
+      "hint": "Low Battery",
+      "decoy": "Phone Charger",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Phone Charger",
+      "hint": "Bedside Table",
+      "decoy": "Power Bank",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Phone Case",
+      "hint": "Glitter",
+      "decoy": "Screen Protector",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Screen Protector",
+      "hint": "Air Bubbles",
+      "decoy": "Phone Case",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Cracked Screen",
+      "hint": "Butterfingers",
+      "decoy": "Phone Case",
+      "difficulty": "easy"
+    },
+    {
+      "word": "USB",
+      "hint": "Upside Down",
+      "decoy": "HDMI",
+      "difficulty": "easy"
+    },
+    {
+      "word": "HDMI",
+      "hint": "Big Screen",
+      "decoy": "USB",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Flash Drive",
+      "hint": "School Project",
+      "decoy": "SD Card",
+      "difficulty": "easy"
+    },
+    {
+      "word": "SD Card",
+      "hint": "Memory Full",
+      "decoy": "Flash Drive",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Hard Drive",
+      "hint": "Backup",
+      "decoy": "SD Card",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Cloud Storage",
+      "hint": "Upload",
+      "decoy": "Hard Drive",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Ethernet Cable",
+      "hint": "Lag",
+      "decoy": "Wi-Fi",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Wi-Fi",
+      "hint": "Signal Bars",
+      "decoy": "Bluetooth",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Bluetooth",
+      "hint": "Pairing",
+      "decoy": "Wi-Fi",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Hotspot",
+      "hint": "Borrowed Data",
+      "decoy": "Wi-Fi",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Router",
+      "hint": "Blinking Lights",
+      "decoy": "Modem",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Modem",
+      "hint": "Internet Bill",
+      "decoy": "Router",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Dial-Up",
+      "hint": "Screeching Noise",
+      "decoy": "Broadband",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Internet",
+      "hint": "Cat Videos",
+      "decoy": "Wi-Fi",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Password",
+      "hint": "Sticky Note",
+      "decoy": "PIN Code",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Username",
+      "hint": "Already Taken",
+      "decoy": "Password",
+      "difficulty": "easy"
+    },
+    {
+      "word": "CAPTCHA",
+      "hint": "Traffic Lights",
+      "decoy": "Password",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Face ID",
+      "hint": "Sunglasses",
+      "decoy": "Fingerprint Scanner",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Fingerprint Scanner",
+      "hint": "Thumb",
+      "decoy": "Face ID",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Emoji",
+      "hint": "Thumbs Up",
+      "decoy": "GIF",
+      "difficulty": "easy"
+    },
+    {
+      "word": "GIF",
+      "hint": "Reaction",
+      "decoy": "Meme",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Meme",
+      "hint": "Inside Joke",
+      "decoy": "GIF",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Hashtag",
+      "hint": "Trending",
+      "decoy": "Emoji",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Computer Virus",
+      "hint": "Quarantine",
+      "decoy": "Spam Email",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Spam Email",
+      "hint": "Unsubscribe",
+      "decoy": "Pop-Up Ad",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Pop-Up Ad",
+      "hint": "Free Prize",
+      "decoy": "Spam Email",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Hacker",
+      "hint": "Hoodie",
+      "decoy": "Computer Virus",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Firewall",
+      "hint": "Blocked",
+      "decoy": "Antivirus",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Antivirus",
+      "hint": "Full Scan",
+      "decoy": "Firewall",
+      "difficulty": "medium"
+    },
+    {
+      "word": "QR Code",
+      "hint": "Restaurant Menu",
+      "decoy": "Barcode",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Barcode",
+      "hint": "Supermarket",
+      "decoy": "QR Code",
+      "difficulty": "easy"
+    },
+    {
+      "word": "App Store",
+      "hint": "Ratings",
+      "decoy": "Google Play",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Download",
+      "hint": "Progress Bar",
+      "decoy": "Upload",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Buffering",
+      "hint": "Spinning Wheel",
+      "decoy": "Lag",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Lag",
+      "hint": "Online Gaming",
+      "decoy": "Buffering",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Reboot",
+      "hint": "IT Support",
+      "decoy": "Software Update",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Software Update",
+      "hint": "Bug Fixes",
+      "decoy": "Reboot",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Spreadsheet",
+      "hint": "Accountant",
+      "decoy": "PowerPoint",
+      "difficulty": "medium"
+    },
+    {
+      "word": "PowerPoint",
+      "hint": "Boardroom",
+      "decoy": "Spreadsheet",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Calculator",
+      "hint": "Math Test",
+      "decoy": "Spreadsheet",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Email",
+      "hint": "Reply All",
+      "decoy": "Text Message",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Text Message",
+      "hint": "Typing Dots",
+      "decoy": "Email",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Voicemail",
+      "hint": "Missed Call",
+      "decoy": "Text Message",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Group Chat",
+      "hint": "Muted",
+      "decoy": "WhatsApp",
+      "difficulty": "easy"
+    },
+    {
+      "word": "WhatsApp",
+      "hint": "Voice Notes",
+      "decoy": "Messenger",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Facebook",
+      "hint": "Birthday Wishes",
+      "decoy": "Instagram",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Instagram",
+      "hint": "Brunch Photos",
+      "decoy": "TikTok",
+      "difficulty": "easy"
+    },
+    {
+      "word": "TikTok",
+      "hint": "Teenagers",
+      "decoy": "Instagram",
+      "difficulty": "easy"
+    },
+    {
+      "word": "YouTube",
+      "hint": "Unboxing",
+      "decoy": "TikTok",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Netflix",
+      "hint": "Binge Watching",
+      "decoy": "Disney Plus",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Disney Plus",
+      "hint": "Family Movies",
+      "decoy": "Netflix",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Spotify",
+      "hint": "Playlist",
+      "decoy": "Apple Music",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Snapchat",
+      "hint": "Dog Filter",
+      "decoy": "Instagram",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Twitter",
+      "hint": "Character Limit",
+      "decoy": "Facebook",
+      "difficulty": "easy"
+    },
+    {
+      "word": "LinkedIn",
+      "hint": "Job Hunting",
+      "decoy": "Facebook",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Pinterest",
+      "hint": "Mood Board",
+      "decoy": "Instagram",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Reddit",
+      "hint": "Upvote",
+      "decoy": "Twitter",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Wikipedia",
+      "hint": "Homework",
+      "decoy": "Google",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Google",
+      "hint": "Look It Up",
+      "decoy": "Wikipedia",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Google Maps",
+      "hint": "Wrong Turn",
+      "decoy": "GPS",
+      "difficulty": "easy"
+    },
+    {
+      "word": "GPS",
+      "hint": "Recalculating",
+      "decoy": "Google Maps",
+      "difficulty": "easy"
+    },
+    {
+      "word": "eBay",
+      "hint": "Bidding War",
+      "decoy": "Amazon",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Online Shopping",
+      "hint": "Cardboard Boxes",
+      "decoy": "eBay",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Uber",
+      "hint": "Driver Rating",
+      "decoy": "Airbnb",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Airbnb",
+      "hint": "Cleaning Fee",
+      "decoy": "Uber",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Zoom",
+      "hint": "Remote Work",
+      "decoy": "Skype",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Skype",
+      "hint": "Long Distance",
+      "decoy": "FaceTime",
+      "difficulty": "medium"
+    },
+    {
+      "word": "FaceTime",
+      "hint": "Grandparents",
+      "decoy": "Skype",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Video Call",
+      "hint": "Pajama Pants",
+      "decoy": "Livestream",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Livestream",
+      "hint": "Donations",
+      "decoy": "Video Call",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Siri",
+      "hint": "Misheard",
+      "decoy": "Alexa",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Alexa",
+      "hint": "Shopping List",
+      "decoy": "Siri",
+      "difficulty": "easy"
+    },
+    {
+      "word": "ChatGPT",
+      "hint": "Prompts",
+      "decoy": "Siri",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Chatbot",
+      "hint": "Customer Service",
+      "decoy": "ChatGPT",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Artificial Intelligence",
+      "hint": "Sci-Fi Movies",
+      "decoy": "Robot",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Robot",
+      "hint": "Beep Boop",
+      "decoy": "Cyborg",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Cyborg",
+      "hint": "Bionic Arm",
+      "decoy": "Robot",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Robot Dog",
+      "hint": "Fake Pet",
+      "decoy": "Tamagotchi",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Roomba",
+      "hint": "Pet Hair",
+      "decoy": "Alexa",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Hologram",
+      "hint": "Princess Leia",
+      "decoy": "VR Headset",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Augmented Reality",
+      "hint": "Pokemon Go",
+      "decoy": "VR Headset",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Bitcoin",
+      "hint": "Mining",
+      "decoy": "NFT",
+      "difficulty": "medium"
+    },
+    {
+      "word": "NFT",
+      "hint": "Digital Art",
+      "decoy": "Bitcoin",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Blockchain",
+      "hint": "Ledger",
+      "decoy": "Bitcoin",
+      "difficulty": "hard"
+    },
+    {
+      "word": "PayPal",
+      "hint": "Online Checkout",
+      "decoy": "Apple Pay",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Apple Pay",
+      "hint": "Contactless",
+      "decoy": "PayPal",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Walkie-Talkie",
+      "hint": "Static",
+      "decoy": "Baby Monitor",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Baby Monitor",
+      "hint": "Nursery",
+      "decoy": "Walkie-Talkie",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Pager",
+      "hint": "Doctors",
+      "decoy": "Flip Phone",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Flip Phone",
+      "hint": "Early 2000s",
+      "decoy": "Pager",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Nokia",
+      "hint": "Indestructible",
+      "decoy": "Flip Phone",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Landline",
+      "hint": "Kitchen Wall",
+      "decoy": "Payphone",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Payphone",
+      "hint": "Loose Coins",
+      "decoy": "Landline",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Fax Machine",
+      "hint": "Old Office",
+      "decoy": "Printer",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Photocopier",
+      "hint": "Office Gossip",
+      "decoy": "Scanner",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Typewriter",
+      "hint": "Novelist",
+      "decoy": "Keyboard",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Cassette Tape",
+      "hint": "Walkman",
+      "decoy": "CD",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Walkman",
+      "hint": "Eighties",
+      "decoy": "iPod",
+      "difficulty": "medium"
+    },
+    {
+      "word": "CD",
+      "hint": "Scratches",
+      "decoy": "DVD",
+      "difficulty": "medium"
+    },
+    {
+      "word": "DVD",
+      "hint": "Bonus Features",
+      "decoy": "VHS",
+      "difficulty": "medium"
+    },
+    {
+      "word": "VHS",
+      "hint": "Rewind",
+      "decoy": "DVD",
+      "difficulty": "medium"
+    },
+    {
+      "word": "iPod",
+      "hint": "Music Library",
+      "decoy": "MP3 Player",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Boombox",
+      "hint": "Breakdance",
+      "decoy": "Bluetooth Speaker",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Jukebox",
+      "hint": "Diner",
+      "decoy": "Boombox",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Kindle",
+      "hint": "Bookworm",
+      "decoy": "Tablet",
+      "difficulty": "medium"
+    },
+    {
+      "word": "iPad",
+      "hint": "Kids Cartoons",
+      "decoy": "Kindle",
+      "difficulty": "easy"
+    },
+    {
+      "word": "MacBook",
+      "hint": "Designers",
+      "decoy": "iPad",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Microsoft",
+      "hint": "Seattle",
+      "decoy": "Google",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Samsung",
+      "hint": "South Korea",
+      "decoy": "Sony",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Sony",
+      "hint": "Japan",
+      "decoy": "Samsung",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Night Vision Goggles",
+      "hint": "Spy Mission",
+      "decoy": "VR Headset",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Metal Detector",
+      "hint": "Beach Treasure",
+      "decoy": "Airport Scanner",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Laser Pointer",
+      "hint": "Cat Chasing",
+      "decoy": "Projector",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Stylus",
+      "hint": "Doodling",
+      "decoy": "Touchscreen",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Touchscreen",
+      "hint": "Smudges",
+      "decoy": "Trackpad",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Low Battery",
+      "hint": "Panic",
+      "decoy": "No Signal",
+      "difficulty": "easy"
+    },
+    {
+      "word": "No Signal",
+      "hint": "Tunnel",
+      "decoy": "Low Battery",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Airplane Mode",
+      "hint": "Takeoff",
+      "decoy": "Do Not Disturb",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Dark Mode",
+      "hint": "Night Owl",
+      "decoy": "Screen Brightness",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Screensaver",
+      "hint": "Bouncing Logo",
+      "decoy": "Wallpaper",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Lock Screen",
+      "hint": "Family Photo",
+      "decoy": "Screensaver",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Notification",
+      "hint": "Ding",
+      "decoy": "Pop-Up Ad",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Ringtone",
+      "hint": "Movie Theater",
+      "decoy": "Notification",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Autocorrect",
+      "hint": "Typos",
+      "decoy": "Spell Check",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Spell Check",
+      "hint": "Red Squiggle",
+      "decoy": "Autocorrect",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Copy and Paste",
+      "hint": "Plagiarism",
+      "decoy": "Screenshot",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Screenshot",
+      "hint": "Evidence",
+      "decoy": "Copy and Paste",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Web Browser",
+      "hint": "Too Many Tabs",
+      "decoy": "Search Engine",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Search Engine",
+      "hint": "Questions",
+      "decoy": "Web Browser",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Incognito Mode",
+      "hint": "Surprise Gift",
+      "decoy": "Browser History",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Browser History",
+      "hint": "Embarrassing",
+      "decoy": "Incognito Mode",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Profile Picture",
+      "hint": "First Impression",
+      "decoy": "Selfie",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Comment Section",
+      "hint": "Arguments",
+      "decoy": "Group Chat",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Podcast",
+      "hint": "True Crime",
+      "decoy": "Audiobook",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Audiobook",
+      "hint": "Road Trip",
+      "decoy": "Podcast",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Website",
+      "hint": "Domain Name",
+      "decoy": "Blog",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Blog",
+      "hint": "Diary",
+      "decoy": "Vlog",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Algorithm",
+      "hint": "Recommendations",
+      "decoy": "Artificial Intelligence",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Coding",
+      "hint": "Semicolons",
+      "decoy": "Algorithm",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Binary Code",
+      "hint": "The Matrix",
+      "decoy": "Algorithm",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Pixel",
+      "hint": "Retro Graphics",
+      "decoy": "Resolution",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Satellite",
+      "hint": "Orbit",
+      "decoy": "GPS",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Satellite Dish",
+      "hint": "Rooftop",
+      "decoy": "Antenna",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Motherboard",
+      "hint": "Circuits",
+      "decoy": "Microchip",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Microchip",
+      "hint": "Pet Tracking",
+      "decoy": "Motherboard",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Graphics Card",
+      "hint": "Crypto Mining",
+      "decoy": "Processor",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Tripod",
+      "hint": "Self Timer",
+      "decoy": "Selfie Stick",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Discord",
+      "hint": "Gamer Chat",
+      "decoy": "WhatsApp",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Twitch",
+      "hint": "Streamers",
+      "decoy": "YouTube",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Duolingo",
+      "hint": "Daily Streak",
+      "decoy": "Google Translate",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Google Translate",
+      "hint": "Vacation Menu",
+      "decoy": "Duolingo",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Shazam",
+      "hint": "Catchy Tune",
+      "decoy": "Spotify",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Ctrl Alt Delete",
+      "hint": "Frozen Screen",
+      "decoy": "Reboot",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Floppy Disk",
+      "hint": "Save Icon",
+      "decoy": "Flash Drive",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Silent Mode",
+      "hint": "Library",
+      "decoy": "Do Not Disturb",
+      "difficulty": "easy"
+    },
+    {
+      "word": "SIM Card",
+      "hint": "Traveling Abroad",
+      "decoy": "Hotspot",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Photoshop",
+      "hint": "Magazine Cover",
+      "decoy": "Microsoft Paint",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Microsoft Paint",
+      "hint": "Stick Figures",
+      "decoy": "Photoshop",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Internet Explorer",
+      "hint": "Slow Loading",
+      "decoy": "Google Chrome",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Self-Checkout",
+      "hint": "Bagging Area",
+      "decoy": "Vending Machine",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Furby",
+      "hint": "Nineties Toy",
+      "decoy": "Tamagotchi",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Viral Video",
+      "hint": "Overnight Fame",
+      "decoy": "Meme",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Clickbait",
+      "hint": "Shocking Title",
+      "decoy": "Pop-Up Ad",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Calculator Watch",
+      "hint": "Eighties Nerd",
+      "decoy": "Smartwatch",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Lie Detector",
+      "hint": "Interrogation",
+      "decoy": "Fingerprint Scanner",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Caps Lock",
+      "hint": "Shouting",
+      "decoy": "Autocorrect",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Teleporter",
+      "hint": "Star Trek",
+      "decoy": "Time Machine",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Time Machine",
+      "hint": "Paradox",
+      "decoy": "Teleporter",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Hidden Camera",
+      "hint": "Prank Show",
+      "decoy": "Baby Monitor",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Answering Machine",
+      "hint": "Old Messages",
+      "decoy": "Voicemail",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Caller ID",
+      "hint": "Unknown Number",
+      "decoy": "Voicemail",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Robocall",
+      "hint": "Car Warranty",
+      "decoy": "Spam Email",
+      "difficulty": "medium"
+    },
+    {
+      "word": "3D Glasses",
+      "hint": "Cinema",
+      "decoy": "VR Headset",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Like Button",
+      "hint": "Popularity",
+      "decoy": "Comment Section",
+      "difficulty": "medium"
+    }
+  ]
+}
