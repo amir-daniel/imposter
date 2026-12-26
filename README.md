@@ -50,9 +50,9 @@ pnpm test:e2e --update-snapshots      # refresh screenshot baselines
 
 ## Deploy (free)
 
-1. **Room server → Cloudflare Workers (free plan).** Run `pnpm build && pnpm deploy:worker`. The first time, `cf` asks you to log in. Note the `https://imposter-rooms.<you>.workers.dev` URL. The Worker also serves the full app, so that URL works on its own as well.
-2. **App → Vercel (Hobby).** Import the repo and set the environment variable `VITE_ROOM_SERVER=imposter-rooms.<you>.workers.dev`. `vercel.json` already sets the build.
-3. **CI.** `.github/workflows/ci.yml` runs the checks and functional e2e tests. `deploy-worker.yml` deploys the Worker on pushes to `main`, and needs the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` repo secrets.
+1. **Room server → Cloudflare Workers (free plan).** Run `pnpm deploy:worker` (it builds first). The first time, `pnpm exec cf auth login` opens a browser to sign in. It deploys to `https://imposter-rooms.<subdomain>.workers.dev`. That URL also serves the full app, so it works on its own as well.
+2. **App → Vercel (Hobby).** Import the repo; `vercel.json` sets the build. The room server's address comes from `.env.production` (`VITE_ROOM_SERVER`). Update it if your workers.dev subdomain differs.
+3. **CI.** `.github/workflows/ci.yml` runs the checks and functional e2e tests. `deploy-worker.yml` redeploys the room server on pushes to `main` once the repo has the secrets `CLOUDFLARE_API_TOKEN` (dashboard → My Profile → API Tokens → "Edit Cloudflare Workers" template) and `CLOUDFLARE_ACCOUNT_ID`. Without them it skips with a notice.
 
 ## Credits
 

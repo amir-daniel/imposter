@@ -6,6 +6,7 @@ node_modules
 !.dev.vars.example
 .env*
 !.env.example
+!.env.production
 .cloudflare/
 
 # build + test output
