@@ -2,7 +2,7 @@ import { type Command, createRoomState, Engine } from '@shared/engine/engine';
 import { NONE_VOTE, type PlayerId } from '@shared/engine/types';
 import { buildView } from '@shared/engine/view';
 import { createRng } from '@shared/rng';
-import type { SettingsPatch } from '@shared/settings';
+import { type SettingsPatch, SKIP_DISCUSSION } from '@shared/settings';
 import type { WordBank } from '@shared/words/bank';
 import { describe, expect, it } from 'vitest';
 
@@ -326,6 +326,35 @@ describe('early votes', () => {
   });
 });
 
+describe('skipping the discussion', () => {
+  it('goes straight to the vote after the last round', () => {
+    const t = setup(4, { discussionSec: SKIP_DISCUSSION });
+    t.start();
+    t.playRounds();
+    expect(t.game.phase).toBe('voting');
+    expect(t.game.vote?.candidates).toEqual(t.game.order);
+  });
+
+  it('goes straight to the vote when an early vote passes, remembering who called it', () => {
+    const t = setup(4, { discussionSec: SKIP_DISCUSSION, earlyVote: 'petition', earlyVoteThreshold: 'majority', rounds: 3 });
+    t.start();
+    t.finishRoundOne();
+    const [a, b, c] = t.ids as [PlayerId, PlayerId, PlayerId];
+    t.act(a, { type: 'callVote' });
+    t.act(b, { type: 'respondPetition', agree: true });
+    t.act(c, { type: 'respondPetition', agree: true });
+    expect(t.game.phase).toBe('voting');
+    expect(t.game.voteCalledBy).toBe(a);
+  });
+
+  it('lets the host force the vote mid-round', () => {
+    const t = setup(4, { discussionSec: SKIP_DISCUSSION, rounds: 3 });
+    t.start();
+    expect(t.act(t.host, { type: 'forceVote' })).toEqual({ ok: true });
+    expect(t.game.phase).toBe('voting');
+  });
+});
+
 describe('voting and scoring', () => {
   it('lets a caught imposter steal the win by picking the word', () => {
     const t = setup(4, { rounds: 1, lastChance: 'choice' });
@@ -473,9 +502,15 @@ describe('membership', () => {
     expect(t.game.order).not.toContain('late');
   });
 
-  it('hands the host to the next connected player', () => {
+  it('keeps the host while they are away and hands it on only once they are gone', () => {
     const t = setup(3);
     t.engine.setConnected(t.host, false, t.now);
+    t.engine.setConnected('p1', false, t.now);
+    t.engine.setConnected('p1', true, t.now);
+    expect(t.engine.state.hostId).toBe(t.host);
+    t.engine.setConnected(t.host, true, t.now);
+    expect(t.engine.state.hostId).toBe(t.host);
+    t.engine.removePlayer(t.host, t.now);
     expect(t.engine.state.hostId).toBe('p1');
   });
 

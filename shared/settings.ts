@@ -21,7 +21,9 @@ export const MAX_IMPOSTERS = 3;
 
 export const MIN_TURN_OPTIONS = [0, 5, 10, 15, 20] as const;
 export const TURN_LIMIT_OPTIONS = [0, 20, 30, 45, 60, 90] as const;
-export const DISCUSSION_OPTIONS = [0, 60, 90, 120, 180] as const;
+/** Discussion length meaning "no discussion at all: go straight to the vote". */
+export const SKIP_DISCUSSION = -1;
+export const DISCUSSION_OPTIONS = [SKIP_DISCUSSION, 0, 60, 90, 120, 180] as const;
 export const VOTE_TIME_OPTIONS = [20, 30, 45, 60] as const;
 
 export interface CustomWord {
@@ -48,6 +50,7 @@ export interface Settings {
   clueMaxWords: number;
   earlyVote: 'off' | 'counter' | 'petition';
   earlyVoteThreshold: 'anyone' | 'majority' | 'everyone';
+  /** Seconds; 0 = no time limit, SKIP_DISCUSSION = straight to the vote. */
   discussionSec: number;
   voteSec: number;
   lastChance: 'off' | 'choice' | 'free';

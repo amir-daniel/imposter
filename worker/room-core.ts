@@ -9,8 +9,6 @@ import type { WordBank } from '../shared/words/bank';
 
 /** How long a disconnected player keeps their seat. */
 export const SEAT_HOLD_MS = 60_000;
-const REACTION_WINDOW_MS = 2_000;
-const REACTIONS_PER_WINDOW = 6;
 
 /**
  * One socket. Tracked by object identity rather than by id: partysocket reuses its id on every
@@ -26,7 +24,6 @@ interface ConnInfo {
   kind: 'player' | 'tv' | null;
   token: string | null;
   playerId: PlayerId | null;
-  reactions: number[];
 }
 
 export interface RoomCoreDeps {
@@ -61,7 +58,7 @@ export class RoomCore {
   }
 
   onConnect(conn: Conn): void {
-    this.conns.set(conn, { conn, kind: null, token: null, playerId: null, reactions: [] });
+    this.conns.set(conn, { conn, kind: null, token: null, playerId: null });
   }
 
   onClose(conn: Conn): void {
@@ -123,9 +120,10 @@ export class RoomCore {
         }
         const cmd = msg.cmd;
         if (cmd.type === 'react') {
-          if (!this.allowReaction(info, now) || !(REACTIONS as readonly string[]).includes(cmd.emoji)) return;
+          if (!(REACTIONS as readonly string[]).includes(cmd.emoji)) return;
           this.engine.apply(playerId, cmd, now);
           this.broadcast({ t: 'reaction', from: playerId, emoji: cmd.emoji, key: randomId(this.deps.rng, 8) });
+          info.conn.send({ t: 'ack', seq: msg.seq });
           return;
         }
         const target = cmd.type === 'kick' ? this.engine.player(cmd.playerId) : undefined;
@@ -196,13 +194,6 @@ export class RoomCore {
 
   private taken() {
     return { names: this.state.players.map((p) => p.name), emojis: this.state.players.map((p) => p.emoji) };
-  }
-
-  private allowReaction(info: ConnInfo, now: number): boolean {
-    info.reactions = info.reactions.filter((t) => now - t < REACTION_WINDOW_MS);
-    if (info.reactions.length >= REACTIONS_PER_WINDOW) return false;
-    info.reactions.push(now);
-    return true;
   }
 
   private hasOtherConnection(playerId: PlayerId, except: Conn): boolean {

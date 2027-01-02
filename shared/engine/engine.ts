@@ -8,6 +8,7 @@ import {
   maxImpostersFor,
   type Settings,
   type SettingsPatch,
+  SKIP_DISCUSSION,
   thresholdNeeded,
 } from '../settings';
 import { checkClue, judgeGuess, normalize, tidy } from '../text';
@@ -223,7 +224,6 @@ export class Engine {
       if (g?.turn?.playerId === id && g.turn.endsAt === null && !g.turn.done && g.turn.submittedAt === null) {
         g.turn.graceEndsAt = now + GRACE_MS;
       }
-      if (this.state.hostId === id) this.migrateHost();
     }
     this.settle(now);
   }
@@ -231,12 +231,10 @@ export class Engine {
   private onReconnect(id: PlayerId, now: number): void {
     const g = this.state.game;
     if (g?.turn?.playerId === id) g.turn.graceEndsAt = null;
-    const host = this.state.hostId ? this.player(this.state.hostId) : undefined;
-    if (!host?.connected) this.state.hostId = id;
     void now;
   }
 
-  /** Player is gone for good (seat-hold expired, left, or kicked). */
+  /** Player is gone for good (seat-hold expired, left, or kicked). Only then does the host role move on. */
   removePlayer(id: PlayerId, now: number, reason: 'left' | 'kicked' = 'left'): void {
     const idx = this.state.players.findIndex((p) => p.id === id);
     if (idx < 0) return;
@@ -468,9 +466,9 @@ export class Engine {
         return ok;
       }
       case 'forceVote': {
+        if (g.phase !== 'turns' && g.phase !== 'discussion') return fail('Not discussing right now.');
         if (g.phase === 'turns') this.startDiscussion(now, null);
-        if (g.phase !== 'discussion') return fail('Not discussing right now.');
-        this.startVoting(now, this.alive(g), false, this.noneAllowed(g));
+        if (g.phase === 'discussion') this.startVoting(now, this.alive(g), false, this.noneAllowed(g));
         return ok;
       }
       case 'castVote': {
@@ -742,9 +740,13 @@ export class Engine {
     g.petition = null;
     g.pausedAt = null;
     g.wantVote = [];
-    g.phase = 'discussion';
     g.voteCalledBy = calledBy;
     const sec = this.state.settings.discussionSec;
+    if (sec === SKIP_DISCUSSION) {
+      this.startVoting(now, this.alive(g), false, this.noneAllowed(g));
+      return;
+    }
+    g.phase = 'discussion';
     g.discussion = { endsAt: sec ? now + sec * 1000 : null, ready: [] };
   }
 

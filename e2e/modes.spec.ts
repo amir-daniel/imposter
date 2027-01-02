@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { AVATARS, allReady, closeSettings, hostRoom, joinRoom, newPage, openSettings, pick, readCards, type Seat } from './helpers';
+import { AVATARS, allReady, closeSettings, hostRoom, joinRoom, newPage, openSettings, pick, playTypedTurns, readCards, type Seat } from './helpers';
 
 // Game-mode coverage doesn't depend on the device, so it runs on two engines only.
 test.beforeEach(({}, testInfo) => {
@@ -95,6 +95,33 @@ test('live vote counter moves on once everyone taps', async ({ page, browser }, 
   await expect(page.getByRole('heading', { name: 'Discuss!' })).toBeHidden();
   await (seats[2] as Seat).page.getByRole('button', { name: /Vote now\?/ }).click();
   await expect(page.getByRole('heading', { name: 'Discuss!' })).toBeVisible();
+});
+
+test('reactions can be spammed without errors, and skipping discussion goes straight to the vote', async ({ page, browser }, testInfo) => {
+  const seats = await room(browser, testInfo, page);
+  await openSettings(page);
+  await pick(page, 'Minimum turn time', 'Off');
+  await pick(page, 'Turn time limit', 'Off');
+  await pick(page, 'Discussion', 'Skip');
+  await closeSettings(page);
+  await page.getByRole('button', { name: /Start game/ }).click();
+  await readCards(seats);
+  await allReady(seats);
+
+  const [ann, ben] = seats as [Seat, Seat];
+  const fire = ann.page.getByRole('button', { name: 'React 🔥' });
+  await expect(fire).toBeVisible();
+  // Dispatched straight to the button: real taps are slow in emulated WebKit, and reactions only float for ~3 s.
+  for (let i = 0; i < 15; i++) await fire.dispatchEvent('click');
+  const flying = ben.page.locator('div.pointer-events-none[aria-hidden]').locator('span', { hasText: 'Ann' });
+  // The old limit let 6 through per 2 s; now every tap arrives.
+  await expect.poll(() => flying.count()).toBeGreaterThan(6);
+
+  await playTypedTurns(seats, /Who is the imposter/);
+  await expect(ben.page.getByRole('heading', { name: 'Who is the imposter?' })).toBeVisible();
+  // Reactions used to wait for a reply that never came and toasted an error 8 s later.
+  await ann.page.waitForTimeout(9_000);
+  await expect(ann.page.getByText(/did not answer|try again/)).toHaveCount(0);
 });
 
 test('undercover mode gives everyone a word card', async ({ page, browser }, testInfo) => {

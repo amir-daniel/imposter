@@ -1,11 +1,13 @@
 import {
   CATEGORY_IDS,
   CUSTOM_CATEGORY,
+  DEFAULT_SETTINGS,
   DISCUSSION_OPTIONS,
   MIN_TURN_OPTIONS,
   PRESETS,
   type Settings,
   type SettingsPatch,
+  SKIP_DISCUSSION,
   TURN_LIMIT_OPTIONS,
   VOTE_TIME_OPTIONS,
 } from '@shared/settings';
@@ -192,17 +194,30 @@ export function SettingsSheet({ open, onOpenChange, settings: s, editable, maxIm
           options={TURN_LIMIT_OPTIONS.map((n) => ({ value: n, label: secs(n) }))}
         />
       </Row>
-      <Row label="Discussion">
+      <Row
+        label="Discussion"
+        hint={s.discussionSec === SKIP_DISCUSSION ? 'Voting starts right after the last clue, or as soon as an early vote passes.' : undefined}
+      >
         <Segmented
-          label="Discussion time"
+          label="Discussion"
           disabled={ro}
-          value={s.discussionSec}
-          onChange={(discussionSec) => onChange({ discussionSec })}
-          options={DISCUSSION_OPTIONS.map((n) => ({
-            value: n,
-            label: n === 0 ? 'No limit' : `${n / 60 >= 1 && n % 60 === 0 ? `${n / 60}m` : `${n}s`}`,
-          }))}
+          value={s.discussionSec === SKIP_DISCUSSION ? 'skip' : s.discussionSec === 0 ? 'open' : 'timed'}
+          onChange={(mode) => onChange({ discussionSec: mode === 'skip' ? SKIP_DISCUSSION : mode === 'open' ? 0 : DEFAULT_SETTINGS.discussionSec })}
+          options={[
+            { value: 'skip', label: 'Skip' },
+            { value: 'timed', label: 'Timed' },
+            { value: 'open', label: 'No limit' },
+          ]}
         />
+        {s.discussionSec > 0 && (
+          <Segmented
+            label="Discussion time"
+            disabled={ro}
+            value={s.discussionSec}
+            onChange={(discussionSec) => onChange({ discussionSec })}
+            options={DISCUSSION_OPTIONS.filter((n) => n > 0).map((n) => ({ value: n, label: n % 60 === 0 ? `${n / 60}m` : `${n}s` }))}
+          />
+        )}
       </Row>
       {!local && (
         <Row label="Voting time">
@@ -306,7 +321,7 @@ export function SettingsSheet({ open, onOpenChange, settings: s, editable, maxIm
   );
 }
 
-function Row({ label, hint, children }: { label: string; hint?: string; children: React.ReactNode }) {
+function Row({ label, hint, children }: { label: string; hint?: string | undefined; children: React.ReactNode }) {
   return (
     <div className="mt-3 flex flex-col gap-1.5">
       <span className="font-semibold">{label}</span>

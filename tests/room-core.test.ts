@@ -130,12 +130,14 @@ describe('RoomCore', () => {
     expect(back.last()).toEqual({ t: 'bye', reason: 'banned' });
   });
 
-  it('broadcasts reactions and rate-limits them', () => {
+  it('broadcasts every reaction, however fast they come, and answers each one', () => {
     const r = room();
     const ann = r.join(TOKEN(1), 'Ann', '🦊');
     const ben = r.join(TOKEN(2), 'Ben', '🐼');
-    for (let i = 0; i < 10; i++) ann.send({ t: 'cmd', seq: i, cmd: { type: 'react', emoji: '🔥' } });
-    expect(ben.msgs.filter((m) => m.t === 'reaction')).toHaveLength(6);
+    for (let i = 0; i < 30; i++) ann.send({ t: 'cmd', seq: i, cmd: { type: 'react', emoji: '🔥' } });
+    expect(ben.msgs.filter((m) => m.t === 'reaction')).toHaveLength(30);
+    expect(ann.msgs.filter((m) => m.t === 'ack')).toHaveLength(30);
+    expect(ann.msgs.some((m) => m.t === 'error')).toBe(false);
   });
 
   it('rejects malformed messages without crashing', () => {

@@ -5,7 +5,7 @@ import { Emoji } from '@/components/Emoji';
 import { ReactionBar } from '@/components/Reactions';
 import { RoleCard } from '@/components/RoleCard';
 import { Button, Sheet } from '@/components/ui';
-import { act } from '@/lib/room-store';
+import { act, react } from '@/lib/room-store';
 import { DiscussionPhase } from './DiscussionPhase';
 import { LastChancePhase } from './LastChancePhase';
 import { RevealPhase } from './RevealPhase';
@@ -66,7 +66,7 @@ export function GameScreen({ view }: { view: RoomView }) {
             </Button>
           )}
           <div className="min-w-0 flex-1">
-            <ReactionBar compact onReact={(emoji) => act({ type: 'react', emoji })} />
+            <ReactionBar compact onReact={react} />
           </div>
         </div>
       </div>

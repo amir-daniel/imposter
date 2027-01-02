@@ -42,8 +42,9 @@ const pending = new Map<number, (r: Result) => void>();
 let pingTimer: ReturnType<typeof setInterval> | null = null;
 let bestRtt = Number.POSITIVE_INFINITY;
 let lastHeard = 0;
-/** Pings go out every 20 s, so this much silence means the socket is dead even if it looks open. */
-const SILENT_MS = 45_000;
+let lastPing = 0;
+/** A pong normally comes back well within a second, so a ping unanswered this long means the socket is dead. */
+const PONG_TIMEOUT_MS = 10_000;
 
 export const useRoom = create<RoomStore>()((set, get) => ({
   code: null,
@@ -73,8 +74,13 @@ export const useRoom = create<RoomStore>()((set, get) => ({
       let n = 0;
       pingTimer = setInterval(() => {
         n++;
+        // Checked against an unanswered ping rather than plain silence: background tabs run timers
+        // rarely, and a quiet room would otherwise look dead and get reconnected for nothing.
+        if (ws.readyState === WebSocket.OPEN && lastPing > lastHeard && Date.now() - lastPing > PONG_TIMEOUT_MS) {
+          ws.reconnect();
+          return;
+        }
         if (n < 4 || n % 10 === 0) ping();
-        if (ws.readyState === WebSocket.OPEN && Date.now() - lastHeard > SILENT_MS) ws.reconnect();
       }, 2_000);
     });
 
@@ -147,7 +153,13 @@ function raw(msg: unknown) {
 }
 
 function ping() {
-  raw({ t: 'ping', at: Date.now() });
+  lastPing = Date.now();
+  raw({ t: 'ping', at: lastPing });
+}
+
+/** Reactions are fire-and-forget: there's nothing to wait for and no error worth a toast. */
+export function react(emoji: string) {
+  raw({ t: 'cmd', seq: ++seq, cmd: { type: 'react', emoji } });
 }
 
 // Phones often wake up with a socket that still looks open but is dead: check it straight away.
