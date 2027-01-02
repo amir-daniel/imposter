@@ -4,12 +4,15 @@ export function normalize(s: string): string {
   return s
     .toLowerCase()
     .normalize('NFKD')
-    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/\p{M}/gu, '')
     .replace(/&/g, ' and ')
-    .replace(/[^a-z0-9 ]+/g, ' ')
+    .replace(/[^\p{L}\p{N} ]+/gu, ' ')
     .replace(/\s+/g, ' ')
     .trim();
 }
+
+/** Comparison key for names and words. Falls back to the raw text when nothing is left, e.g. names made only of emoji. */
+export const textKey = (s: string) => normalize(s) || tidy(s).toLowerCase();
 
 export function singular(token: string): string {
   if (token.length > 4 && token.endsWith('ies')) return `${token.slice(0, -3)}y`;

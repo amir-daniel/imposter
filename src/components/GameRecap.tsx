@@ -46,6 +46,7 @@ export function GameRecap({ result, players, big, meId }: { result: GameResult; 
       >
         <span className="label">The secret word was</span>
         <span className={`font-display font-bold ${big ? 'text-7xl' : 'text-4xl'}`}>{result.word}</span>
+        {result.definition && <span className={`max-w-md font-medium text-ink-soft ${big ? 'text-3xl' : 'text-base'}`}>{result.definition}</span>}
         <span className="chip mt-1">{result.categoryName}</span>
         {result.undercover && (
           <span className={`mt-2 ${big ? 'text-2xl' : ''}`}>

@@ -129,6 +129,8 @@ export interface Game {
   word: string;
   hint: string | null;
   decoy: string;
+  definition: string | null;
+  decoyDefinition: string | null;
   undercover: boolean;
   chaos: boolean;
   imposters: PlayerId[];
@@ -195,6 +197,8 @@ export interface GameResult {
   winner: Winner;
   outcome: Outcome;
   word: string;
+  /** Null when definitions were turned off for the game. */
+  definition: string | null;
   decoy: string;
   undercover: boolean;
   categoryId: string;

@@ -1,6 +1,15 @@
 import { z } from 'zod';
 import type { Command } from './engine/engine';
-import { CATEGORY_IDS, DISCUSSION_OPTIONS, MAX_IMPOSTERS, MIN_TURN_OPTIONS, type Settings, TURN_LIMIT_OPTIONS, VOTE_TIME_OPTIONS } from './settings';
+import {
+  CATEGORY_IDS,
+  CUSTOM_DEFINITION_MAX,
+  DISCUSSION_OPTIONS,
+  MAX_IMPOSTERS,
+  MIN_TURN_OPTIONS,
+  type Settings,
+  TURN_LIMIT_OPTIONS,
+  VOTE_TIME_OPTIONS,
+} from './settings';
 
 /** Runtime validation for everything a client sends. Server-only, so Zod stays out of the app bundle. */
 const oneOf = <T extends readonly number[]>(values: T) =>
@@ -9,6 +18,7 @@ const oneOf = <T extends readonly number[]>(values: T) =>
 export const customWordSchema = z.object({
   word: z.string().trim().min(1).max(24),
   hint: z.string().trim().max(24).optional(),
+  definition: z.string().trim().max(CUSTOM_DEFINITION_MAX).optional(),
 });
 
 export const settingsSchema = z.object({
@@ -17,6 +27,7 @@ export const settingsSchema = z.object({
   gameMode: z.enum(['classic', 'undercover']),
   imposterInfo: z.enum(['nothing', 'category', 'hint', 'category+hint']),
   hintOnlyIfFirst: z.boolean(),
+  showDefinition: z.boolean(),
   imposterCount: z.number().int().min(1).max(MAX_IMPOSTERS),
   chaos: z.boolean(),
   chaosAllowZero: z.boolean(),

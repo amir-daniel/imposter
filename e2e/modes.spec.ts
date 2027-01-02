@@ -111,8 +111,10 @@ test('reactions can be spammed without errors, and skipping discussion goes stra
   const [ann, ben] = seats as [Seat, Seat];
   const fire = ann.page.getByRole('button', { name: 'React 🔥' });
   await expect(fire).toBeVisible();
-  // Dispatched straight to the button: real taps are slow in emulated WebKit, and reactions only float for ~3 s.
-  for (let i = 0; i < 15; i++) await fire.dispatchEvent('click');
+  // All taps in one go inside the page: reactions only float for ~3 s, and one-by-one taps are slow in emulated WebKit.
+  await fire.evaluate((el) => {
+    for (let i = 0; i < 15; i++) (el as HTMLElement).click();
+  });
   const flying = ben.page.locator('div.pointer-events-none[aria-hidden]').locator('span', { hasText: 'Ann' });
   // The old limit let 6 through per 2 s; now every tap arrives.
   await expect.poll(() => flying.count()).toBeGreaterThan(6);

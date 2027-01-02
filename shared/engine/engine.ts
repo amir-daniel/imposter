@@ -11,7 +11,7 @@ import {
   SKIP_DISCUSSION,
   thresholdNeeded,
 } from '../settings';
-import { checkClue, judgeGuess, normalize, tidy } from '../text';
+import { checkClue, judgeGuess, textKey, tidy } from '../text';
 import { chooseWord, guessOptions, type WordBank } from '../words/bank';
 import {
   type Clue,
@@ -210,7 +210,7 @@ export class Engine {
     if (!emoji || emoji.length > 16) return fail('Pick an emoji.');
     const others = this.state.players.filter((p) => p.id !== id);
     if (others.some((p) => p.emoji === emoji)) return fail('That emoji is taken.');
-    if (others.some((p) => normalize(p.name) === normalize(name))) return fail('That name is taken.');
+    if (others.some((p) => textKey(p.name) === textKey(name))) return fail('That name is taken.');
     return ok;
   }
 
@@ -509,7 +509,7 @@ export class Engine {
         if (lc.mode === 'choice') {
           if (!lc.options?.includes(guess)) return fail('Pick one of the options.');
           lc.guess = guess;
-          this.setGuessResult(now, normalize(guess) === normalize(g.word), RESULT_HOLD_MS);
+          this.setGuessResult(now, textKey(guess) === textKey(g.word), RESULT_HOLD_MS);
         } else {
           lc.guess = guess;
           if (this.state.settings.clueMode === 'typed' && !this.state.local) {
@@ -620,6 +620,8 @@ export class Engine {
       word: chosen.word,
       hint: chosen.hint,
       decoy: chosen.decoy,
+      definition: chosen.definition,
+      decoyDefinition: chosen.decoyDefinition,
       undercover: settings.gameMode === 'undercover',
       chaos: settings.chaos,
       imposters,
@@ -888,6 +890,8 @@ export class Engine {
       word: g.word,
       hint: g.hint,
       decoy: g.decoy,
+      definition: g.definition ?? null,
+      decoyDefinition: g.decoyDefinition ?? null,
     };
     g.phase = 'lastChance';
     g.lastChance = {
@@ -1197,6 +1201,7 @@ export class Engine {
       winner,
       outcome,
       word: g.word,
+      definition: this.state.settings.showDefinition ? (g.definition ?? null) : null,
       decoy: g.decoy,
       undercover: g.undercover,
       categoryId: g.categoryId,

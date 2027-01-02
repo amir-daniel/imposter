@@ -3,1307 +3,222 @@
   "name": "Nature",
   "emoji": "🌿",
   "words": [
-    {
-      "word": "Volcano",
-      "hint": "Island",
-      "decoy": "Geyser",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Mountain",
-      "hint": "Hiking Boots",
-      "decoy": "Hill",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Hill",
-      "hint": "Sledding",
-      "decoy": "Mountain",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Valley",
-      "hint": "Echo",
-      "decoy": "Canyon",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Canyon",
-      "hint": "Arizona",
-      "decoy": "Valley",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Waterfall",
-      "hint": "Mist",
-      "decoy": "Rapids",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Rapids",
-      "hint": "Rafting",
-      "decoy": "Waterfall",
-      "difficulty": "medium"
-    },
-    {
-      "word": "River",
-      "hint": "Bridge",
-      "decoy": "Lake",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Lake",
-      "hint": "Canoe",
-      "decoy": "Pond",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Pond",
-      "hint": "Ducks",
-      "decoy": "Lake",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Lagoon",
-      "hint": "Tropical",
-      "decoy": "Coral Reef",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Ocean",
-      "hint": "Voyage",
-      "decoy": "Lake",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Island",
-      "hint": "Castaway",
-      "decoy": "Peninsula",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Peninsula",
-      "hint": "Florida",
-      "decoy": "Island",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Archipelago",
-      "hint": "Ferry Hopping",
-      "decoy": "Island",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Desert",
-      "hint": "Camel",
-      "decoy": "Tundra",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Oasis",
-      "hint": "Thirsty",
-      "decoy": "Mirage",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Mirage",
-      "hint": "Optical",
-      "decoy": "Rainbow",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Glacier",
-      "hint": "Melting",
-      "decoy": "Iceberg",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Iceberg",
-      "hint": "Shipwreck",
-      "decoy": "Glacier",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Cave",
-      "hint": "Bats",
-      "decoy": "Canyon",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Stalactite",
-      "hint": "Dripping",
-      "decoy": "Stalagmite",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Stalagmite",
-      "hint": "Cave Floor",
-      "decoy": "Stalactite",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Swamp",
-      "hint": "Mosquitoes",
-      "decoy": "Jungle",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Jungle",
-      "hint": "Explorer",
-      "decoy": "Forest",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Forest",
-      "hint": "Lumberjack",
-      "decoy": "Jungle",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Savanna",
-      "hint": "Safari",
-      "decoy": "Prairie",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Prairie",
-      "hint": "Wagon",
-      "decoy": "Savanna",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Meadow",
-      "hint": "Wildflowers",
-      "decoy": "Prairie",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Tundra",
-      "hint": "Siberia",
-      "decoy": "Desert",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Cliff",
-      "hint": "Edge",
-      "decoy": "Canyon",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Coral Reef",
-      "hint": "Snorkeling",
-      "decoy": "Lagoon",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Dune",
-      "hint": "Sahara",
-      "decoy": "Hill",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Delta",
-      "hint": "Nile",
-      "decoy": "River",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Fjord",
-      "hint": "Vikings",
-      "decoy": "Glacier",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Geyser",
-      "hint": "Steam",
-      "decoy": "Volcano",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Hot Spring",
-      "hint": "Spa",
-      "decoy": "Geyser",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Plateau",
-      "hint": "Tibet",
-      "decoy": "Mountain",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Crater",
-      "hint": "Impact",
-      "decoy": "Sinkhole",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Sinkhole",
-      "hint": "Collapse",
-      "decoy": "Crater",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Quicksand",
-      "hint": "Sinking",
-      "decoy": "Mud",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Mud",
-      "hint": "Pigs",
-      "decoy": "Clay",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Clay",
-      "hint": "Pottery",
-      "decoy": "Mud",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Whirlpool",
-      "hint": "Spinning",
-      "decoy": "Tornado",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Tide",
-      "hint": "Moon",
-      "decoy": "Wave",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Wave",
-      "hint": "Surfer",
-      "decoy": "Tide",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Tsunami",
-      "hint": "Evacuation",
-      "decoy": "Flood",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Flood",
-      "hint": "Sandbags",
-      "decoy": "Tsunami",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Puddle",
-      "hint": "Rain Boots",
-      "decoy": "Pond",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Rain",
-      "hint": "Umbrella",
-      "decoy": "Snow",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Snow",
-      "hint": "Mittens",
-      "decoy": "Hail",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Hail",
-      "hint": "Car Dents",
-      "decoy": "Sleet",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Sleet",
-      "hint": "Slushy Roads",
-      "decoy": "Hail",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Thunder",
-      "hint": "Rumble",
-      "decoy": "Lightning",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Lightning",
-      "hint": "Zigzag",
-      "decoy": "Thunder",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Tornado",
-      "hint": "Storm Chaser",
-      "decoy": "Hurricane",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Hurricane",
-      "hint": "Eye",
-      "decoy": "Tornado",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Monsoon",
-      "hint": "India",
-      "decoy": "Flood",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Blizzard",
-      "hint": "Whiteout",
-      "decoy": "Avalanche",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Avalanche",
-      "hint": "Ski Patrol",
-      "decoy": "Landslide",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Landslide",
-      "hint": "Heavy Rain",
-      "decoy": "Avalanche",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Fog",
-      "hint": "Lighthouse",
-      "decoy": "Cloud",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Cloud",
-      "hint": "Fluffy",
-      "decoy": "Fog",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Rainbow",
-      "hint": "Colors",
-      "decoy": "Aurora",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Aurora",
-      "hint": "Lapland",
-      "decoy": "Rainbow",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Earthquake",
-      "hint": "Fault",
-      "decoy": "Volcano",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Sunrise",
-      "hint": "Rooster",
-      "decoy": "Sunset",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Sunset",
-      "hint": "Horizon",
-      "decoy": "Sunrise",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Twilight",
-      "hint": "Vampires",
-      "decoy": "Sunset",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Wind",
-      "hint": "Kite",
-      "decoy": "Breeze",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Breeze",
-      "hint": "Sailing",
-      "decoy": "Wind",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Frost",
-      "hint": "Windshield",
-      "decoy": "Dew",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Dew",
-      "hint": "Morning Grass",
-      "decoy": "Frost",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Icicle",
-      "hint": "Rooftop",
-      "decoy": "Stalactite",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Snowflake",
-      "hint": "Unique",
-      "decoy": "Raindrop",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Heatwave",
-      "hint": "Ice Cream",
-      "decoy": "Drought",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Drought",
-      "hint": "Farmers",
-      "decoy": "Heatwave",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Sandstorm",
-      "hint": "Goggles",
-      "decoy": "Blizzard",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Wildfire",
-      "hint": "Smoke",
-      "decoy": "Lava",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Static",
-      "hint": "Balloon Hair",
-      "decoy": "Lightning",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Drizzle",
-      "hint": "Grey Sky",
-      "decoy": "Fog",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Humidity",
-      "hint": "Frizzy Hair",
-      "decoy": "Heatwave",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Gravity",
-      "hint": "Apple",
-      "decoy": "Magnetism",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Spring",
-      "hint": "Easter",
-      "decoy": "Summer",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Summer",
-      "hint": "Vacation",
-      "decoy": "Spring",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Autumn",
-      "hint": "Back To School",
-      "decoy": "Winter",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Winter",
-      "hint": "Scarf",
-      "decoy": "Autumn",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Solstice",
-      "hint": "Stonehenge",
-      "decoy": "Equinox",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Equinox",
-      "hint": "Balance",
-      "decoy": "Solstice",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Sun",
-      "hint": "Tanning",
-      "decoy": "Moon",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Moon",
-      "hint": "Astronaut",
-      "decoy": "Sun",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Full Moon",
-      "hint": "Werewolf",
-      "decoy": "Crescent",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Crescent",
-      "hint": "Croissant",
-      "decoy": "Full Moon",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Star",
-      "hint": "Telescope",
-      "decoy": "Planet",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Comet",
-      "hint": "Tail",
-      "decoy": "Meteor",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Meteor",
-      "hint": "Dinosaurs",
-      "decoy": "Comet",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Asteroid",
-      "hint": "Mining",
-      "decoy": "Meteor",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Black Hole",
-      "hint": "No Escape",
-      "decoy": "Supernova",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Supernova",
-      "hint": "Explosion",
-      "decoy": "Black Hole",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Galaxy",
-      "hint": "Spiral",
-      "decoy": "Nebula",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Nebula",
-      "hint": "Hubble",
-      "decoy": "Galaxy",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Eclipse",
-      "hint": "Shadow",
-      "decoy": "Full Moon",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Constellation",
-      "hint": "Connect Dots",
-      "decoy": "Galaxy",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Big Dipper",
-      "hint": "Ladle",
-      "decoy": "Orion",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Orion",
-      "hint": "Hunter",
-      "decoy": "Big Dipper",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Solar Flare",
-      "hint": "Radio Blackout",
-      "decoy": "Aurora",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Ozone Layer",
-      "hint": "Aerosol",
-      "decoy": "Atmosphere",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Earth",
-      "hint": "Home",
-      "decoy": "Mars",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Mars",
-      "hint": "Rover",
-      "decoy": "Venus",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Venus",
-      "hint": "Love",
-      "decoy": "Mars",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Jupiter",
-      "hint": "Gas Giant",
-      "decoy": "Saturn",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Saturn",
-      "hint": "Hula Hoop",
-      "decoy": "Jupiter",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Mercury",
-      "hint": "Thermometer",
-      "decoy": "Venus",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Neptune",
-      "hint": "Trident",
-      "decoy": "Pluto",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Pluto",
-      "hint": "Demoted",
-      "decoy": "Neptune",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Oak",
-      "hint": "Barrel",
-      "decoy": "Maple",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Maple",
-      "hint": "Canada",
-      "decoy": "Oak",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Elm",
-      "hint": "Shade",
-      "decoy": "Oak",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Pine",
-      "hint": "Air Freshener",
-      "decoy": "Cedar",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Pine Cone",
-      "hint": "Wreath",
-      "decoy": "Acorn",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Acorn",
-      "hint": "Squirrel",
-      "decoy": "Pine Cone",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Palm Tree",
-      "hint": "Hammock",
-      "decoy": "Bamboo",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Bamboo",
-      "hint": "Chopsticks",
-      "decoy": "Palm Tree",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Willow",
-      "hint": "Riverbank",
-      "decoy": "Birch",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Birch",
-      "hint": "White Bark",
-      "decoy": "Willow",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Redwood",
-      "hint": "Giant",
-      "decoy": "Pine",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Eucalyptus",
-      "hint": "Australia",
-      "decoy": "Bamboo",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Cactus",
-      "hint": "Desert",
-      "decoy": "Aloe Vera",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Aloe Vera",
-      "hint": "Sunburn",
-      "decoy": "Cactus",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Bonsai",
-      "hint": "Pruning",
-      "decoy": "Cactus",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Ivy",
-      "hint": "Brick Wall",
-      "decoy": "Moss",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Vine",
-      "hint": "Tarzan",
-      "decoy": "Ivy",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Moss",
-      "hint": "Damp",
-      "decoy": "Fern",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Fern",
-      "hint": "Forest Floor",
-      "decoy": "Moss",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Algae",
-      "hint": "Fish Tank",
-      "decoy": "Seaweed",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Seaweed",
-      "hint": "Sushi",
-      "decoy": "Algae",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Grass",
-      "hint": "Lawnmower",
-      "decoy": "Clover",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Clover",
-      "hint": "Lucky",
-      "decoy": "Dandelion",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Dandelion",
-      "hint": "Wish",
-      "decoy": "Daisy",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Daisy",
-      "hint": "Loves Me Not",
-      "decoy": "Sunflower",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Sunflower",
-      "hint": "Van Gogh",
-      "decoy": "Daisy",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Rose",
-      "hint": "Valentine",
-      "decoy": "Tulip",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Tulip",
-      "hint": "Holland",
-      "decoy": "Daffodil",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Daffodil",
-      "hint": "Trumpet",
-      "decoy": "Tulip",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Lily",
-      "hint": "Pond",
-      "decoy": "Lotus",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Lotus",
-      "hint": "Meditation",
-      "decoy": "Lily",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Orchid",
-      "hint": "Exotic",
-      "decoy": "Hibiscus",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Lavender",
-      "hint": "Bath Salts",
-      "decoy": "Jasmine",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Jasmine",
-      "hint": "Tea",
-      "decoy": "Lavender",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Poppy",
-      "hint": "Remembrance",
-      "decoy": "Tulip",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Violet",
-      "hint": "Poem",
-      "decoy": "Lavender",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Bluebell",
-      "hint": "Woodland",
-      "decoy": "Violet",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Carnation",
-      "hint": "Buttonhole",
-      "decoy": "Rose",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Hibiscus",
-      "hint": "Hawaii",
-      "decoy": "Orchid",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Cherry Blossom",
-      "hint": "Japan",
-      "decoy": "Magnolia",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Edelweiss",
-      "hint": "Alps",
-      "decoy": "Daisy",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Venus Flytrap",
-      "hint": "Carnivore",
-      "decoy": "Cactus",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Marigold",
-      "hint": "Garland",
-      "decoy": "Sunflower",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Buttercup",
-      "hint": "Under Chin",
-      "decoy": "Daisy",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Holly",
-      "hint": "Red Berries",
-      "decoy": "Mistletoe",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Mistletoe",
-      "hint": "Kissing",
-      "decoy": "Holly",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Thistle",
-      "hint": "Scotland",
-      "decoy": "Nettle",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Nettle",
-      "hint": "Itchy Rash",
-      "decoy": "Thistle",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Thorn",
-      "hint": "Sleeping Beauty",
-      "decoy": "Thistle",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Tumbleweed",
-      "hint": "Western",
-      "decoy": "Cactus",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Toadstool",
-      "hint": "Fairies",
-      "decoy": "Mushroom",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Mold",
-      "hint": "Old Bread",
-      "decoy": "Moss",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Pollen",
-      "hint": "Sneezing",
-      "decoy": "Nectar",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Sap",
-      "hint": "Maple Syrup",
-      "decoy": "Amber",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Bark",
-      "hint": "Cinnamon",
-      "decoy": "Moss",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Leaf",
-      "hint": "Rake",
-      "decoy": "Petal",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Petal",
-      "hint": "Flower Girl",
-      "decoy": "Leaf",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Seed",
-      "hint": "Watering Can",
-      "decoy": "Acorn",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Hay",
-      "hint": "Needle",
-      "decoy": "Straw",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Driftwood",
-      "hint": "Beachcomber",
-      "decoy": "Pebble",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Diamond",
-      "hint": "Proposal",
-      "decoy": "Sapphire",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Ruby",
-      "hint": "Slippers",
-      "decoy": "Sapphire",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Sapphire",
-      "hint": "Royal Blue",
-      "decoy": "Ruby",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Emerald",
-      "hint": "Ireland",
-      "decoy": "Jade",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Jade",
-      "hint": "China",
-      "decoy": "Emerald",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Pearl",
-      "hint": "Necklace",
-      "decoy": "Opal",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Opal",
-      "hint": "Shimmer",
-      "decoy": "Pearl",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Amethyst",
-      "hint": "Purple",
-      "decoy": "Quartz",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Topaz",
-      "hint": "Birthstone",
-      "decoy": "Amethyst",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Turquoise",
-      "hint": "Desert Jewelry",
-      "decoy": "Jade",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Crystal",
-      "hint": "Fortune Teller",
-      "decoy": "Quartz",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Quartz",
-      "hint": "Watch",
-      "decoy": "Crystal",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Geode",
-      "hint": "Surprise Inside",
-      "decoy": "Crystal",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Gold",
-      "hint": "Treasure",
-      "decoy": "Silver",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Silver",
-      "hint": "Cutlery",
-      "decoy": "Gold",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Copper",
-      "hint": "Electric Wire",
-      "decoy": "Iron",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Platinum",
-      "hint": "Record Sales",
-      "decoy": "Silver",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Marble",
-      "hint": "Statues",
-      "decoy": "Granite",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Granite",
-      "hint": "Kitchen Counter",
-      "decoy": "Marble",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Slate",
-      "hint": "Roof Tiles",
-      "decoy": "Granite",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Limestone",
-      "hint": "Pyramids",
-      "decoy": "Marble",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Chalk",
-      "hint": "Blackboard",
-      "decoy": "Limestone",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Coal",
-      "hint": "Naughty List",
-      "decoy": "Diamond",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Graphite",
-      "hint": "Pencil",
-      "decoy": "Coal",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Obsidian",
-      "hint": "Minecraft",
-      "decoy": "Flint",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Flint",
-      "hint": "Spark",
-      "decoy": "Obsidian",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Pumice",
-      "hint": "Pedicure",
-      "decoy": "Obsidian",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Lava",
-      "hint": "Lamp",
-      "decoy": "Magma",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Magma",
-      "hint": "Earth Core",
-      "decoy": "Lava",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Sand",
-      "hint": "Hourglass",
-      "decoy": "Gravel",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Gravel",
-      "hint": "Driveway",
-      "decoy": "Sand",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Pebble",
-      "hint": "Skipping",
-      "decoy": "Boulder",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Boulder",
-      "hint": "Rolling",
-      "decoy": "Pebble",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Fossil",
-      "hint": "Museum",
-      "decoy": "Amber",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Amber",
-      "hint": "Mosquito",
-      "decoy": "Fossil",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Soil",
-      "hint": "Earthworm",
-      "decoy": "Clay",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Ice",
-      "hint": "Skating Rink",
-      "decoy": "Snow",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Steam",
-      "hint": "Kettle",
-      "decoy": "Fog",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Fire",
-      "hint": "Marshmallows",
-      "decoy": "Lava",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Oxygen",
-      "hint": "Scuba Tank",
-      "decoy": "Helium",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Helium",
-      "hint": "Balloons",
-      "decoy": "Oxygen",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Uranium",
-      "hint": "Nuclear",
-      "decoy": "Plutonium",
-      "difficulty": "hard"
-    }
+    {"word":"Volcano","hint":"Island","decoy":"Geyser","difficulty":"easy","decoyDefinition":"Hot spring that shoots water and steam into the air"},
+    {"word":"Mountain","hint":"Hiking Boots","decoy":"Hill","difficulty":"easy"},
+    {"word":"Hill","hint":"Sledding","decoy":"Mountain","difficulty":"easy"},
+    {"word":"Valley","hint":"Echo","decoy":"Canyon","difficulty":"easy","definition":"Low land between hills or mountains, often with a river","decoyDefinition":"Deep, narrow gap with steep rock sides, cut by a river"},
+    {"word":"Canyon","hint":"Arizona","decoy":"Valley","difficulty":"easy","definition":"Deep, narrow gap with steep rock sides, cut by a river","decoyDefinition":"Low land between hills or mountains, often with a river"},
+    {"word":"Waterfall","hint":"Mist","decoy":"Rapids","difficulty":"easy","decoyDefinition":"Fast, rough part of a river that flows over rocks"},
+    {"word":"Rapids","hint":"Rafting","decoy":"Waterfall","difficulty":"medium","definition":"Fast, rough part of a river that flows over rocks"},
+    {"word":"River","hint":"Bridge","decoy":"Lake","difficulty":"easy"},
+    {"word":"Lake","hint":"Canoe","decoy":"Pond","difficulty":"easy","decoyDefinition":"Small, shallow area of still water"},
+    {"word":"Pond","hint":"Ducks","decoy":"Lake","difficulty":"easy","definition":"Small area of still water, smaller than a lake"},
+    {"word":"Lagoon","hint":"Tropical","decoy":"Coral Reef","difficulty":"medium","definition":"Shallow water cut off from the sea by sand or a reef","decoyDefinition":"Underwater rocks built by tiny sea animals called coral"},
+    {"word":"Ocean","hint":"Voyage","decoy":"Lake","difficulty":"easy"},
+    {"word":"Island","hint":"Castaway","decoy":"Peninsula","difficulty":"easy","decoyDefinition":"Land with water on three sides, joined to the mainland"},
+    {"word":"Peninsula","hint":"Florida","decoy":"Island","difficulty":"medium","definition":"Land with water on three sides, joined to the mainland"},
+    {"word":"Archipelago","hint":"Ferry Hopping","decoy":"Island","difficulty":"hard","definition":"Group of islands close together in the sea"},
+    {"word":"Desert","hint":"Camel","decoy":"Tundra","difficulty":"easy","decoyDefinition":"Cold, treeless flat land near the Arctic with frozen ground"},
+    {"word":"Oasis","hint":"Thirsty","decoy":"Mirage","difficulty":"medium","definition":"Green spot with water in the middle of a desert","decoyDefinition":"Trick of light making you see water that is not there"},
+    {"word":"Mirage","hint":"Optical","decoy":"Rainbow","difficulty":"medium","definition":"Trick of light making you see water that is not there"},
+    {"word":"Glacier","hint":"Melting","decoy":"Iceberg","difficulty":"easy","definition":"Huge mass of ice that moves very slowly over land"},
+    {"word":"Iceberg","hint":"Shipwreck","decoy":"Glacier","difficulty":"easy","decoyDefinition":"Huge mass of ice that moves very slowly over land"},
+    {"word":"Cave","hint":"Bats","decoy":"Canyon","difficulty":"easy","decoyDefinition":"Deep, narrow gap with steep rock sides, cut by a river"},
+    {"word":"Stalactite","hint":"Dripping","decoy":"Stalagmite","difficulty":"hard","definition":"Rock spike hanging down from a cave ceiling","decoyDefinition":"Rock spike rising up from a cave floor"},
+    {"word":"Stalagmite","hint":"Cave Floor","decoy":"Stalactite","difficulty":"hard","definition":"Rock spike rising up from a cave floor","decoyDefinition":"Rock spike hanging down from a cave ceiling"},
+    {"word":"Swamp","hint":"Mosquitoes","decoy":"Jungle","difficulty":"easy","definition":"Wet, muddy land with trees, often flooded"},
+    {"word":"Jungle","hint":"Explorer","decoy":"Forest","difficulty":"easy"},
+    {"word":"Forest","hint":"Lumberjack","decoy":"Jungle","difficulty":"easy"},
+    {"word":"Savanna","hint":"Safari","decoy":"Prairie","difficulty":"medium","definition":"Hot grassland with few scattered trees, as in Africa","decoyDefinition":"Wide, flat grassland with few trees, as in North America"},
+    {"word":"Prairie","hint":"Wagon","decoy":"Savanna","difficulty":"medium","definition":"Wide, flat grassland with few trees, as in North America","decoyDefinition":"Hot grassland with few scattered trees, as in Africa"},
+    {"word":"Meadow","hint":"Wildflowers","decoy":"Prairie","difficulty":"medium","definition":"Open field of grass and wild flowers","decoyDefinition":"Wide, flat grassland with few trees, as in North America"},
+    {"word":"Tundra","hint":"Siberia","decoy":"Desert","difficulty":"medium","definition":"Cold, treeless flat land near the Arctic with frozen ground"},
+    {"word":"Cliff","hint":"Edge","decoy":"Canyon","difficulty":"easy","definition":"Very steep, high wall of rock, often by the sea","decoyDefinition":"Deep, narrow gap with steep rock sides, cut by a river"},
+    {"word":"Coral Reef","hint":"Snorkeling","decoy":"Lagoon","difficulty":"easy","definition":"Underwater rocks built by tiny sea animals called coral","decoyDefinition":"Shallow seawater area cut off from the open sea"},
+    {"word":"Dune","hint":"Sahara","decoy":"Hill","difficulty":"medium","definition":"Hill of sand piled up by the wind"},
+    {"word":"Delta","hint":"Nile","decoy":"River","difficulty":"hard","definition":"Flat land where a river splits up before reaching the sea"},
+    {"word":"Fjord","hint":"Vikings","decoy":"Glacier","difficulty":"hard","definition":"Long narrow sea inlet between steep cliffs","decoyDefinition":"Huge mass of ice that moves very slowly over land"},
+    {"word":"Geyser","hint":"Steam","decoy":"Volcano","difficulty":"medium","definition":"Hot spring that shoots water and steam into the air"},
+    {"word":"Hot Spring","hint":"Spa","decoy":"Geyser","difficulty":"medium","definition":"Natural pool of hot water heated deep underground","decoyDefinition":"Hole in the ground that shoots boiling water and steam up"},
+    {"word":"Plateau","hint":"Tibet","decoy":"Mountain","difficulty":"hard","definition":"Large, flat area of high land"},
+    {"word":"Crater","hint":"Impact","decoy":"Sinkhole","difficulty":"medium","definition":"Round bowl-shaped dip made by a space rock or volcano","decoyDefinition":"Big hole that suddenly opens when the ground falls in"},
+    {"word":"Sinkhole","hint":"Collapse","decoy":"Crater","difficulty":"hard","definition":"Big hole that suddenly opens when the ground falls in","decoyDefinition":"Round bowl-shaped dip made by a space rock or volcano"},
+    {"word":"Quicksand","hint":"Sinking","decoy":"Mud","difficulty":"medium","definition":"Wet, loose sand you sink into if you step on it","decoyDefinition":"Soft, wet, sticky earth"},
+    {"word":"Mud","hint":"Pigs","decoy":"Clay","difficulty":"easy","definition":"Soft, wet, sticky earth","decoyDefinition":"Sticky earth used to make pots and bricks"},
+    {"word":"Clay","hint":"Pottery","decoy":"Mud","difficulty":"easy","definition":"Sticky earth used to make pots and bricks","decoyDefinition":"Soft, wet, sticky earth"},
+    {"word":"Whirlpool","hint":"Spinning","decoy":"Tornado","difficulty":"medium","definition":"Water spinning fast in a circle, pulling things down"},
+    {"word":"Tide","hint":"Moon","decoy":"Wave","difficulty":"medium","definition":"Daily rise and fall of the sea caused by the moon"},
+    {"word":"Wave","hint":"Surfer","decoy":"Tide","difficulty":"easy","decoyDefinition":"Daily rise and fall of the sea caused by the moon"},
+    {"word":"Tsunami","hint":"Evacuation","decoy":"Flood","difficulty":"easy","decoyDefinition":"When lots of water covers land that is usually dry"},
+    {"word":"Flood","hint":"Sandbags","decoy":"Tsunami","difficulty":"easy","definition":"When lots of water covers land that is usually dry"},
+    {"word":"Puddle","hint":"Rain Boots","decoy":"Pond","difficulty":"easy","definition":"Small pool of rainwater on the ground","decoyDefinition":"Small area of still water, smaller than a lake"},
+    {"word":"Rain","hint":"Umbrella","decoy":"Snow","difficulty":"easy"},
+    {"word":"Snow","hint":"Mittens","decoy":"Hail","difficulty":"easy","decoyDefinition":"Balls of ice that fall from the sky in storms"},
+    {"word":"Hail","hint":"Car Dents","decoy":"Sleet","difficulty":"medium","definition":"Balls of ice that fall from the sky in storms","decoyDefinition":"Half-frozen rain, a mix of rain and melting snow"},
+    {"word":"Sleet","hint":"Slushy Roads","decoy":"Hail","difficulty":"medium","definition":"Half-frozen rain, a mix of rain and melting snow","decoyDefinition":"Balls of ice that fall from the sky in storms"},
+    {"word":"Thunder","hint":"Rumble","decoy":"Lightning","difficulty":"easy","definition":"Loud rumbling noise in the sky during a storm","decoyDefinition":"Bright flash of electricity in the sky during a storm"},
+    {"word":"Lightning","hint":"Zigzag","decoy":"Thunder","difficulty":"easy","definition":"Bright flash of electricity in the sky during a storm","decoyDefinition":"Loud rumbling noise in the sky during a storm"},
+    {"word":"Tornado","hint":"Storm Chaser","decoy":"Hurricane","difficulty":"easy"},
+    {"word":"Hurricane","hint":"Eye","decoy":"Tornado","difficulty":"easy"},
+    {"word":"Monsoon","hint":"India","decoy":"Flood","difficulty":"medium","definition":"Seasonal wind bringing months of heavy rain, as in India","decoyDefinition":"When lots of water covers land that is usually dry"},
+    {"word":"Blizzard","hint":"Whiteout","decoy":"Avalanche","difficulty":"easy","definition":"Heavy snow with strong wind that makes it hard to see","decoyDefinition":"Mass of snow rushing fast down a mountainside"},
+    {"word":"Avalanche","hint":"Ski Patrol","decoy":"Landslide","difficulty":"easy","definition":"Mass of snow rushing fast down a mountainside","decoyDefinition":"Mass of earth and rocks falling down a hill"},
+    {"word":"Landslide","hint":"Heavy Rain","decoy":"Avalanche","difficulty":"medium","definition":"Mass of earth and rocks falling down a hill","decoyDefinition":"Mass of snow rushing fast down a mountainside"},
+    {"word":"Fog","hint":"Lighthouse","decoy":"Cloud","difficulty":"easy","definition":"Thick cloud near the ground that makes it hard to see"},
+    {"word":"Cloud","hint":"Fluffy","decoy":"Fog","difficulty":"easy","decoyDefinition":"Thick mist near the ground that makes it hard to see"},
+    {"word":"Rainbow","hint":"Colors","decoy":"Aurora","difficulty":"easy","decoyDefinition":"Colored lights that glow in the night sky near the poles"},
+    {"word":"Aurora","hint":"Lapland","decoy":"Rainbow","difficulty":"medium","definition":"Colored lights that glow in the night sky near the poles"},
+    {"word":"Earthquake","hint":"Fault","decoy":"Volcano","difficulty":"easy"},
+    {"word":"Sunrise","hint":"Rooster","decoy":"Sunset","difficulty":"easy"},
+    {"word":"Sunset","hint":"Horizon","decoy":"Sunrise","difficulty":"easy"},
+    {"word":"Twilight","hint":"Vampires","decoy":"Sunset","difficulty":"medium","definition":"Dim light just after sunset, before it gets dark"},
+    {"word":"Wind","hint":"Kite","decoy":"Breeze","difficulty":"easy","decoyDefinition":"Light, gentle movement of air"},
+    {"word":"Breeze","hint":"Sailing","decoy":"Wind","difficulty":"easy","definition":"Light, gentle wind"},
+    {"word":"Frost","hint":"Windshield","decoy":"Dew","difficulty":"medium","definition":"Thin layer of ice crystals on cold surfaces","decoyDefinition":"Tiny drops of water on grass in the early morning"},
+    {"word":"Dew","hint":"Morning Grass","decoy":"Frost","difficulty":"medium","definition":"Tiny drops of water on grass in the early morning","decoyDefinition":"Thin layer of ice crystals on cold surfaces"},
+    {"word":"Icicle","hint":"Rooftop","decoy":"Stalactite","difficulty":"medium","definition":"Hanging spike of ice formed from dripping water","decoyDefinition":"Rock spike hanging down from a cave ceiling"},
+    {"word":"Snowflake","hint":"Unique","decoy":"Raindrop","difficulty":"easy"},
+    {"word":"Heatwave","hint":"Ice Cream","decoy":"Drought","difficulty":"medium","decoyDefinition":"Long time with little or no rain, so land gets very dry"},
+    {"word":"Drought","hint":"Farmers","decoy":"Heatwave","difficulty":"medium","definition":"Long time with little or no rain, so land gets very dry"},
+    {"word":"Sandstorm","hint":"Goggles","decoy":"Blizzard","difficulty":"medium","decoyDefinition":"Heavy snow with strong wind that makes it hard to see"},
+    {"word":"Wildfire","hint":"Smoke","decoy":"Lava","difficulty":"medium","definition":"Large fire spreading out of control in a forest or field"},
+    {"word":"Static","hint":"Balloon Hair","decoy":"Lightning","difficulty":"hard","definition":"Built-up electric charge that gives small shocks","decoyDefinition":"Bright flash of electricity in the sky during a storm"},
+    {"word":"Drizzle","hint":"Grey Sky","decoy":"Fog","difficulty":"medium","definition":"Light rain with very small drops","decoyDefinition":"Thick cloud near the ground that makes it hard to see"},
+    {"word":"Humidity","hint":"Frizzy Hair","decoy":"Heatwave","difficulty":"medium","definition":"Moisture in the air that makes it feel sticky"},
+    {"word":"Gravity","hint":"Apple","decoy":"Magnetism","difficulty":"medium","decoyDefinition":"Force of magnets that pulls iron and steel"},
+    {"word":"Spring","hint":"Easter","decoy":"Summer","difficulty":"easy","definition":"Season after winter, when plants start to grow"},
+    {"word":"Summer","hint":"Vacation","decoy":"Spring","difficulty":"easy","decoyDefinition":"Season after winter, when plants start to grow"},
+    {"word":"Autumn","hint":"Back To School","decoy":"Winter","difficulty":"easy"},
+    {"word":"Winter","hint":"Scarf","decoy":"Autumn","difficulty":"easy"},
+    {"word":"Solstice","hint":"Stonehenge","decoy":"Equinox","difficulty":"hard","definition":"Day of the year with the most or least daylight","decoyDefinition":"One of two days a year when day and night are equal"},
+    {"word":"Equinox","hint":"Balance","decoy":"Solstice","difficulty":"hard","definition":"One of two days a year when day and night are equal","decoyDefinition":"Day of the year with the most or least daylight"},
+    {"word":"Sun","hint":"Tanning","decoy":"Moon","difficulty":"easy"},
+    {"word":"Moon","hint":"Astronaut","decoy":"Sun","difficulty":"easy"},
+    {"word":"Full Moon","hint":"Werewolf","decoy":"Crescent","difficulty":"easy","decoyDefinition":"Thin curved shape seen in the night sky, like a banana"},
+    {"word":"Crescent","hint":"Croissant","decoy":"Full Moon","difficulty":"hard","definition":"Thin curved shape of the moon, like a banana"},
+    {"word":"Star","hint":"Telescope","decoy":"Planet","difficulty":"easy"},
+    {"word":"Comet","hint":"Tail","decoy":"Meteor","difficulty":"easy","definition":"Icy space object that grows a glowing tail near the sun","decoyDefinition":"Space rock burning up in the sky as a shooting star"},
+    {"word":"Meteor","hint":"Dinosaurs","decoy":"Comet","difficulty":"easy","definition":"Space rock burning up in the sky as a shooting star","decoyDefinition":"Icy space object that grows a glowing tail near the sun"},
+    {"word":"Asteroid","hint":"Mining","decoy":"Meteor","difficulty":"medium","definition":"Rocky space object orbiting the sun, smaller than a planet","decoyDefinition":"Space rock burning up in the sky as a shooting star"},
+    {"word":"Black Hole","hint":"No Escape","decoy":"Supernova","difficulty":"medium","decoyDefinition":"Huge explosion of a dying star"},
+    {"word":"Supernova","hint":"Explosion","decoy":"Black Hole","difficulty":"hard","definition":"Huge explosion of a dying star"},
+    {"word":"Galaxy","hint":"Spiral","decoy":"Nebula","difficulty":"medium","decoyDefinition":"Giant cloud of gas and dust in space"},
+    {"word":"Nebula","hint":"Hubble","decoy":"Galaxy","difficulty":"hard","definition":"Giant cloud of gas and dust in space"},
+    {"word":"Eclipse","hint":"Shadow","decoy":"Full Moon","difficulty":"medium","definition":"When the moon blocks the sun or Earth shades the moon"},
+    {"word":"Constellation","hint":"Connect Dots","decoy":"Galaxy","difficulty":"medium","definition":"Group of stars forming a picture in the night sky"},
+    {"word":"Big Dipper","hint":"Ladle","decoy":"Orion","difficulty":"hard","definition":"Seven bright stars that form the shape of a big spoon","decoyDefinition":"Famous star pattern shaped like a hunter with a belt"},
+    {"word":"Orion","hint":"Hunter","decoy":"Big Dipper","difficulty":"hard","definition":"Famous star pattern shaped like a hunter with a belt","decoyDefinition":"Seven bright stars that form the shape of a big spoon"},
+    {"word":"Solar Flare","hint":"Radio Blackout","decoy":"Aurora","difficulty":"hard","definition":"Sudden burst of energy from the sun's surface","decoyDefinition":"Colored lights that glow in the night sky near the poles"},
+    {"word":"Ozone Layer","hint":"Aerosol","decoy":"Atmosphere","difficulty":"hard","decoyDefinition":"Blanket of air surrounding the Earth"},
+    {"word":"Earth","hint":"Home","decoy":"Mars","difficulty":"easy"},
+    {"word":"Mars","hint":"Rover","decoy":"Venus","difficulty":"easy","decoyDefinition":"Second planet from the sun, very hot and very bright"},
+    {"word":"Venus","hint":"Love","decoy":"Mars","difficulty":"medium","definition":"Second planet from the sun, very hot and very bright"},
+    {"word":"Jupiter","hint":"Gas Giant","decoy":"Saturn","difficulty":"easy"},
+    {"word":"Saturn","hint":"Hula Hoop","decoy":"Jupiter","difficulty":"easy"},
+    {"word":"Mercury","hint":"Thermometer","decoy":"Venus","difficulty":"medium","definition":"Smallest planet and the closest one to the sun","decoyDefinition":"Second planet from the sun, very hot and very bright"},
+    {"word":"Neptune","hint":"Trident","decoy":"Pluto","difficulty":"hard","definition":"Far, cold blue planet, eighth from the sun","decoyDefinition":"Small icy dwarf planet at the far edge of our solar system"},
+    {"word":"Pluto","hint":"Demoted","decoy":"Neptune","difficulty":"medium","definition":"Small icy dwarf planet at the far edge of our solar system","decoyDefinition":"Far, cold blue planet, eighth from the sun"},
+    {"word":"Oak","hint":"Barrel","decoy":"Maple","difficulty":"easy","definition":"Large strong tree whose nuts are acorns","decoyDefinition":"Tree with hand-shaped leaves, source of a sweet syrup"},
+    {"word":"Maple","hint":"Canada","decoy":"Oak","difficulty":"easy","definition":"Tree with hand-shaped leaves, source of a sweet syrup","decoyDefinition":"Large strong tree whose nuts are acorns"},
+    {"word":"Elm","hint":"Shade","decoy":"Oak","difficulty":"hard","definition":"Tall shade tree with rough, toothed leaves","decoyDefinition":"Large strong tree whose nuts are acorns"},
+    {"word":"Pine","hint":"Air Freshener","decoy":"Cedar","difficulty":"easy","definition":"Evergreen tree with needles and cones","decoyDefinition":"Tall evergreen tree with fragrant reddish wood"},
+    {"word":"Pine Cone","hint":"Wreath","decoy":"Acorn","difficulty":"medium","definition":"Hard, scaly seed case that grows on pine trees","decoyDefinition":"Nut of the oak tree, with a little cap"},
+    {"word":"Acorn","hint":"Squirrel","decoy":"Pine Cone","difficulty":"easy","definition":"Nut of the oak tree, with a little cap","decoyDefinition":"Hard, scaly seed case that grows on pine trees"},
+    {"word":"Palm Tree","hint":"Hammock","decoy":"Bamboo","difficulty":"easy"},
+    {"word":"Bamboo","hint":"Chopsticks","decoy":"Palm Tree","difficulty":"medium"},
+    {"word":"Willow","hint":"Riverbank","decoy":"Birch","difficulty":"medium","definition":"Tree with long thin branches that hang down, often by water","decoyDefinition":"Slim tree with white, papery bark"},
+    {"word":"Birch","hint":"White Bark","decoy":"Willow","difficulty":"medium","definition":"Slim tree with white, papery bark","decoyDefinition":"Tree with long thin branches that hang down, often by water"},
+    {"word":"Redwood","hint":"Giant","decoy":"Pine","difficulty":"medium","definition":"Giant tree of California, among the tallest on Earth","decoyDefinition":"Evergreen tree with needles and cones"},
+    {"word":"Eucalyptus","hint":"Australia","decoy":"Bamboo","difficulty":"hard","definition":"Australian tree with strong-smelling leaves that koalas eat"},
+    {"word":"Cactus","hint":"Desert","decoy":"Aloe Vera","difficulty":"easy"},
+    {"word":"Aloe Vera","hint":"Sunburn","decoy":"Cactus","difficulty":"medium"},
+    {"word":"Bonsai","hint":"Pruning","decoy":"Cactus","difficulty":"medium"},
+    {"word":"Ivy","hint":"Brick Wall","decoy":"Moss","difficulty":"medium","definition":"Climbing plant with shiny leaves that covers walls","decoyDefinition":"Soft green plant that grows on rocks and trees"},
+    {"word":"Vine","hint":"Tarzan","decoy":"Ivy","difficulty":"medium","definition":"Plant with long stems that climb or trail, like grapes","decoyDefinition":"Climbing plant with shiny leaves that covers walls"},
+    {"word":"Moss","hint":"Damp","decoy":"Fern","difficulty":"medium","definition":"Soft green plant that grows on rocks and trees","decoyDefinition":"Green plant with feathery leaves and no flowers"},
+    {"word":"Fern","hint":"Forest Floor","decoy":"Moss","difficulty":"medium","definition":"Green plant with feathery leaves and no flowers","decoyDefinition":"Soft green plant that grows on rocks and trees"},
+    {"word":"Algae","hint":"Fish Tank","decoy":"Seaweed","difficulty":"medium","definition":"Simple plant-like life in water, like green pond scum","decoyDefinition":"Plants that grow in the sea, some used in sushi"},
+    {"word":"Seaweed","hint":"Sushi","decoy":"Algae","difficulty":"medium","definition":"Plants that grow in the sea, some used in sushi","decoyDefinition":"Simple plant-like life in water, like green pond scum"},
+    {"word":"Grass","hint":"Lawnmower","decoy":"Clover","difficulty":"easy","decoyDefinition":"Small plant with three round leaves, lucky if it has four"},
+    {"word":"Clover","hint":"Lucky","decoy":"Dandelion","difficulty":"medium","definition":"Small plant with three round leaves, lucky if it has four","decoyDefinition":"Yellow weed flower that turns into a fluffy white ball"},
+    {"word":"Dandelion","hint":"Wish","decoy":"Daisy","difficulty":"easy","definition":"Yellow weed flower that turns into a fluffy white ball","decoyDefinition":"Small flower with white petals and a yellow center"},
+    {"word":"Daisy","hint":"Loves Me Not","decoy":"Sunflower","difficulty":"easy","definition":"Small flower with white petals and a yellow center"},
+    {"word":"Sunflower","hint":"Van Gogh","decoy":"Daisy","difficulty":"easy","decoyDefinition":"Small flower with white petals and a yellow center"},
+    {"word":"Rose","hint":"Valentine","decoy":"Tulip","difficulty":"easy","decoyDefinition":"Cup-shaped spring flower grown from a bulb"},
+    {"word":"Tulip","hint":"Holland","decoy":"Daffodil","difficulty":"easy","definition":"Cup-shaped spring flower grown from a bulb","decoyDefinition":"Yellow spring flower with a trumpet-shaped center"},
+    {"word":"Daffodil","hint":"Trumpet","decoy":"Tulip","difficulty":"medium","definition":"Yellow spring flower with a trumpet-shaped center","decoyDefinition":"Cup-shaped spring flower grown from a bulb"},
+    {"word":"Lily","hint":"Pond","decoy":"Lotus","difficulty":"medium","definition":"Tall plant with big trumpet-shaped flowers","decoyDefinition":"Sacred Asian water flower that grows in muddy ponds"},
+    {"word":"Lotus","hint":"Meditation","decoy":"Lily","difficulty":"medium","definition":"Sacred Asian water flower that grows in muddy ponds","decoyDefinition":"Tall plant with big trumpet-shaped flowers"},
+    {"word":"Orchid","hint":"Exotic","decoy":"Hibiscus","difficulty":"medium","definition":"Exotic flower with unusual, delicate shapes","decoyDefinition":"Large colorful tropical flower, often red"},
+    {"word":"Lavender","hint":"Bath Salts","decoy":"Jasmine","difficulty":"medium","definition":"Purple-flowered herb with a calming smell","decoyDefinition":"Climbing plant with sweet-smelling small white flowers"},
+    {"word":"Jasmine","hint":"Tea","decoy":"Lavender","difficulty":"hard","definition":"Climbing plant with sweet-smelling small white flowers","decoyDefinition":"Purple-flowered herb with a calming smell"},
+    {"word":"Poppy","hint":"Remembrance","decoy":"Tulip","difficulty":"medium","definition":"Red flower with a dark center, worn to remember war dead","decoyDefinition":"Cup-shaped spring flower grown from a bulb"},
+    {"word":"Violet","hint":"Poem","decoy":"Lavender","difficulty":"medium","definition":"Small purple flower with a sweet smell","decoyDefinition":"Purple-flowered herb with a calming smell"},
+    {"word":"Bluebell","hint":"Woodland","decoy":"Violet","difficulty":"hard","definition":"Woodland plant with small blue bell-shaped flowers","decoyDefinition":"Small purple flower with a sweet smell"},
+    {"word":"Carnation","hint":"Buttonhole","decoy":"Rose","difficulty":"hard","definition":"Frilly flower often worn on a suit jacket"},
+    {"word":"Hibiscus","hint":"Hawaii","decoy":"Orchid","difficulty":"hard","definition":"Large colorful tropical flower, often red","decoyDefinition":"Exotic flower with unusual, delicate shapes"},
+    {"word":"Cherry Blossom","hint":"Japan","decoy":"Magnolia","difficulty":"medium","definition":"Pink spring flowers of the cherry tree, famous in Japan","decoyDefinition":"Tree with large pink or white cup-shaped flowers"},
+    {"word":"Edelweiss","hint":"Alps","decoy":"Daisy","difficulty":"hard","definition":"Small white star-shaped flower of high mountains","decoyDefinition":"Small flower with white petals and a yellow center"},
+    {"word":"Venus Flytrap","hint":"Carnivore","decoy":"Cactus","difficulty":"medium","definition":"Plant with snapping leaves that catch and eat insects"},
+    {"word":"Marigold","hint":"Garland","decoy":"Sunflower","difficulty":"hard","definition":"Orange or yellow garden flower"},
+    {"word":"Buttercup","hint":"Under Chin","decoy":"Daisy","difficulty":"hard","definition":"Small shiny yellow wildflower","decoyDefinition":"Small flower with white petals and a yellow center"},
+    {"word":"Holly","hint":"Red Berries","decoy":"Mistletoe","difficulty":"medium","definition":"Evergreen bush with prickly leaves and red berries","decoyDefinition":"Plant with white berries that people kiss under at Christmas"},
+    {"word":"Mistletoe","hint":"Kissing","decoy":"Holly","difficulty":"medium","definition":"Plant with white berries that people kiss under at Christmas","decoyDefinition":"Evergreen bush with prickly leaves and red berries"},
+    {"word":"Thistle","hint":"Scotland","decoy":"Nettle","difficulty":"hard","definition":"Prickly wild plant with a purple flower","decoyDefinition":"Wild plant with hairs that sting your skin"},
+    {"word":"Nettle","hint":"Itchy Rash","decoy":"Thistle","difficulty":"hard","definition":"Wild plant with hairs that sting your skin","decoyDefinition":"Prickly wild plant with a purple flower"},
+    {"word":"Thorn","hint":"Sleeping Beauty","decoy":"Thistle","difficulty":"medium","definition":"Sharp point on a plant stem, like on a rose","decoyDefinition":"Prickly wild plant with a purple flower"},
+    {"word":"Tumbleweed","hint":"Western","decoy":"Cactus","difficulty":"medium","definition":"Dry plant that breaks off and rolls across the desert"},
+    {"word":"Toadstool","hint":"Fairies","decoy":"Mushroom","difficulty":"medium","definition":"Wild mushroom with a round cap, often poisonous"},
+    {"word":"Mold","hint":"Old Bread","decoy":"Moss","difficulty":"medium","definition":"Fuzzy fungus that grows on old, damp food","decoyDefinition":"Soft green plant that grows on rocks and trees"},
+    {"word":"Pollen","hint":"Sneezing","decoy":"Nectar","difficulty":"medium","definition":"Fine yellow powder from flowers that causes sneezing","decoyDefinition":"Sweet liquid in flowers that bees drink"},
+    {"word":"Sap","hint":"Maple Syrup","decoy":"Amber","difficulty":"hard","definition":"Sticky liquid that flows inside trees and plants","decoyDefinition":"Hard golden-brown stone made from old tree resin"},
+    {"word":"Bark","hint":"Cinnamon","decoy":"Moss","difficulty":"medium","definition":"Tough outer covering of a tree trunk","decoyDefinition":"Soft green plant that grows on rocks and trees"},
+    {"word":"Leaf","hint":"Rake","decoy":"Petal","difficulty":"easy","decoyDefinition":"One of the soft colored parts of a flower"},
+    {"word":"Petal","hint":"Flower Girl","decoy":"Leaf","difficulty":"medium","definition":"One of the soft colored parts of a flower"},
+    {"word":"Seed","hint":"Watering Can","decoy":"Acorn","difficulty":"easy","definition":"Small part of a plant that grows into a new plant","decoyDefinition":"Nut of the oak tree, with a little cap"},
+    {"word":"Hay","hint":"Needle","decoy":"Straw","difficulty":"medium","definition":"Dried grass used to feed farm animals","decoyDefinition":"Dry stalks left after grain harvest, used for animal bedding"},
+    {"word":"Driftwood","hint":"Beachcomber","decoy":"Pebble","difficulty":"hard","definition":"Wood washed up on a beach by the sea","decoyDefinition":"Small smooth stone, often found on beaches"},
+    {"word":"Diamond","hint":"Proposal","decoy":"Sapphire","difficulty":"easy","decoyDefinition":"Precious blue gemstone"},
+    {"word":"Ruby","hint":"Slippers","decoy":"Sapphire","difficulty":"easy","definition":"Precious deep red gemstone","decoyDefinition":"Precious blue gemstone"},
+    {"word":"Sapphire","hint":"Royal Blue","decoy":"Ruby","difficulty":"medium","definition":"Precious blue gemstone","decoyDefinition":"Precious deep red gemstone"},
+    {"word":"Emerald","hint":"Ireland","decoy":"Jade","difficulty":"medium","definition":"Precious green gemstone","decoyDefinition":"Green stone used for carving, prized in China"},
+    {"word":"Jade","hint":"China","decoy":"Emerald","difficulty":"medium","definition":"Green stone used for carving, prized in China","decoyDefinition":"Precious green gemstone"},
+    {"word":"Pearl","hint":"Necklace","decoy":"Opal","difficulty":"easy","decoyDefinition":"Milky gemstone that flashes rainbow colors"},
+    {"word":"Opal","hint":"Shimmer","decoy":"Pearl","difficulty":"hard","definition":"Milky gemstone that flashes rainbow colors"},
+    {"word":"Amethyst","hint":"Purple","decoy":"Quartz","difficulty":"hard","definition":"Purple gemstone often used in jewelry","decoyDefinition":"Common hard clear mineral, used in watches"},
+    {"word":"Topaz","hint":"Birthstone","decoy":"Amethyst","difficulty":"hard","definition":"Gemstone, often golden yellow or blue","decoyDefinition":"Purple gemstone often used in jewelry"},
+    {"word":"Turquoise","hint":"Desert Jewelry","decoy":"Jade","difficulty":"hard","definition":"Sky-blue to green stone used in jewelry","decoyDefinition":"Green stone used for carving, prized in China"},
+    {"word":"Crystal","hint":"Fortune Teller","decoy":"Quartz","difficulty":"easy","decoyDefinition":"Common hard clear mineral, used in watches"},
+    {"word":"Quartz","hint":"Watch","decoy":"Crystal","difficulty":"medium","definition":"Common hard clear mineral, used in watches"},
+    {"word":"Geode","hint":"Surprise Inside","decoy":"Crystal","difficulty":"hard","definition":"Plain rock that is hollow with crystals inside"},
+    {"word":"Gold","hint":"Treasure","decoy":"Silver","difficulty":"easy"},
+    {"word":"Silver","hint":"Cutlery","decoy":"Gold","difficulty":"easy"},
+    {"word":"Copper","hint":"Electric Wire","decoy":"Iron","difficulty":"medium","definition":"Reddish-brown metal used in electric wires","decoyDefinition":"Strong grey metal used to make steel"},
+    {"word":"Platinum","hint":"Record Sales","decoy":"Silver","difficulty":"hard"},
+    {"word":"Marble","hint":"Statues","decoy":"Granite","difficulty":"easy","definition":"Smooth, often white rock used for statues and floors","decoyDefinition":"Very hard speckled rock used for kitchen counters"},
+    {"word":"Granite","hint":"Kitchen Counter","decoy":"Marble","difficulty":"medium","definition":"Very hard speckled rock used for kitchen counters","decoyDefinition":"Smooth, often white rock used for statues and floors"},
+    {"word":"Slate","hint":"Roof Tiles","decoy":"Granite","difficulty":"hard","definition":"Dark grey rock that splits into thin flat sheets","decoyDefinition":"Very hard speckled rock used for kitchen counters"},
+    {"word":"Limestone","hint":"Pyramids","decoy":"Marble","difficulty":"hard","definition":"Pale rock made from old shells, used in building","decoyDefinition":"Smooth, often white rock used for statues and floors"},
+    {"word":"Chalk","hint":"Blackboard","decoy":"Limestone","difficulty":"medium","definition":"Soft white rock used for writing on boards","decoyDefinition":"Pale rock made from old shells, used in building"},
+    {"word":"Coal","hint":"Naughty List","decoy":"Diamond","difficulty":"easy","definition":"Black rock burned as fuel"},
+    {"word":"Graphite","hint":"Pencil","decoy":"Coal","difficulty":"hard","definition":"Soft grey-black mineral used in pencils","decoyDefinition":"Black rock burned as fuel"},
+    {"word":"Obsidian","hint":"Minecraft","decoy":"Flint","difficulty":"hard","definition":"Shiny black natural glass made by volcanoes","decoyDefinition":"Hard grey stone that makes sparks when struck"},
+    {"word":"Flint","hint":"Spark","decoy":"Obsidian","difficulty":"medium","definition":"Hard grey stone that makes sparks when struck","decoyDefinition":"Shiny black natural glass made by volcanoes"},
+    {"word":"Pumice","hint":"Pedicure","decoy":"Obsidian","difficulty":"hard","definition":"Light volcanic rock full of holes that can float","decoyDefinition":"Shiny black natural glass made by volcanoes"},
+    {"word":"Lava","hint":"Lamp","decoy":"Magma","difficulty":"easy","decoyDefinition":"Hot melted rock deep under the ground"},
+    {"word":"Magma","hint":"Earth Core","decoy":"Lava","difficulty":"hard","definition":"Hot melted rock deep under the ground"},
+    {"word":"Sand","hint":"Hourglass","decoy":"Gravel","difficulty":"easy","decoyDefinition":"Small loose stones used on paths and roads"},
+    {"word":"Gravel","hint":"Driveway","decoy":"Sand","difficulty":"medium","definition":"Small loose stones used on paths and roads"},
+    {"word":"Pebble","hint":"Skipping","decoy":"Boulder","difficulty":"easy","definition":"Small smooth stone, often found on beaches","decoyDefinition":"Very large, rounded rock"},
+    {"word":"Boulder","hint":"Rolling","decoy":"Pebble","difficulty":"medium","definition":"Very large, rounded rock","decoyDefinition":"Small smooth stone, often found on beaches"},
+    {"word":"Fossil","hint":"Museum","decoy":"Amber","difficulty":"easy","definition":"Remains of an ancient plant or animal turned to stone","decoyDefinition":"Hard golden-brown stone made from old tree resin"},
+    {"word":"Amber","hint":"Mosquito","decoy":"Fossil","difficulty":"medium","definition":"Hard golden-brown stone made from old tree resin","decoyDefinition":"Remains of an ancient plant or animal turned to stone"},
+    {"word":"Soil","hint":"Earthworm","decoy":"Clay","difficulty":"easy","definition":"Top layer of earth where plants grow","decoyDefinition":"Sticky earth used to make pots and bricks"},
+    {"word":"Ice","hint":"Skating Rink","decoy":"Snow","difficulty":"easy"},
+    {"word":"Steam","hint":"Kettle","decoy":"Fog","difficulty":"medium","definition":"Hot cloud of water vapor from boiling water","decoyDefinition":"Thick cloud near the ground that makes it hard to see"},
+    {"word":"Fire","hint":"Marshmallows","decoy":"Lava","difficulty":"easy"},
+    {"word":"Oxygen","hint":"Scuba Tank","decoy":"Helium","difficulty":"medium"},
+    {"word":"Helium","hint":"Balloons","decoy":"Oxygen","difficulty":"medium"},
+    {"word":"Uranium","hint":"Nuclear","decoy":"Plutonium","difficulty":"hard","definition":"Radioactive metal used as nuclear fuel","decoyDefinition":"Radioactive man-made metal used in nuclear weapons"}
   ]
 }

@@ -25,10 +25,12 @@ export const TURN_LIMIT_OPTIONS = [0, 20, 30, 45, 60, 90] as const;
 export const SKIP_DISCUSSION = -1;
 export const DISCUSSION_OPTIONS = [SKIP_DISCUSSION, 0, 60, 90, 120, 180] as const;
 export const VOTE_TIME_OPTIONS = [20, 30, 45, 60] as const;
+export const CUSTOM_DEFINITION_MAX = 80;
 
 export interface CustomWord {
   word: string;
   hint?: string | undefined;
+  definition?: string | undefined;
 }
 
 /** Room settings. Validated on the server by `settingsSchema` in schemas.ts (kept out of the client bundle). */
@@ -39,6 +41,8 @@ export interface Settings {
   imposterInfo: 'nothing' | 'category' | 'hint' | 'category+hint';
   /** Only the imposter who takes the very first turn gets the hint; later ones have heard clues already. */
   hintOnlyIfFirst: boolean;
+  /** Show a short line explaining the secret word on the card and when it's revealed. */
+  showDefinition: boolean;
   imposterCount: number;
   chaos: boolean;
   chaosAllowZero: boolean;
@@ -68,6 +72,7 @@ export const DEFAULT_SETTINGS: Settings = {
   gameMode: 'classic',
   imposterInfo: 'category',
   hintOnlyIfFirst: true,
+  showDefinition: true,
   imposterCount: 1,
   chaos: false,
   chaosAllowZero: false,

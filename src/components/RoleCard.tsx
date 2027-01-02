@@ -54,6 +54,11 @@ export function RoleCard({ card, players, onFirstReveal, compact, open }: RoleCa
       <span data-testid="card-word" className="break-words font-display text-[2.1rem] font-bold leading-tight">
         {card.kind === 'imposter' ? 'Imposter' : card.word}
       </span>
+      {card.definition && (
+        <span data-testid="card-definition" className="text-sm font-medium leading-snug text-ink-soft">
+          {card.definition}
+        </span>
+      )}
       {card.category && (
         <span className="chip mt-1">
           <span className="text-ink-soft">Category</span> {card.category}

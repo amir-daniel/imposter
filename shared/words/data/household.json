@@ -3,1679 +3,284 @@
   "name": "Household Items",
   "emoji": "🛋️",
   "words": [
-    {
-      "word": "Sofa",
-      "hint": "Lazy Sunday",
-      "decoy": "Armchair",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Armchair",
-      "hint": "Fireside",
-      "decoy": "Sofa",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Bed",
-      "hint": "Monsters",
-      "decoy": "Hammock",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Chair",
-      "hint": "Musical",
-      "decoy": "Stool",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Table",
-      "hint": "Dinner",
-      "decoy": "Desk",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Desk",
-      "hint": "Homework",
-      "decoy": "Table",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Bookshelf",
-      "hint": "Library",
-      "decoy": "Cabinet",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Wardrobe",
-      "hint": "Narnia",
-      "decoy": "Dresser",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Dresser",
-      "hint": "Folded Clothes",
-      "decoy": "Wardrobe",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Nightstand",
-      "hint": "Reading Glasses",
-      "decoy": "Side Table",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Coffee Table",
-      "hint": "Magazines",
-      "decoy": "Ottoman",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Ottoman",
-      "hint": "Empire",
-      "decoy": "Footstool",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Bench",
-      "hint": "Hallway",
-      "decoy": "Stool",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Rocking Chair",
-      "hint": "Porch",
-      "decoy": "Recliner",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Recliner",
-      "hint": "Nap",
-      "decoy": "Armchair",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Bunk Bed",
-      "hint": "Siblings",
-      "decoy": "Crib",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Crib",
-      "hint": "Lullaby",
-      "decoy": "Playpen",
-      "difficulty": "medium"
-    },
-    {
-      "word": "High Chair",
-      "hint": "Messy",
-      "decoy": "Booster Seat",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Hammock",
-      "hint": "Two Trees",
-      "decoy": "Deck Chair",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Mirror",
-      "hint": "Snow White",
-      "decoy": "Window",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Carpet",
-      "hint": "Aladdin",
-      "decoy": "Rug",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Curtains",
-      "hint": "Theater",
-      "decoy": "Blinds",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Blinds",
-      "hint": "Shade",
-      "decoy": "Curtains",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Lamp",
-      "hint": "Moth",
-      "decoy": "Candle",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Chandelier",
-      "hint": "Ballroom",
-      "decoy": "Ceiling Fan",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Ceiling Fan",
-      "hint": "Spinning",
-      "decoy": "Chandelier",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Clock",
-      "hint": "Late",
-      "decoy": "Calendar",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Vase",
-      "hint": "Ming",
-      "decoy": "Flower Pot",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Picture Frame",
-      "hint": "Gallery",
-      "decoy": "Photo Album",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Photo Album",
-      "hint": "Memories",
-      "decoy": "Scrapbook",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Candle",
-      "hint": "Blackout",
-      "decoy": "Lantern",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Lantern",
-      "hint": "Camping",
-      "decoy": "Flashlight",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Pillow",
-      "hint": "Tooth Fairy",
-      "decoy": "Cushion",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Blanket",
-      "hint": "Security",
-      "decoy": "Quilt",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Quilt",
-      "hint": "Patchwork",
-      "decoy": "Blanket",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Mattress",
-      "hint": "Springs",
-      "decoy": "Sleeping Bag",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Hanger",
-      "hint": "Closet",
-      "decoy": "Hook",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Coat Rack",
-      "hint": "Entrance",
-      "decoy": "Umbrella Stand",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Doormat",
-      "hint": "Welcome",
-      "decoy": "Rug",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Key",
-      "hint": "Locksmith",
-      "decoy": "Padlock",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Padlock",
-      "hint": "Combination",
-      "decoy": "Key",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Fireplace",
-      "hint": "Santa",
-      "decoy": "Wood Stove",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Radiator",
-      "hint": "Winter",
-      "decoy": "Space Heater",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Fork",
-      "hint": "Trident",
-      "decoy": "Spoon",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Spoon",
-      "hint": "Medicine",
-      "decoy": "Fork",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Knife",
-      "hint": "Chef",
-      "decoy": "Scissors",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Chopsticks",
-      "hint": "Asia",
-      "decoy": "Fork",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Plate",
-      "hint": "Smash",
-      "decoy": "Bowl",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Bowl",
-      "hint": "Goldfish",
-      "decoy": "Plate",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Mug",
-      "hint": "Shot",
-      "decoy": "Cup",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Teapot",
-      "hint": "Mad Hatter",
-      "decoy": "Kettle",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Kettle",
-      "hint": "Whistle",
-      "decoy": "Teapot",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Frying Pan",
-      "hint": "Sizzle",
-      "decoy": "Wok",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Wok",
-      "hint": "Flames",
-      "decoy": "Frying Pan",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Saucepan",
-      "hint": "Stovetop",
-      "decoy": "Cooking Pot",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Spatula",
-      "hint": "Flipping",
-      "decoy": "Ladle",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Ladle",
-      "hint": "Soup",
-      "decoy": "Spoon",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Whisk",
-      "hint": "Eggs",
-      "decoy": "Hand Mixer",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Rolling Pin",
-      "hint": "Dough",
-      "decoy": "Whisk",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Cutting Board",
-      "hint": "Countertop",
-      "decoy": "Tray",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Tray",
-      "hint": "Room Service",
-      "decoy": "Plate",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Colander",
-      "hint": "Draining",
-      "decoy": "Sieve",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Sieve",
-      "hint": "Memory",
-      "decoy": "Colander",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Grater",
-      "hint": "Shredding",
-      "decoy": "Peeler",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Peeler",
-      "hint": "Skins",
-      "decoy": "Grater",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Can Opener",
-      "hint": "Tin",
-      "decoy": "Corkscrew",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Corkscrew",
-      "hint": "Spiral",
-      "decoy": "Bottle Opener",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Tongs",
-      "hint": "Grill Master",
-      "decoy": "Spatula",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Measuring Cup",
-      "hint": "Recipe",
-      "decoy": "Kitchen Scale",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Oven Mitt",
-      "hint": "Hot Dish",
-      "decoy": "Pot Holder",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Apron",
-      "hint": "Kiss the Cook",
-      "decoy": "Bib",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Toaster",
-      "hint": "Breakfast",
-      "decoy": "Waffle Iron",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Microwave",
-      "hint": "Ding",
-      "decoy": "Oven",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Oven",
-      "hint": "Roast",
-      "decoy": "Microwave",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Fridge",
-      "hint": "Magnets",
-      "decoy": "Freezer",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Dishwasher",
-      "hint": "Dirty Plates",
-      "decoy": "Washing Machine",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Washing Machine",
-      "hint": "Lost Sock",
-      "decoy": "Dishwasher",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Dryer",
-      "hint": "Shrink",
-      "decoy": "Washing Machine",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Blender",
-      "hint": "Smoothie",
-      "decoy": "Juicer",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Juicer",
-      "hint": "Detox",
-      "decoy": "Blender",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Coffee Maker",
-      "hint": "Caffeine",
-      "decoy": "Kettle",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Mixer",
-      "hint": "Baking",
-      "decoy": "Blender",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Slow Cooker",
-      "hint": "All Day",
-      "decoy": "Casserole Dish",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Air Fryer",
-      "hint": "Basket",
-      "decoy": "Toaster Oven",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Waffle Iron",
-      "hint": "Grid",
-      "decoy": "Toaster",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Kitchen Scale",
-      "hint": "Grams",
-      "decoy": "Measuring Cup",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Egg Timer",
-      "hint": "Ticking",
-      "decoy": "Hourglass",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Hourglass",
-      "hint": "Sand",
-      "decoy": "Clock",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Lunchbox",
-      "hint": "Cafeteria",
-      "decoy": "Thermos",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Thermos",
-      "hint": "Road Trip",
-      "decoy": "Water Bottle",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Cookie Jar",
-      "hint": "Caught",
-      "decoy": "Biscuit Tin",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Piggy Bank",
-      "hint": "Coins",
-      "decoy": "Wallet",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Wallet",
-      "hint": "Pickpocket",
-      "decoy": "Purse",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Handbag",
-      "hint": "Shoulder",
-      "decoy": "Backpack",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Umbrella",
-      "hint": "Mary Poppins",
-      "decoy": "Raincoat",
-      "difficulty": "easy"
-    },
-    {
-      "word": "T-Shirt",
-      "hint": "Souvenir",
-      "decoy": "Sweater",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Jeans",
-      "hint": "Faded",
-      "decoy": "Shorts",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Dress",
-      "hint": "Prom",
-      "decoy": "Skirt",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Sweater",
-      "hint": "Itchy",
-      "decoy": "Hoodie",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Hoodie",
-      "hint": "Teenager",
-      "decoy": "Sweater",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Scarf",
-      "hint": "Football Fan",
-      "decoy": "Beanie",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Gloves",
-      "hint": "Snowball",
-      "decoy": "Mittens",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Mittens",
-      "hint": "Toddler",
-      "decoy": "Gloves",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Beanie",
-      "hint": "Ski Trip",
-      "decoy": "Baseball Cap",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Baseball Cap",
-      "hint": "Backwards",
-      "decoy": "Beanie",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Top Hat",
-      "hint": "Magician",
-      "decoy": "Tuxedo",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Tuxedo",
-      "hint": "Penguin",
-      "decoy": "Suit",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Suit",
-      "hint": "Interview",
-      "decoy": "Tuxedo",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Tie",
-      "hint": "Father's Day",
-      "decoy": "Scarf",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Bow Tie",
-      "hint": "Waiter",
-      "decoy": "Suspenders",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Suspenders",
-      "hint": "Firefighter",
-      "decoy": "Belt",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Belt",
-      "hint": "Holes",
-      "decoy": "Suspenders",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Socks",
-      "hint": "Mismatched",
-      "decoy": "Slippers",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Slippers",
-      "hint": "Fuzzy",
-      "decoy": "Socks",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Sneakers",
-      "hint": "Laces",
-      "decoy": "Sandals",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Boots",
-      "hint": "Cowboy",
-      "decoy": "Sneakers",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Sandals",
-      "hint": "Tan Lines",
-      "decoy": "Flip-Flops",
-      "difficulty": "easy"
-    },
-    {
-      "word": "High Heels",
-      "hint": "Blisters",
-      "decoy": "Boots",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Pajamas",
-      "hint": "Sleepover",
-      "decoy": "Bathrobe",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Bathrobe",
-      "hint": "Hotel",
-      "decoy": "Pajamas",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Necklace",
-      "hint": "Clasp",
-      "decoy": "Bracelet",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Bracelet",
-      "hint": "Charms",
-      "decoy": "Necklace",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Wristwatch",
-      "hint": "Punctual",
-      "decoy": "Bracelet",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Sunglasses",
-      "hint": "Celebrity",
-      "decoy": "Baseball Cap",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Zipper",
-      "hint": "Stuck",
-      "decoy": "Button",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Button",
-      "hint": "Belly",
-      "decoy": "Zipper",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Overalls",
-      "hint": "Farmer",
-      "decoy": "Jumpsuit",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Cardigan",
-      "hint": "Librarian",
-      "decoy": "Sweater",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Poncho",
-      "hint": "Festival",
-      "decoy": "Raincoat",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Leggings",
-      "hint": "Yoga",
-      "decoy": "Tights",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Tights",
-      "hint": "Ballet",
-      "decoy": "Leggings",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Toothbrush",
-      "hint": "Two Minutes",
-      "decoy": "Dental Floss",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Toothpaste",
-      "hint": "Fresh Breath",
-      "decoy": "Mouthwash",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Mouthwash",
-      "hint": "Gargle",
-      "decoy": "Toothpaste",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Dental Floss",
-      "hint": "Gums",
-      "decoy": "Toothpick",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Toothpick",
-      "hint": "Party Snacks",
-      "decoy": "Dental Floss",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Hairbrush",
-      "hint": "Tangles",
-      "decoy": "Comb",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Hair Dryer",
-      "hint": "Windy",
-      "decoy": "Curling Iron",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Curling Iron",
-      "hint": "Ringlets",
-      "decoy": "Hair Dryer",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Shampoo",
-      "hint": "Salon",
-      "decoy": "Conditioner",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Conditioner",
-      "hint": "Silky",
-      "decoy": "Shampoo",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Soap",
-      "hint": "Bubbles",
-      "decoy": "Shower Gel",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Towel",
-      "hint": "Throw In",
-      "decoy": "Bathrobe",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Bathtub",
-      "hint": "Eureka",
-      "decoy": "Shower",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Shower",
-      "hint": "Singing",
-      "decoy": "Bathtub",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Rubber Duck",
-      "hint": "Squeak",
-      "decoy": "Bath Bomb",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Bath Bomb",
-      "hint": "Fizzing",
-      "decoy": "Rubber Duck",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Toilet Paper",
-      "hint": "Panic Buying",
-      "decoy": "Tissues",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Plunger",
-      "hint": "Clog",
-      "decoy": "Toilet Brush",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Razor",
-      "hint": "Stubble",
-      "decoy": "Tweezers",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Tweezers",
-      "hint": "Eyebrows",
-      "decoy": "Nail Clippers",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Nail Clippers",
-      "hint": "Toes",
-      "decoy": "Tweezers",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Cotton Swab",
-      "hint": "Ears",
-      "decoy": "Toothpick",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Bath Mat",
-      "hint": "Wet Feet",
-      "decoy": "Towel",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Bathroom Scale",
-      "hint": "New Year",
-      "decoy": "Tape Measure",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Hot Water Bottle",
-      "hint": "Cold Feet",
-      "decoy": "Heating Pad",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Lipstick",
-      "hint": "Kiss",
-      "decoy": "Nail Polish",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Nail Polish",
-      "hint": "Manicure",
-      "decoy": "Lipstick",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Perfume",
-      "hint": "Spritz",
-      "decoy": "Deodorant",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Deodorant",
-      "hint": "Gym Bag",
-      "decoy": "Perfume",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Sunscreen",
-      "hint": "Lifeguard",
-      "decoy": "Moisturizer",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Moisturizer",
-      "hint": "Dry Skin",
-      "decoy": "Sunscreen",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Mascara",
-      "hint": "Lashes",
-      "decoy": "Eyeliner",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Broom",
-      "hint": "Witch",
-      "decoy": "Mop",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Mop",
-      "hint": "Janitor",
-      "decoy": "Broom",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Vacuum Cleaner",
-      "hint": "Pet Hair",
-      "decoy": "Broom",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Dustpan",
-      "hint": "Shards",
-      "decoy": "Mop",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Sponge",
-      "hint": "Absorbent",
-      "decoy": "Dishcloth",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Duster",
-      "hint": "Feather",
-      "decoy": "Broom",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Bleach",
-      "hint": "Strong Smell",
-      "decoy": "Detergent",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Detergent",
-      "hint": "Laundry Day",
-      "decoy": "Fabric Softener",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Laundry Basket",
-      "hint": "Overflowing",
-      "decoy": "Trash Can",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Trash Can",
-      "hint": "Raccoon",
-      "decoy": "Recycling Bin",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Recycling Bin",
-      "hint": "Plastic",
-      "decoy": "Trash Can",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Clothespin",
-      "hint": "Washing Line",
-      "decoy": "Hanger",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Iron",
-      "hint": "Wrinkles",
-      "decoy": "Steamer",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Lint Roller",
-      "hint": "Cat Owner",
-      "decoy": "Duster",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Hammer",
-      "hint": "Thor",
-      "decoy": "Mallet",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Screwdriver",
-      "hint": "IKEA",
-      "decoy": "Wrench",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Wrench",
-      "hint": "Plumber",
-      "decoy": "Pliers",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Pliers",
-      "hint": "Grip",
-      "decoy": "Wrench",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Saw",
-      "hint": "Lumberjack",
-      "decoy": "Axe",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Drill",
-      "hint": "Dentist",
-      "decoy": "Screwdriver",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Tape Measure",
-      "hint": "Inches",
-      "decoy": "Ruler",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Ruler",
-      "hint": "Geometry",
-      "decoy": "Tape Measure",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Ladder",
-      "hint": "Bad Luck",
-      "decoy": "Step Stool",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Screws",
-      "hint": "Threads",
-      "decoy": "Nails",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Duct Tape",
-      "hint": "Fix Anything",
-      "decoy": "Glue",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Glue",
-      "hint": "Kindergarten",
-      "decoy": "Sticky Tape",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Paintbrush",
-      "hint": "Artist",
-      "decoy": "Pencil",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Wallpaper",
-      "hint": "Peeling",
-      "decoy": "Poster",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Light Bulb",
-      "hint": "Idea",
-      "decoy": "Lamp",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Extension Cord",
-      "hint": "Tripping",
-      "decoy": "Power Strip",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Sandpaper",
-      "hint": "Smooth",
-      "decoy": "Steel Wool",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Spirit Level",
-      "hint": "Bubble",
-      "decoy": "Tape Measure",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Chisel",
-      "hint": "Sculptor",
-      "decoy": "Screwdriver",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Crowbar",
-      "hint": "Leverage",
-      "decoy": "Hammer",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Mallet",
-      "hint": "Whack",
-      "decoy": "Hammer",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Workbench",
-      "hint": "Sawdust",
-      "decoy": "Desk",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Zip Tie",
-      "hint": "Cables",
-      "decoy": "Rubber Band",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Watering Can",
-      "hint": "Thirsty",
-      "decoy": "Hose",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Sprinkler",
-      "hint": "Lawn",
-      "decoy": "Hose",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Lawn Mower",
-      "hint": "Suburbs",
-      "decoy": "Leaf Blower",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Leaf Blower",
-      "hint": "Autumn",
-      "decoy": "Lawn Mower",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Rake",
-      "hint": "Fallen Leaves",
-      "decoy": "Shovel",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Shovel",
-      "hint": "Buried Treasure",
-      "decoy": "Rake",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Wheelbarrow",
-      "hint": "Gardener",
-      "decoy": "Wagon",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Garden Gnome",
-      "hint": "Pointy Hat",
-      "decoy": "Scarecrow",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Hedge Trimmer",
-      "hint": "Topiary",
-      "decoy": "Lawn Mower",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Trowel",
-      "hint": "Seedlings",
-      "decoy": "Shovel",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Compost Bin",
-      "hint": "Worms",
-      "decoy": "Trash Can",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Picnic Basket",
-      "hint": "Yogi Bear",
-      "decoy": "Cooler",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Cooler",
-      "hint": "Tailgate",
-      "decoy": "Picnic Basket",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Deck Chair",
-      "hint": "Sunbathing",
-      "decoy": "Hammock",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Wind Chime",
-      "hint": "Breeze",
-      "decoy": "Dreamcatcher",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Dreamcatcher",
-      "hint": "Nightmares",
-      "decoy": "Wind Chime",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Snow Globe",
-      "hint": "Shake",
-      "decoy": "Music Box",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Music Box",
-      "hint": "Ballerina",
-      "decoy": "Snow Globe",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Lava Lamp",
-      "hint": "Groovy",
-      "decoy": "Disco Ball",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Cupboard",
-      "hint": "Skeletons",
-      "decoy": "Pantry",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Drawer",
-      "hint": "Junk",
-      "decoy": "Cupboard",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Pencil",
-      "hint": "Lead",
-      "decoy": "Pen",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Pen",
-      "hint": "Signature",
-      "decoy": "Pencil",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Eraser",
-      "hint": "Mistake",
-      "decoy": "Sharpener",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Pencil Sharpener",
-      "hint": "Shavings",
-      "decoy": "Eraser",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Diary",
-      "hint": "Secrets",
-      "decoy": "Notebook",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Stapler",
-      "hint": "Office",
-      "decoy": "Paper Clip",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Paper Clip",
-      "hint": "Lock Pick",
-      "decoy": "Stapler",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Scissors",
-      "hint": "Haircut",
-      "decoy": "Knife",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Highlighter",
-      "hint": "Neon",
-      "decoy": "Marker",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Crayons",
-      "hint": "Wax",
-      "decoy": "Chalk",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Postcard",
-      "hint": "Vacation",
-      "decoy": "Envelope",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Sticky Notes",
-      "hint": "Reminders",
-      "decoy": "Index Cards",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Globe",
-      "hint": "Geography",
-      "decoy": "Map",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Bookmark",
-      "hint": "Chapter",
-      "decoy": "Sticky Notes",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Hole Punch",
-      "hint": "Confetti",
-      "decoy": "Stapler",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Binder",
-      "hint": "Tabs",
-      "decoy": "Folder",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Thumbtack",
-      "hint": "Bulletin Board",
-      "decoy": "Paper Clip",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Wrapping Paper",
-      "hint": "Torn",
-      "decoy": "Gift Bag",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Napkin",
-      "hint": "Lap",
-      "decoy": "Paper Towel",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Tin Foil",
-      "hint": "Leftovers",
-      "decoy": "Plastic Wrap",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Coaster",
-      "hint": "Water Rings",
-      "decoy": "Placemat",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Placemat",
-      "hint": "Dining",
-      "decoy": "Coaster",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Tablecloth",
-      "hint": "Magic Trick",
-      "decoy": "Placemat",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Pizza Cutter",
-      "hint": "Wheel",
-      "decoy": "Knife",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Salad Spinner",
-      "hint": "Centrifuge",
-      "decoy": "Colander",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Mortar and Pestle",
-      "hint": "Apothecary",
-      "decoy": "Rolling Pin",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Garlic Press",
-      "hint": "Cloves",
-      "decoy": "Grater",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Pressure Cooker",
-      "hint": "Steam Valve",
-      "decoy": "Dutch Oven",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Faucet",
-      "hint": "Drip",
-      "decoy": "Shower Head",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Jewelry Box",
-      "hint": "Velvet",
-      "decoy": "Treasure Chest",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Night Light",
-      "hint": "Scared",
-      "decoy": "Lamp",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Loofah",
-      "hint": "Exfoliate",
-      "decoy": "Sponge",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Fire Extinguisher",
-      "hint": "Emergency",
-      "decoy": "Smoke Detector",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Smoke Detector",
-      "hint": "Burnt Toast",
-      "decoy": "Fire Extinguisher",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Mousetrap",
-      "hint": "Cheese",
-      "decoy": "Fly Swatter",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Fly Swatter",
-      "hint": "Buzzing",
-      "decoy": "Mousetrap",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Doorstop",
-      "hint": "Draft",
-      "decoy": "Paperweight",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Paperweight",
-      "hint": "Heavy Glass",
-      "decoy": "Doorstop",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Sewing Machine",
-      "hint": "Tailor",
-      "decoy": "Knitting Needles",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Knitting Needles",
-      "hint": "Yarn",
-      "decoy": "Crochet Hook",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Thimble",
-      "hint": "Monopoly",
-      "decoy": "Pincushion",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Safety Pin",
-      "hint": "Diaper",
-      "decoy": "Paper Clip",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Wreath",
-      "hint": "Front Door",
-      "decoy": "Garland",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Fairy Lights",
-      "hint": "Dorm Room",
-      "decoy": "Lantern",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Bookends",
-      "hint": "Shelf",
-      "decoy": "Paperweight",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Air Freshener",
-      "hint": "Lavender",
-      "decoy": "Perfume",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Beanbag",
-      "hint": "Slouch",
-      "decoy": "Recliner",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Cufflinks",
-      "hint": "Shirt Sleeves",
-      "decoy": "Tie Clip",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Fedora",
-      "hint": "Detective",
-      "decoy": "Top Hat",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Bandana",
-      "hint": "Western",
-      "decoy": "Scarf",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Onesie",
-      "hint": "Zip-Up",
-      "decoy": "Pajamas",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Blazer",
-      "hint": "Elbow Patches",
-      "decoy": "Cardigan",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Clogs",
-      "hint": "Netherlands",
-      "decoy": "Slippers",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Earmuffs",
-      "hint": "Fluffy",
-      "decoy": "Beanie",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Locket",
-      "hint": "Keepsake",
-      "decoy": "Necklace",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Brooch",
-      "hint": "Lapel",
-      "decoy": "Locket",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Bobby Pin",
-      "hint": "Updo",
-      "decoy": "Hair Clip",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Headband",
-      "hint": "Aerobics",
-      "decoy": "Hair Clip",
-      "difficulty": "hard"
-    }
+    {"word":"Sofa","hint":"Lazy Sunday","decoy":"Armchair","difficulty":"easy","decoyDefinition":"Comfortable chair for one person, with arm rests"},
+    {"word":"Armchair","hint":"Fireside","decoy":"Sofa","difficulty":"easy","definition":"Comfortable chair for one person, with arm rests"},
+    {"word":"Bed","hint":"Monsters","decoy":"Hammock","difficulty":"easy","decoyDefinition":"Hanging net or cloth tied between two trees to lie in"},
+    {"word":"Chair","hint":"Musical","decoy":"Stool","difficulty":"easy","decoyDefinition":"Simple seat with legs but no back or arms"},
+    {"word":"Table","hint":"Dinner","decoy":"Desk","difficulty":"easy"},
+    {"word":"Desk","hint":"Homework","decoy":"Table","difficulty":"easy"},
+    {"word":"Bookshelf","hint":"Library","decoy":"Cabinet","difficulty":"easy","decoyDefinition":"Cupboard with doors or drawers for storing things"},
+    {"word":"Wardrobe","hint":"Narnia","decoy":"Dresser","difficulty":"easy","definition":"Tall cupboard for hanging and storing clothes","decoyDefinition":"Low chest of drawers for folded clothes"},
+    {"word":"Dresser","hint":"Folded Clothes","decoy":"Wardrobe","difficulty":"medium","definition":"Low chest of drawers for folded clothes","decoyDefinition":"Tall cupboard for hanging and storing clothes"},
+    {"word":"Nightstand","hint":"Reading Glasses","decoy":"Side Table","difficulty":"medium","definition":"Small table beside a bed for a lamp, phone or book","decoyDefinition":"Small table placed next to a sofa or chair"},
+    {"word":"Coffee Table","hint":"Magazines","decoy":"Ottoman","difficulty":"easy","definition":"Low table in front of a sofa for drinks and books","decoyDefinition":"Padded footstool, often with storage inside"},
+    {"word":"Ottoman","hint":"Empire","decoy":"Footstool","difficulty":"hard","definition":"Padded footstool, often with storage inside","decoyDefinition":"Low stool to rest your feet on while sitting"},
+    {"word":"Bench","hint":"Hallway","decoy":"Stool","difficulty":"medium","definition":"Long hard seat for several people","decoyDefinition":"Simple seat with legs but no back or arms"},
+    {"word":"Rocking Chair","hint":"Porch","decoy":"Recliner","difficulty":"medium","definition":"Chair on curved legs that rocks back and forth","decoyDefinition":"Soft seat with a back that tilts and a footrest that pops up"},
+    {"word":"Recliner","hint":"Nap","decoy":"Armchair","difficulty":"medium","definition":"Soft seat with a back that tilts and a footrest that pops up","decoyDefinition":"Comfortable chair for one person, with arm rests"},
+    {"word":"Bunk Bed","hint":"Siblings","decoy":"Crib","difficulty":"easy","definition":"Two beds stacked one on top of the other","decoyDefinition":"Baby's cot with high barred sides"},
+    {"word":"Crib","hint":"Lullaby","decoy":"Playpen","difficulty":"medium","definition":"Baby's bed with high barred sides","decoyDefinition":"Small fenced area where a baby can play safely"},
+    {"word":"High Chair","hint":"Messy","decoy":"Booster Seat","difficulty":"medium","definition":"Tall seat with a tray for feeding a baby","decoyDefinition":"Extra seat that lifts a child up at a table or in a car"},
+    {"word":"Hammock","hint":"Two Trees","decoy":"Deck Chair","difficulty":"medium","definition":"Hanging net or cloth tied between two trees to lie in","decoyDefinition":"Folding outdoor seat of cloth on a wooden frame"},
+    {"word":"Mirror","hint":"Snow White","decoy":"Window","difficulty":"easy"},
+    {"word":"Carpet","hint":"Aladdin","decoy":"Rug","difficulty":"easy","decoyDefinition":"Piece of thick fabric covering part of a floor"},
+    {"word":"Curtains","hint":"Theater","decoy":"Blinds","difficulty":"easy","decoyDefinition":"Window shades of slats or fabric that roll or tilt"},
+    {"word":"Blinds","hint":"Shade","decoy":"Curtains","difficulty":"medium","definition":"Window shades of slats or fabric that roll or tilt"},
+    {"word":"Lamp","hint":"Moth","decoy":"Candle","difficulty":"easy"},
+    {"word":"Chandelier","hint":"Ballroom","decoy":"Ceiling Fan","difficulty":"hard","definition":"Large decorative hanging light with many bulbs and crystals","decoyDefinition":"Fan on the ceiling with spinning blades to cool a room"},
+    {"word":"Ceiling Fan","hint":"Spinning","decoy":"Chandelier","difficulty":"medium","definition":"Fan on the ceiling with spinning blades to cool a room","decoyDefinition":"Large decorative hanging light with many bulbs and crystals"},
+    {"word":"Clock","hint":"Late","decoy":"Calendar","difficulty":"easy"},
+    {"word":"Vase","hint":"Ming","decoy":"Flower Pot","difficulty":"easy","definition":"Tall container for holding cut flowers"},
+    {"word":"Picture Frame","hint":"Gallery","decoy":"Photo Album","difficulty":"medium","definition":"Frame that holds a photo or picture on a wall or shelf"},
+    {"word":"Photo Album","hint":"Memories","decoy":"Scrapbook","difficulty":"medium","decoyDefinition":"Book where you glue pictures, tickets and other memories"},
+    {"word":"Candle","hint":"Blackout","decoy":"Lantern","difficulty":"easy","decoyDefinition":"Portable lamp in a glass case with a handle"},
+    {"word":"Lantern","hint":"Camping","decoy":"Flashlight","difficulty":"medium","definition":"Portable lamp in a glass case with a handle"},
+    {"word":"Pillow","hint":"Tooth Fairy","decoy":"Cushion","difficulty":"easy","decoyDefinition":"Soft stuffed pad to sit on or lean against on a sofa"},
+    {"word":"Blanket","hint":"Security","decoy":"Quilt","difficulty":"easy","decoyDefinition":"Padded bed cover of stitched fabric layers, often patterned"},
+    {"word":"Quilt","hint":"Patchwork","decoy":"Blanket","difficulty":"medium","definition":"Padded bed cover of stitched fabric layers, often patterned"},
+    {"word":"Mattress","hint":"Springs","decoy":"Sleeping Bag","difficulty":"easy","definition":"Thick soft pad you sleep on, placed on a bed frame"},
+    {"word":"Hanger","hint":"Closet","decoy":"Hook","difficulty":"medium","definition":"Shaped frame for hanging shirts and coats in a closet","decoyDefinition":"Curved piece fixed to a wall or door to hold coats or bags"},
+    {"word":"Coat Rack","hint":"Entrance","decoy":"Umbrella Stand","difficulty":"medium","definition":"Stand or wall bar with hooks for hanging coats and hats","decoyDefinition":"Tall holder by the door for wet umbrellas"},
+    {"word":"Doormat","hint":"Welcome","decoy":"Rug","difficulty":"medium","definition":"Mat at the front door for wiping your shoes","decoyDefinition":"Piece of thick fabric covering part of a floor"},
+    {"word":"Key","hint":"Locksmith","decoy":"Padlock","difficulty":"easy","decoyDefinition":"Small portable lock with a U-shaped bar"},
+    {"word":"Padlock","hint":"Combination","decoy":"Key","difficulty":"medium","definition":"Small portable lock with a U-shaped bar"},
+    {"word":"Fireplace","hint":"Santa","decoy":"Wood Stove","difficulty":"easy","decoyDefinition":"Metal stove that burns wood to heat a room"},
+    {"word":"Radiator","hint":"Winter","decoy":"Space Heater","difficulty":"medium","definition":"Metal panel on a wall filled with hot water to heat a room","decoyDefinition":"Small portable electric heater for one room"},
+    {"word":"Fork","hint":"Trident","decoy":"Spoon","difficulty":"easy"},
+    {"word":"Spoon","hint":"Medicine","decoy":"Fork","difficulty":"easy"},
+    {"word":"Knife","hint":"Chef","decoy":"Scissors","difficulty":"easy"},
+    {"word":"Chopsticks","hint":"Asia","decoy":"Fork","difficulty":"medium"},
+    {"word":"Plate","hint":"Smash","decoy":"Bowl","difficulty":"easy"},
+    {"word":"Bowl","hint":"Goldfish","decoy":"Plate","difficulty":"easy"},
+    {"word":"Mug","hint":"Shot","decoy":"Cup","difficulty":"easy","definition":"Tall heavy cup with a handle for coffee or tea"},
+    {"word":"Teapot","hint":"Mad Hatter","decoy":"Kettle","difficulty":"medium","decoyDefinition":"Electric or stovetop jug for boiling water"},
+    {"word":"Kettle","hint":"Whistle","decoy":"Teapot","difficulty":"easy","definition":"Electric or stovetop jug for boiling water"},
+    {"word":"Frying Pan","hint":"Sizzle","decoy":"Wok","difficulty":"easy","definition":"Flat pan with a long handle for frying food","decoyDefinition":"Big bowl-shaped metal pot used in Chinese cooking"},
+    {"word":"Wok","hint":"Flames","decoy":"Frying Pan","difficulty":"medium","definition":"Big bowl-shaped metal pot used in Chinese cooking","decoyDefinition":"Flat pan with a long handle for frying food"},
+    {"word":"Saucepan","hint":"Stovetop","decoy":"Cooking Pot","difficulty":"medium","definition":"Deep pan with a long handle for sauces and boiling"},
+    {"word":"Spatula","hint":"Flipping","decoy":"Ladle","difficulty":"medium","definition":"Flat flexible tool for flipping or spreading food","decoyDefinition":"Big deep spoon with a long handle for serving soup"},
+    {"word":"Ladle","hint":"Soup","decoy":"Spoon","difficulty":"medium","definition":"Big deep spoon with a long handle for serving soup"},
+    {"word":"Whisk","hint":"Eggs","decoy":"Hand Mixer","difficulty":"medium","definition":"Wire kitchen tool for beating eggs or cream","decoyDefinition":"Handheld electric mixer for whipping cream or batter"},
+    {"word":"Rolling Pin","hint":"Dough","decoy":"Whisk","difficulty":"medium","definition":"Wooden cylinder for flattening dough","decoyDefinition":"Wire kitchen tool for beating eggs or cream"},
+    {"word":"Cutting Board","hint":"Countertop","decoy":"Tray","difficulty":"medium","definition":"Flat board for chopping food on","decoyDefinition":"Flat surface with raised edges for carrying dishes and cups"},
+    {"word":"Tray","hint":"Room Service","decoy":"Plate","difficulty":"medium","definition":"Flat surface with raised edges for carrying dishes and cups"},
+    {"word":"Colander","hint":"Draining","decoy":"Sieve","difficulty":"hard","definition":"Bowl with holes for draining pasta or washing food","decoyDefinition":"Fine mesh strainer for sifting flour or straining liquids"},
+    {"word":"Sieve","hint":"Memory","decoy":"Colander","difficulty":"hard","definition":"Fine mesh strainer for sifting flour or straining liquids","decoyDefinition":"Bowl with holes for draining pasta or washing food"},
+    {"word":"Grater","hint":"Shredding","decoy":"Peeler","difficulty":"medium","definition":"Metal tool with sharp holes for shredding cheese","decoyDefinition":"Tool for taking the skin off potatoes, carrots or apples"},
+    {"word":"Peeler","hint":"Skins","decoy":"Grater","difficulty":"medium","definition":"Tool for taking the skin off potatoes, carrots or apples","decoyDefinition":"Metal tool with sharp holes for shredding cheese"},
+    {"word":"Can Opener","hint":"Tin","decoy":"Corkscrew","difficulty":"medium","definition":"Tool for opening cans of food","decoyDefinition":"Spiral tool for pulling the cork out of a wine bottle"},
+    {"word":"Corkscrew","hint":"Spiral","decoy":"Bottle Opener","difficulty":"hard","definition":"Spiral tool for pulling the cork out of a wine bottle"},
+    {"word":"Tongs","hint":"Grill Master","decoy":"Spatula","difficulty":"medium","definition":"Two-armed gripping tool for picking up hot food","decoyDefinition":"Flat flexible tool for flipping or spreading food"},
+    {"word":"Measuring Cup","hint":"Recipe","decoy":"Kitchen Scale","difficulty":"medium","definition":"Cup with marks for measuring flour, milk or water","decoyDefinition":"Scale for weighing food when cooking"},
+    {"word":"Oven Mitt","hint":"Hot Dish","decoy":"Pot Holder","difficulty":"medium","definition":"Thick padded glove for holding hot pans","decoyDefinition":"Thick cloth pad for holding hot pots and pans"},
+    {"word":"Apron","hint":"Kiss the Cook","decoy":"Bib","difficulty":"medium","definition":"Cloth worn over the front of your clothes while cooking","decoyDefinition":"Cloth tied around a baby's neck to catch spilled food"},
+    {"word":"Toaster","hint":"Breakfast","decoy":"Waffle Iron","difficulty":"easy","decoyDefinition":"Hinged hot plates for making crispy waffles"},
+    {"word":"Microwave","hint":"Ding","decoy":"Oven","difficulty":"easy"},
+    {"word":"Oven","hint":"Roast","decoy":"Microwave","difficulty":"easy"},
+    {"word":"Fridge","hint":"Magnets","decoy":"Freezer","difficulty":"easy","decoyDefinition":"Very cold cabinet that keeps food frozen"},
+    {"word":"Dishwasher","hint":"Dirty Plates","decoy":"Washing Machine","difficulty":"easy"},
+    {"word":"Washing Machine","hint":"Lost Sock","decoy":"Dishwasher","difficulty":"easy"},
+    {"word":"Dryer","hint":"Shrink","decoy":"Washing Machine","difficulty":"medium","definition":"Machine that dries wet clothes with warm air"},
+    {"word":"Blender","hint":"Smoothie","decoy":"Juicer","difficulty":"easy","definition":"Electric jug with blades for making smoothies and soups","decoyDefinition":"Machine that squeezes juice out of fruit"},
+    {"word":"Juicer","hint":"Detox","decoy":"Blender","difficulty":"medium","definition":"Machine that squeezes juice out of fruit","decoyDefinition":"Electric jug with blades for making smoothies and soups"},
+    {"word":"Coffee Maker","hint":"Caffeine","decoy":"Kettle","difficulty":"medium","decoyDefinition":"Electric or stovetop jug for boiling water"},
+    {"word":"Mixer","hint":"Baking","decoy":"Blender","difficulty":"medium","definition":"Electric machine with a bowl that beats dough and batter","decoyDefinition":"Electric jug with blades for making smoothies and soups"},
+    {"word":"Slow Cooker","hint":"All Day","decoy":"Casserole Dish","difficulty":"medium","definition":"Electric pot that heats food gently for many hours","decoyDefinition":"Deep dish with a lid for baking food in the oven"},
+    {"word":"Air Fryer","hint":"Basket","decoy":"Toaster Oven","difficulty":"medium","definition":"Small oven that makes food crispy with hot air, not oil","decoyDefinition":"Small oven on the counter for toasting and baking"},
+    {"word":"Waffle Iron","hint":"Grid","decoy":"Toaster","difficulty":"medium","definition":"Hinged hot plates for making crispy waffles"},
+    {"word":"Kitchen Scale","hint":"Grams","decoy":"Measuring Cup","difficulty":"hard","definition":"Scale for weighing food when cooking","decoyDefinition":"Cup with marks for measuring flour, milk or water"},
+    {"word":"Egg Timer","hint":"Ticking","decoy":"Hourglass","difficulty":"hard","definition":"Small timer for counting minutes while boiling eggs","decoyDefinition":"Two glass bulbs where sand runs down to count minutes"},
+    {"word":"Hourglass","hint":"Sand","decoy":"Clock","difficulty":"hard","definition":"Two glass bulbs where sand runs down to measure time"},
+    {"word":"Lunchbox","hint":"Cafeteria","decoy":"Thermos","difficulty":"medium","decoyDefinition":"Flask that keeps drinks hot or cold for hours"},
+    {"word":"Thermos","hint":"Road Trip","decoy":"Water Bottle","difficulty":"medium","definition":"Flask that keeps drinks hot or cold for hours"},
+    {"word":"Cookie Jar","hint":"Caught","decoy":"Biscuit Tin","difficulty":"medium","decoyDefinition":"Metal box with a lid for keeping biscuits"},
+    {"word":"Piggy Bank","hint":"Coins","decoy":"Wallet","difficulty":"easy","definition":"Pig-shaped box where children save coins"},
+    {"word":"Wallet","hint":"Pickpocket","decoy":"Purse","difficulty":"easy","decoyDefinition":"Small bag for coins, or a woman's handbag"},
+    {"word":"Handbag","hint":"Shoulder","decoy":"Backpack","difficulty":"easy"},
+    {"word":"Umbrella","hint":"Mary Poppins","decoy":"Raincoat","difficulty":"easy"},
+    {"word":"T-Shirt","hint":"Souvenir","decoy":"Sweater","difficulty":"easy"},
+    {"word":"Jeans","hint":"Faded","decoy":"Shorts","difficulty":"easy"},
+    {"word":"Dress","hint":"Prom","decoy":"Skirt","difficulty":"easy"},
+    {"word":"Sweater","hint":"Itchy","decoy":"Hoodie","difficulty":"easy"},
+    {"word":"Hoodie","hint":"Teenager","decoy":"Sweater","difficulty":"easy"},
+    {"word":"Scarf","hint":"Football Fan","decoy":"Beanie","difficulty":"easy","decoyDefinition":"Close-fitting knitted winter hat"},
+    {"word":"Gloves","hint":"Snowball","decoy":"Mittens","difficulty":"easy","decoyDefinition":"Warm hand covers with a thumb but no separate fingers"},
+    {"word":"Mittens","hint":"Toddler","decoy":"Gloves","difficulty":"medium","definition":"Warm hand covers with a thumb but no separate fingers"},
+    {"word":"Beanie","hint":"Ski Trip","decoy":"Baseball Cap","difficulty":"easy","definition":"Close-fitting knitted winter hat"},
+    {"word":"Baseball Cap","hint":"Backwards","decoy":"Beanie","difficulty":"easy","decoyDefinition":"Close-fitting knitted winter hat"},
+    {"word":"Top Hat","hint":"Magician","decoy":"Tuxedo","difficulty":"medium","definition":"Tall black formal hat with a flat top","decoyDefinition":"Formal black jacket and trousers for evening events"},
+    {"word":"Tuxedo","hint":"Penguin","decoy":"Suit","difficulty":"medium","definition":"Formal black jacket and trousers for evening events"},
+    {"word":"Suit","hint":"Interview","decoy":"Tuxedo","difficulty":"easy","decoyDefinition":"Formal black jacket and trousers for evening events"},
+    {"word":"Tie","hint":"Father's Day","decoy":"Scarf","difficulty":"easy","definition":"Long strip of fabric knotted at the collar of a shirt"},
+    {"word":"Bow Tie","hint":"Waiter","decoy":"Suspenders","difficulty":"medium","definition":"Tie knotted in a butterfly shape, worn with a suit","decoyDefinition":"Straps over the shoulders that hold up trousers"},
+    {"word":"Suspenders","hint":"Firefighter","decoy":"Belt","difficulty":"hard","definition":"Straps over the shoulders that hold up trousers"},
+    {"word":"Belt","hint":"Holes","decoy":"Suspenders","difficulty":"easy","decoyDefinition":"Straps over the shoulders that hold up trousers"},
+    {"word":"Socks","hint":"Mismatched","decoy":"Slippers","difficulty":"easy","decoyDefinition":"Soft, comfy shoes for wearing indoors"},
+    {"word":"Slippers","hint":"Fuzzy","decoy":"Socks","difficulty":"easy","definition":"Soft, comfy shoes for wearing indoors"},
+    {"word":"Sneakers","hint":"Laces","decoy":"Sandals","difficulty":"easy"},
+    {"word":"Boots","hint":"Cowboy","decoy":"Sneakers","difficulty":"easy"},
+    {"word":"Sandals","hint":"Tan Lines","decoy":"Flip-Flops","difficulty":"easy"},
+    {"word":"High Heels","hint":"Blisters","decoy":"Boots","difficulty":"easy"},
+    {"word":"Pajamas","hint":"Sleepover","decoy":"Bathrobe","difficulty":"easy","decoyDefinition":"Loose soft gown you wear after a shower"},
+    {"word":"Bathrobe","hint":"Hotel","decoy":"Pajamas","difficulty":"medium","definition":"Loose soft gown you wear after a shower"},
+    {"word":"Necklace","hint":"Clasp","decoy":"Bracelet","difficulty":"easy"},
+    {"word":"Bracelet","hint":"Charms","decoy":"Necklace","difficulty":"easy"},
+    {"word":"Wristwatch","hint":"Punctual","decoy":"Bracelet","difficulty":"medium"},
+    {"word":"Sunglasses","hint":"Celebrity","decoy":"Baseball Cap","difficulty":"easy"},
+    {"word":"Zipper","hint":"Stuck","decoy":"Button","difficulty":"medium","definition":"Fastener with two rows of metal or plastic teeth"},
+    {"word":"Button","hint":"Belly","decoy":"Zipper","difficulty":"easy","decoyDefinition":"Fastener with two rows of metal or plastic teeth"},
+    {"word":"Overalls","hint":"Farmer","decoy":"Jumpsuit","difficulty":"hard","definition":"Trousers with a bib and shoulder straps","decoyDefinition":"One-piece garment with top and trousers joined"},
+    {"word":"Cardigan","hint":"Librarian","decoy":"Sweater","difficulty":"hard","definition":"Knitted top that opens at the front with buttons"},
+    {"word":"Poncho","hint":"Festival","decoy":"Raincoat","difficulty":"medium","definition":"Wide cloak with a hole in the middle for your head"},
+    {"word":"Leggings","hint":"Yoga","decoy":"Tights","difficulty":"medium","decoyDefinition":"Thin stretchy clothing covering the legs and feet"},
+    {"word":"Tights","hint":"Ballet","decoy":"Leggings","difficulty":"medium","definition":"Thin stretchy clothing covering the legs and feet"},
+    {"word":"Toothbrush","hint":"Two Minutes","decoy":"Dental Floss","difficulty":"easy","decoyDefinition":"Thin string for cleaning between your teeth"},
+    {"word":"Toothpaste","hint":"Fresh Breath","decoy":"Mouthwash","difficulty":"easy","decoyDefinition":"Minty liquid you rinse and spit to freshen breath"},
+    {"word":"Mouthwash","hint":"Gargle","decoy":"Toothpaste","difficulty":"medium","definition":"Minty liquid you rinse and spit to freshen breath"},
+    {"word":"Dental Floss","hint":"Gums","decoy":"Toothpick","difficulty":"medium","definition":"Thin string for cleaning between your teeth","decoyDefinition":"Tiny wooden stick for removing food from between teeth"},
+    {"word":"Toothpick","hint":"Party Snacks","decoy":"Dental Floss","difficulty":"medium","definition":"Tiny wooden stick for removing food from between teeth","decoyDefinition":"Thin string for cleaning between your teeth"},
+    {"word":"Hairbrush","hint":"Tangles","decoy":"Comb","difficulty":"easy","decoyDefinition":"Flat strip with thin teeth for tidying hair"},
+    {"word":"Hair Dryer","hint":"Windy","decoy":"Curling Iron","difficulty":"medium","decoyDefinition":"Heated rod used to make curls and waves"},
+    {"word":"Curling Iron","hint":"Ringlets","decoy":"Hair Dryer","difficulty":"hard","definition":"Heated rod used to make curls and waves"},
+    {"word":"Shampoo","hint":"Salon","decoy":"Conditioner","difficulty":"easy","decoyDefinition":"Cream used on hair after washing to make it soft and smooth"},
+    {"word":"Conditioner","hint":"Silky","decoy":"Shampoo","difficulty":"medium","definition":"Cream used on hair after washing to make it soft and smooth"},
+    {"word":"Soap","hint":"Bubbles","decoy":"Shower Gel","difficulty":"easy"},
+    {"word":"Towel","hint":"Throw In","decoy":"Bathrobe","difficulty":"easy","decoyDefinition":"Loose soft gown you wear after a shower"},
+    {"word":"Bathtub","hint":"Eureka","decoy":"Shower","difficulty":"easy"},
+    {"word":"Shower","hint":"Singing","decoy":"Bathtub","difficulty":"easy"},
+    {"word":"Rubber Duck","hint":"Squeak","decoy":"Bath Bomb","difficulty":"easy","decoyDefinition":"Fizzy scented ball that dissolves in bath water"},
+    {"word":"Bath Bomb","hint":"Fizzing","decoy":"Rubber Duck","difficulty":"medium","definition":"Fizzy scented ball that dissolves in bath water"},
+    {"word":"Toilet Paper","hint":"Panic Buying","decoy":"Tissues","difficulty":"easy"},
+    {"word":"Plunger","hint":"Clog","decoy":"Toilet Brush","difficulty":"medium","definition":"Rubber cup on a stick for unblocking a toilet or sink"},
+    {"word":"Razor","hint":"Stubble","decoy":"Tweezers","difficulty":"medium","definition":"Sharp blade tool for shaving hair off the skin","decoyDefinition":"Small pincers for pulling out hairs or splinters"},
+    {"word":"Tweezers","hint":"Eyebrows","decoy":"Nail Clippers","difficulty":"medium","definition":"Small pincers for pulling out hairs or splinters","decoyDefinition":"Small tool for cutting your fingernails and toenails"},
+    {"word":"Nail Clippers","hint":"Toes","decoy":"Tweezers","difficulty":"medium","definition":"Small tool for cutting your fingernails and toenails","decoyDefinition":"Small pincers for pulling out hairs or splinters"},
+    {"word":"Cotton Swab","hint":"Ears","decoy":"Toothpick","difficulty":"hard","definition":"Small stick with soft fluffy ends for cleaning ears","decoyDefinition":"Tiny wooden stick for removing food from between teeth"},
+    {"word":"Bath Mat","hint":"Wet Feet","decoy":"Towel","difficulty":"medium","definition":"Soft mat you step on when getting out of the bath"},
+    {"word":"Bathroom Scale","hint":"New Year","decoy":"Tape Measure","difficulty":"medium","definition":"Device you stand on to check your body weight","decoyDefinition":"Flexible tape that rolls up, used for measuring length"},
+    {"word":"Hot Water Bottle","hint":"Cold Feet","decoy":"Heating Pad","difficulty":"medium","definition":"Rubber bag filled with hot water to keep you warm","decoyDefinition":"Electric pad that heats up to soothe sore muscles"},
+    {"word":"Lipstick","hint":"Kiss","decoy":"Nail Polish","difficulty":"easy"},
+    {"word":"Nail Polish","hint":"Manicure","decoy":"Lipstick","difficulty":"easy"},
+    {"word":"Perfume","hint":"Spritz","decoy":"Deodorant","difficulty":"easy"},
+    {"word":"Deodorant","hint":"Gym Bag","decoy":"Perfume","difficulty":"medium"},
+    {"word":"Sunscreen","hint":"Lifeguard","decoy":"Moisturizer","difficulty":"easy","decoyDefinition":"Cream that keeps your skin soft and not dry"},
+    {"word":"Moisturizer","hint":"Dry Skin","decoy":"Sunscreen","difficulty":"medium","definition":"Cream that keeps your skin soft and not dry"},
+    {"word":"Mascara","hint":"Lashes","decoy":"Eyeliner","difficulty":"medium","decoyDefinition":"Makeup pencil for drawing a line around the eyes"},
+    {"word":"Broom","hint":"Witch","decoy":"Mop","difficulty":"easy","definition":"Long-handled brush for sweeping floors","decoyDefinition":"Long stick with a soft head for washing floors with water"},
+    {"word":"Mop","hint":"Janitor","decoy":"Broom","difficulty":"easy","definition":"Long stick with a soft head for washing floors with water","decoyDefinition":"Long-handled brush for sweeping floors"},
+    {"word":"Vacuum Cleaner","hint":"Pet Hair","decoy":"Broom","difficulty":"easy","decoyDefinition":"Long-handled brush for sweeping floors"},
+    {"word":"Dustpan","hint":"Shards","decoy":"Mop","difficulty":"medium","definition":"Flat scoop you sweep dirt into with a brush","decoyDefinition":"Long stick with a soft head for washing floors with water"},
+    {"word":"Sponge","hint":"Absorbent","decoy":"Dishcloth","difficulty":"easy","decoyDefinition":"Cloth for washing or drying dishes"},
+    {"word":"Duster","hint":"Feather","decoy":"Broom","difficulty":"medium","definition":"Feathery tool for wiping dust off shelves","decoyDefinition":"Long-handled brush for sweeping floors"},
+    {"word":"Bleach","hint":"Strong Smell","decoy":"Detergent","difficulty":"medium","definition":"Strong chemical for whitening clothes and killing germs","decoyDefinition":"Soap powder or liquid for washing clothes or dishes"},
+    {"word":"Detergent","hint":"Laundry Day","decoy":"Fabric Softener","difficulty":"medium","definition":"Soap powder or liquid for washing clothes or dishes","decoyDefinition":"Liquid added to laundry to make clothes soft"},
+    {"word":"Laundry Basket","hint":"Overflowing","decoy":"Trash Can","difficulty":"medium","definition":"Basket for dirty clothes waiting to be washed"},
+    {"word":"Trash Can","hint":"Raccoon","decoy":"Recycling Bin","difficulty":"easy"},
+    {"word":"Recycling Bin","hint":"Plastic","decoy":"Trash Can","difficulty":"medium"},
+    {"word":"Clothespin","hint":"Washing Line","decoy":"Hanger","difficulty":"hard","definition":"Small clip for hanging wet laundry on a line","decoyDefinition":"Shaped frame for hanging shirts and coats in a closet"},
+    {"word":"Iron","hint":"Wrinkles","decoy":"Steamer","difficulty":"easy","definition":"Hot flat device for pressing wrinkles out of clothes","decoyDefinition":"Device that uses hot steam to smooth wrinkled clothes"},
+    {"word":"Lint Roller","hint":"Cat Owner","decoy":"Duster","difficulty":"hard","definition":"Sticky roller that picks fluff and hair off clothes","decoyDefinition":"Feathery tool for wiping dust off shelves"},
+    {"word":"Hammer","hint":"Thor","decoy":"Mallet","difficulty":"easy","decoyDefinition":"Tool with a big wooden or rubber head for hitting things"},
+    {"word":"Screwdriver","hint":"IKEA","decoy":"Wrench","difficulty":"easy","definition":"Tool with a handle and thin tip for turning screws","decoyDefinition":"Tool for gripping and turning nuts and bolts"},
+    {"word":"Wrench","hint":"Plumber","decoy":"Pliers","difficulty":"easy","definition":"Tool for gripping and turning nuts and bolts","decoyDefinition":"Hand tool with jaws for gripping, bending or cutting wire"},
+    {"word":"Pliers","hint":"Grip","decoy":"Wrench","difficulty":"medium","definition":"Hand tool with jaws for gripping, bending or cutting wire","decoyDefinition":"Tool for gripping and turning nuts and bolts"},
+    {"word":"Saw","hint":"Lumberjack","decoy":"Axe","difficulty":"easy","definition":"Tool with a toothed blade for cutting wood","decoyDefinition":"Tool with a heavy blade on a long handle for chopping wood"},
+    {"word":"Drill","hint":"Dentist","decoy":"Screwdriver","difficulty":"easy","definition":"Power tool that makes holes by spinning a sharp bit","decoyDefinition":"Tool with a handle and thin tip for turning screws"},
+    {"word":"Tape Measure","hint":"Inches","decoy":"Ruler","difficulty":"easy","definition":"Flexible tape that rolls up, used for measuring length","decoyDefinition":"Straight marked strip for drawing lines and checking length"},
+    {"word":"Ruler","hint":"Geometry","decoy":"Tape Measure","difficulty":"easy","definition":"Straight strip with marks for measuring and drawing lines","decoyDefinition":"Flexible tape that rolls up, used for measuring length"},
+    {"word":"Ladder","hint":"Bad Luck","decoy":"Step Stool","difficulty":"easy","decoyDefinition":"Small sturdy platform you stand on to reach high shelves"},
+    {"word":"Screws","hint":"Threads","decoy":"Nails","difficulty":"medium","definition":"Spiral metal pins you twist into wood with a screwdriver","decoyDefinition":"Thin pointed metal pins you hammer into wood"},
+    {"word":"Duct Tape","hint":"Fix Anything","decoy":"Glue","difficulty":"easy","definition":"Strong silver tape for quick repairs"},
+    {"word":"Glue","hint":"Kindergarten","decoy":"Sticky Tape","difficulty":"easy","decoyDefinition":"Clear sticky tape on a roll, for paper and gifts"},
+    {"word":"Paintbrush","hint":"Artist","decoy":"Pencil","difficulty":"easy"},
+    {"word":"Wallpaper","hint":"Peeling","decoy":"Poster","difficulty":"medium"},
+    {"word":"Light Bulb","hint":"Idea","decoy":"Lamp","difficulty":"easy"},
+    {"word":"Extension Cord","hint":"Tripping","decoy":"Power Strip","difficulty":"hard","definition":"Long electric cord to reach a far wall socket","decoyDefinition":"Block with several sockets to plug in many devices"},
+    {"word":"Sandpaper","hint":"Smooth","decoy":"Steel Wool","difficulty":"hard","definition":"Rough paper for rubbing wood smooth","decoyDefinition":"Pad of fine metal threads for scrubbing or polishing"},
+    {"word":"Spirit Level","hint":"Bubble","decoy":"Tape Measure","difficulty":"hard","definition":"Tool with an air bubble that shows if a surface is flat","decoyDefinition":"Flexible tape that rolls up, used for measuring length"},
+    {"word":"Chisel","hint":"Sculptor","decoy":"Screwdriver","difficulty":"hard","definition":"Tool with a sharp flat edge for carving wood","decoyDefinition":"Tool with a handle and thin tip for turning screws"},
+    {"word":"Crowbar","hint":"Leverage","decoy":"Hammer","difficulty":"hard","definition":"Iron bar with a bent end for prying things open"},
+    {"word":"Mallet","hint":"Whack","decoy":"Hammer","difficulty":"hard","definition":"Tool with a big wooden or rubber head for hitting things"},
+    {"word":"Workbench","hint":"Sawdust","decoy":"Desk","difficulty":"hard","definition":"Sturdy table for doing repairs and crafts"},
+    {"word":"Zip Tie","hint":"Cables","decoy":"Rubber Band","difficulty":"hard","definition":"Plastic strap that locks tight to bundle cables","decoyDefinition":"Stretchy loop for holding things together"},
+    {"word":"Watering Can","hint":"Thirsty","decoy":"Hose","difficulty":"easy","definition":"Can with a long spout for watering plants","decoyDefinition":"Long flexible garden tube that sprays from a tap"},
+    {"word":"Sprinkler","hint":"Lawn","decoy":"Hose","difficulty":"medium","definition":"Device that sprays water over a lawn","decoyDefinition":"Long flexible garden tube that sprays from a tap"},
+    {"word":"Lawn Mower","hint":"Suburbs","decoy":"Leaf Blower","difficulty":"easy","definition":"Machine that cuts grass short","decoyDefinition":"Machine that blows fallen leaves into piles"},
+    {"word":"Leaf Blower","hint":"Autumn","decoy":"Lawn Mower","difficulty":"medium","definition":"Machine that blows fallen leaves into piles","decoyDefinition":"Machine that cuts grass short"},
+    {"word":"Rake","hint":"Fallen Leaves","decoy":"Shovel","difficulty":"easy","definition":"Garden tool with a row of teeth for gathering leaves","decoyDefinition":"Tool with a broad scoop for digging"},
+    {"word":"Shovel","hint":"Buried Treasure","decoy":"Rake","difficulty":"easy","definition":"Tool with a broad scoop for digging","decoyDefinition":"Garden tool with a row of teeth for gathering leaves"},
+    {"word":"Wheelbarrow","hint":"Gardener","decoy":"Wagon","difficulty":"hard","definition":"Garden cart with one wheel and two handles","decoyDefinition":"Small cart on four tires, pulled along by a handle"},
+    {"word":"Garden Gnome","hint":"Pointy Hat","decoy":"Scarecrow","difficulty":"hard","definition":"Small statue of a bearded dwarf with a pointy hat","decoyDefinition":"Straw figure in a field to frighten birds away"},
+    {"word":"Hedge Trimmer","hint":"Topiary","decoy":"Lawn Mower","difficulty":"hard","definition":"Power tool for cutting bushes into neat shapes","decoyDefinition":"Machine that cuts grass short"},
+    {"word":"Trowel","hint":"Seedlings","decoy":"Shovel","difficulty":"hard","definition":"Small hand spade for planting","decoyDefinition":"Tool with a broad scoop for digging"},
+    {"word":"Compost Bin","hint":"Worms","decoy":"Trash Can","difficulty":"hard","definition":"Outdoor box where food scraps rot into garden soil"},
+    {"word":"Picnic Basket","hint":"Yogi Bear","decoy":"Cooler","difficulty":"medium","decoyDefinition":"Insulated box that keeps drinks and food cold"},
+    {"word":"Cooler","hint":"Tailgate","decoy":"Picnic Basket","difficulty":"medium","definition":"Insulated box that keeps drinks and food cold"},
+    {"word":"Deck Chair","hint":"Sunbathing","decoy":"Hammock","difficulty":"medium","definition":"Folding outdoor seat of cloth on a wooden frame","decoyDefinition":"Hanging net or cloth tied between two trees to lie in"},
+    {"word":"Wind Chime","hint":"Breeze","decoy":"Dreamcatcher","difficulty":"hard","definition":"Hanging tubes that ring softly in the wind","decoyDefinition":"Hoop with a web and feathers, said to catch bad dreams"},
+    {"word":"Dreamcatcher","hint":"Nightmares","decoy":"Wind Chime","difficulty":"hard","definition":"Hoop with a web and feathers, said to catch bad dreams","decoyDefinition":"Hanging tubes that ring softly in the wind"},
+    {"word":"Snow Globe","hint":"Shake","decoy":"Music Box","difficulty":"medium","definition":"Glass ball with a tiny scene and fake snow inside","decoyDefinition":"Small box that plays a tune when you open it"},
+    {"word":"Music Box","hint":"Ballerina","decoy":"Snow Globe","difficulty":"medium","definition":"Small box that plays a tune when you open it","decoyDefinition":"Glass ball with a tiny scene and fake snow inside"},
+    {"word":"Lava Lamp","hint":"Groovy","decoy":"Disco Ball","difficulty":"hard","definition":"Glowing glass tube with slow-moving blobs of colored wax"},
+    {"word":"Cupboard","hint":"Skeletons","decoy":"Pantry","difficulty":"easy","definition":"Cabinet with doors for storing dishes or food","decoyDefinition":"Small room or closet for storing food"},
+    {"word":"Drawer","hint":"Junk","decoy":"Cupboard","difficulty":"easy","definition":"Sliding box in furniture for storing things","decoyDefinition":"Cabinet with doors for storing dishes or food"},
+    {"word":"Pencil","hint":"Lead","decoy":"Pen","difficulty":"easy"},
+    {"word":"Pen","hint":"Signature","decoy":"Pencil","difficulty":"easy"},
+    {"word":"Eraser","hint":"Mistake","decoy":"Sharpener","difficulty":"easy","definition":"Small rubber block for rubbing out mistakes on paper","decoyDefinition":"Small bladed tool for giving pencils a new point"},
+    {"word":"Pencil Sharpener","hint":"Shavings","decoy":"Eraser","difficulty":"medium","definition":"Small tool with a blade for sharpening pencils","decoyDefinition":"Small rubber block for rubbing out mistakes on paper"},
+    {"word":"Diary","hint":"Secrets","decoy":"Notebook","difficulty":"easy","definition":"Private book where you write about your days"},
+    {"word":"Stapler","hint":"Office","decoy":"Paper Clip","difficulty":"easy","definition":"Device that joins papers with small metal staples","decoyDefinition":"Bent wire clip that holds papers together"},
+    {"word":"Paper Clip","hint":"Lock Pick","decoy":"Stapler","difficulty":"easy","definition":"Bent wire clip that holds papers together","decoyDefinition":"Device that joins sheets with small metal staples"},
+    {"word":"Scissors","hint":"Haircut","decoy":"Knife","difficulty":"easy"},
+    {"word":"Highlighter","hint":"Neon","decoy":"Marker","difficulty":"easy","definition":"Bright see-through pen for marking important text"},
+    {"word":"Crayons","hint":"Wax","decoy":"Chalk","difficulty":"easy","definition":"Colored wax sticks for children to draw with"},
+    {"word":"Postcard","hint":"Vacation","decoy":"Envelope","difficulty":"medium"},
+    {"word":"Sticky Notes","hint":"Reminders","decoy":"Index Cards","difficulty":"medium","definition":"Small sticky paper squares for writing reminders","decoyDefinition":"Small stiff cards for writing short facts to study"},
+    {"word":"Globe","hint":"Geography","decoy":"Map","difficulty":"medium","definition":"Round model of the Earth on a stand"},
+    {"word":"Bookmark","hint":"Chapter","decoy":"Sticky Notes","difficulty":"medium","decoyDefinition":"Small sticky paper squares for writing reminders"},
+    {"word":"Hole Punch","hint":"Confetti","decoy":"Stapler","difficulty":"hard","definition":"Tool that punches round holes in paper for a binder","decoyDefinition":"Device that joins papers with small metal staples"},
+    {"word":"Binder","hint":"Tabs","decoy":"Folder","difficulty":"hard","definition":"Stiff cover with metal rings to hold loose pages"},
+    {"word":"Thumbtack","hint":"Bulletin Board","decoy":"Paper Clip","difficulty":"hard","definition":"Short pin with a flat head for a notice board","decoyDefinition":"Bent wire clip that holds papers together"},
+    {"word":"Wrapping Paper","hint":"Torn","decoy":"Gift Bag","difficulty":"easy","definition":"Colorful paper for wrapping gifts"},
+    {"word":"Napkin","hint":"Lap","decoy":"Paper Towel","difficulty":"easy","definition":"Cloth or paper square for wiping your mouth at meals"},
+    {"word":"Tin Foil","hint":"Leftovers","decoy":"Plastic Wrap","difficulty":"medium","definition":"Thin shiny metal sheet for wrapping or baking food","decoyDefinition":"Thin clingy film for covering food to keep it fresh"},
+    {"word":"Coaster","hint":"Water Rings","decoy":"Placemat","difficulty":"hard","definition":"Small pad you set a cup on to protect the table","decoyDefinition":"Small mat under one person's plate during a meal"},
+    {"word":"Placemat","hint":"Dining","decoy":"Coaster","difficulty":"hard","definition":"Small mat under one person's plate during a meal","decoyDefinition":"Small pad you set a cup on to protect the table"},
+    {"word":"Tablecloth","hint":"Magic Trick","decoy":"Placemat","difficulty":"medium","decoyDefinition":"Small mat under one person's plate during a meal"},
+    {"word":"Pizza Cutter","hint":"Wheel","decoy":"Knife","difficulty":"medium"},
+    {"word":"Salad Spinner","hint":"Centrifuge","decoy":"Colander","difficulty":"hard","definition":"Bowl with a turning basket that dries washed lettuce","decoyDefinition":"Bowl with holes for draining pasta or washing food"},
+    {"word":"Mortar and Pestle","hint":"Apothecary","decoy":"Rolling Pin","difficulty":"hard","definition":"Heavy bowl and stick for crushing spices","decoyDefinition":"Wooden cylinder for flattening dough"},
+    {"word":"Garlic Press","hint":"Cloves","decoy":"Grater","difficulty":"hard","definition":"Tool that presses garlic through small holes","decoyDefinition":"Metal tool with sharp holes for shredding cheese"},
+    {"word":"Pressure Cooker","hint":"Steam Valve","decoy":"Dutch Oven","difficulty":"hard","definition":"Sealed pot that cooks food fast with hot steam","decoyDefinition":"Heavy iron pot with a tight lid for stews"},
+    {"word":"Faucet","hint":"Drip","decoy":"Shower Head","difficulty":"hard","definition":"Tap that controls the flow of water from a pipe"},
+    {"word":"Jewelry Box","hint":"Velvet","decoy":"Treasure Chest","difficulty":"medium"},
+    {"word":"Night Light","hint":"Scared","decoy":"Lamp","difficulty":"medium","definition":"Small dim light left on at night for children"},
+    {"word":"Loofah","hint":"Exfoliate","decoy":"Sponge","difficulty":"hard","definition":"Rough dried plant sponge for scrubbing in the shower"},
+    {"word":"Fire Extinguisher","hint":"Emergency","decoy":"Smoke Detector","difficulty":"medium","definition":"Red canister that sprays foam or powder to put out flames","decoyDefinition":"Ceiling alarm that beeps when it senses smoke"},
+    {"word":"Smoke Detector","hint":"Burnt Toast","decoy":"Fire Extinguisher","difficulty":"medium","definition":"Ceiling alarm that beeps when it senses smoke","decoyDefinition":"Red canister that sprays foam or powder to put out flames"},
+    {"word":"Mousetrap","hint":"Cheese","decoy":"Fly Swatter","difficulty":"medium","definition":"Spring trap for catching mice","decoyDefinition":"Flat plastic paddle on a handle for hitting flies"},
+    {"word":"Fly Swatter","hint":"Buzzing","decoy":"Mousetrap","difficulty":"medium","definition":"Flat plastic paddle on a handle for hitting flies","decoyDefinition":"Spring trap for catching mice"},
+    {"word":"Doorstop","hint":"Draft","decoy":"Paperweight","difficulty":"hard","definition":"Wedge that holds a door open","decoyDefinition":"Heavy object that keeps loose papers from blowing away"},
+    {"word":"Paperweight","hint":"Heavy Glass","decoy":"Doorstop","difficulty":"hard","definition":"Heavy object that keeps loose papers from blowing away","decoyDefinition":"Wedge that holds a door open"},
+    {"word":"Sewing Machine","hint":"Tailor","decoy":"Knitting Needles","difficulty":"medium","decoyDefinition":"Pair of long thin sticks for knitting wool"},
+    {"word":"Knitting Needles","hint":"Yarn","decoy":"Crochet Hook","difficulty":"medium","definition":"Pair of long thin sticks for knitting wool","decoyDefinition":"Thin rod with a curved tip for looping yarn into fabric"},
+    {"word":"Thimble","hint":"Monopoly","decoy":"Pincushion","difficulty":"hard","definition":"Small metal cap worn on a finger while sewing","decoyDefinition":"Small soft cushion for holding pins and needles"},
+    {"word":"Safety Pin","hint":"Diaper","decoy":"Paper Clip","difficulty":"medium","definition":"Bent pin with a cover that keeps the point safe","decoyDefinition":"Bent wire clip that holds papers together"},
+    {"word":"Wreath","hint":"Front Door","decoy":"Garland","difficulty":"medium","definition":"Ring of leaves or flowers hung on a door","decoyDefinition":"Long decorative string of leaves, flowers or tinsel"},
+    {"word":"Fairy Lights","hint":"Dorm Room","decoy":"Lantern","difficulty":"medium","definition":"String of tiny lights used for decoration","decoyDefinition":"Portable lamp in a glass case with a handle"},
+    {"word":"Bookends","hint":"Shelf","decoy":"Paperweight","difficulty":"hard","definition":"Pair of heavy supports that keep books standing up","decoyDefinition":"Heavy object that keeps loose papers from blowing away"},
+    {"word":"Air Freshener","hint":"Lavender","decoy":"Perfume","difficulty":"medium","definition":"Spray or gadget that makes a room smell nice"},
+    {"word":"Beanbag","hint":"Slouch","decoy":"Recliner","difficulty":"medium","definition":"Big soft bag filled with small beads, used as a seat","decoyDefinition":"Soft seat with a back that tilts and a footrest that pops up"},
+    {"word":"Cufflinks","hint":"Shirt Sleeves","decoy":"Tie Clip","difficulty":"hard","definition":"Decorative fasteners for the ends of shirt sleeves","decoyDefinition":"Metal clip that holds a tie flat against a shirt"},
+    {"word":"Fedora","hint":"Detective","decoy":"Top Hat","difficulty":"hard","definition":"Soft felt hat with a dented crown and brim","decoyDefinition":"Tall black formal hat with a flat top"},
+    {"word":"Bandana","hint":"Western","decoy":"Scarf","difficulty":"hard","definition":"Square cotton cloth tied on the head or neck"},
+    {"word":"Onesie","hint":"Zip-Up","decoy":"Pajamas","difficulty":"medium","definition":"One-piece outfit for babies, or cozy wear for adults at home"},
+    {"word":"Blazer","hint":"Elbow Patches","decoy":"Cardigan","difficulty":"hard","definition":"Smart jacket worn with trousers or a skirt","decoyDefinition":"Knitted top that opens at the front with buttons"},
+    {"word":"Clogs","hint":"Netherlands","decoy":"Slippers","difficulty":"hard","definition":"Shoes with thick wooden soles","decoyDefinition":"Soft, comfy shoes for wearing indoors"},
+    {"word":"Earmuffs","hint":"Fluffy","decoy":"Beanie","difficulty":"hard","definition":"Fluffy pads on a band that keep your ears warm","decoyDefinition":"Close-fitting knitted winter hat"},
+    {"word":"Locket","hint":"Keepsake","decoy":"Necklace","difficulty":"hard","definition":"Small hinged case for a photo, worn on a chain"},
+    {"word":"Brooch","hint":"Lapel","decoy":"Locket","difficulty":"hard","definition":"Decorative pin worn on clothing","decoyDefinition":"Small hinged case for a photo, worn on a chain"},
+    {"word":"Bobby Pin","hint":"Updo","decoy":"Hair Clip","difficulty":"hard","definition":"Thin metal clip that holds hair in place"},
+    {"word":"Headband","hint":"Aerobics","decoy":"Hair Clip","difficulty":"hard","definition":"Band worn over the head to keep hair off the face"}
   ]
 }

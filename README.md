@@ -47,7 +47,7 @@ E2E_BASE_URL=https://imposter-bluff.vercel.app pnpm test:e2e e2e/online.spec.ts 
 
 ## Words
 
-`shared/words/data/*.json` has 12 categories, each with at least 200 entries. Every entry has a `word`, a `hint` (a vague nudge for the imposter), a `decoy` (the similar word used in Undercover mode) and a `difficulty`. Run `pnpm words:check` after editing them.
+`shared/words/data/*.json` has 12 categories, each with at least 200 entries. Every entry has a `word`, a `hint` (a vague nudge for the imposter), a `decoy` (the similar word used in Undercover mode) and a `difficulty`. Words that not everyone knows also get a short plain-English line, shown when "Explain the secret word" is on: a `definition` of the word (for the crew) and a `decoyDefinition` of the decoy (for an Undercover imposter; it must never name the word). Common words like "Egg" have none. Run `pnpm words:check` after editing them.
 
 ## Deploy (free)
 

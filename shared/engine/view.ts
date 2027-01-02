@@ -23,6 +23,8 @@ export interface SecretCard {
   word: string | null;
   category: string | null;
   hint: string | null;
+  /** Short explanation of `word`; null for the imposter or when definitions are off. */
+  definition: string | null;
   teammates: PlayerId[];
 }
 
@@ -168,8 +170,18 @@ export function buildView(state: RoomState, viewer: { id: PlayerId | null; kind:
 
 export function cardFor(state: RoomState, g: Game, id: PlayerId): SecretCard {
   const isImposter = g.imposters.includes(id);
-  if (!isImposter) return { kind: 'word', word: g.word, category: g.categoryName, hint: null, teammates: [] };
-  if (g.undercover) return { kind: 'word', word: g.decoy, category: g.categoryName, hint: null, teammates: [] };
+  const defs = state.settings.showDefinition;
+  if (!isImposter)
+    return { kind: 'word', word: g.word, category: g.categoryName, hint: null, definition: defs ? (g.definition ?? null) : null, teammates: [] };
+  if (g.undercover)
+    return {
+      kind: 'word',
+      word: g.decoy,
+      category: g.categoryName,
+      hint: null,
+      definition: defs ? (g.decoyDefinition ?? null) : null,
+      teammates: [],
+    };
   const info = state.settings.imposterInfo;
   const getsHint = (info === 'hint' || info === 'category+hint') && (!state.settings.hintOnlyIfFirst || g.firstPlayer === id);
   return {
@@ -177,6 +189,7 @@ export function cardFor(state: RoomState, g: Game, id: PlayerId): SecretCard {
     word: null,
     category: info === 'category' || info === 'category+hint' ? g.categoryName : null,
     hint: getsHint ? (g.hint ?? null) : null,
+    definition: null,
     teammates: state.settings.impostersKnowEachOther ? g.imposters.filter((x) => x !== id) : [],
   };
 }

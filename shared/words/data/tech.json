@@ -3,1373 +3,233 @@
   "name": "Tech & Gadgets",
   "emoji": "📱",
   "words": [
-    {
-      "word": "Smartphone",
-      "hint": "Screen Time",
-      "decoy": "Tablet",
-      "difficulty": "easy"
-    },
-    {
-      "word": "iPhone",
-      "hint": "Steve Jobs",
-      "decoy": "Android",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Android",
-      "hint": "Google Play",
-      "decoy": "iPhone",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Tablet",
-      "hint": "Long Flight",
-      "decoy": "Laptop",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Laptop",
-      "hint": "Coffee Shop",
-      "decoy": "Tablet",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Desktop Computer",
-      "hint": "Office Cubicle",
-      "decoy": "Laptop",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Keyboard",
-      "hint": "Desk Job",
-      "decoy": "Computer Mouse",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Computer Mouse",
-      "hint": "Double Click",
-      "decoy": "Trackpad",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Trackpad",
-      "hint": "Swipe",
-      "decoy": "Computer Mouse",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Monitor",
-      "hint": "Desk Setup",
-      "decoy": "Projector",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Printer",
-      "hint": "Paper Jam",
-      "decoy": "Scanner",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Scanner",
-      "hint": "Old Photos",
-      "decoy": "Printer",
-      "difficulty": "easy"
-    },
-    {
-      "word": "3D Printer",
-      "hint": "Prototype",
-      "decoy": "Laser Cutter",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Webcam",
-      "hint": "Video Call",
-      "decoy": "Ring Light",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Bluetooth Speaker",
-      "hint": "Beach Party",
-      "decoy": "Headphones",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Headphones",
-      "hint": "Commute",
-      "decoy": "Earbuds",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Earbuds",
-      "hint": "Jogging",
-      "decoy": "Headphones",
-      "difficulty": "easy"
-    },
-    {
-      "word": "AirPods",
-      "hint": "Charging Case",
-      "decoy": "Earbuds",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Smartwatch",
-      "hint": "Fitness",
-      "decoy": "Fitness Tracker",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Fitness Tracker",
-      "hint": "Step Count",
-      "decoy": "Smartwatch",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Drone",
-      "hint": "Wedding Video",
-      "decoy": "GoPro",
-      "difficulty": "easy"
-    },
-    {
-      "word": "GoPro",
-      "hint": "Extreme Sports",
-      "decoy": "Drone",
-      "difficulty": "easy"
-    },
-    {
-      "word": "VR Headset",
-      "hint": "Motion Sickness",
-      "decoy": "Smart Glasses",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Smart Glasses",
-      "hint": "Privacy",
-      "decoy": "VR Headset",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Game Console",
-      "hint": "Sleepover",
-      "decoy": "Gaming PC",
-      "difficulty": "easy"
-    },
-    {
-      "word": "PlayStation",
-      "hint": "Console War",
-      "decoy": "Xbox",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Xbox",
-      "hint": "Microsoft",
-      "decoy": "PlayStation",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Nintendo Switch",
-      "hint": "Family Fun",
-      "decoy": "Game Boy",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Game Boy",
-      "hint": "Tetris",
-      "decoy": "Nintendo Switch",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Tamagotchi",
-      "hint": "Keychain",
-      "decoy": "Game Boy",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Joystick",
-      "hint": "Flight Simulator",
-      "decoy": "Game Controller",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Game Controller",
-      "hint": "Thumbs",
-      "decoy": "Joystick",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Arcade Machine",
-      "hint": "High Score",
-      "decoy": "Game Console",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Gaming PC",
-      "hint": "RGB Lights",
-      "decoy": "Game Console",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Gaming Headset",
-      "hint": "Team Chat",
-      "decoy": "Headphones",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Smart TV",
-      "hint": "Couch Potato",
-      "decoy": "Projector",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Remote Control",
-      "hint": "Couch Cushions",
-      "decoy": "Game Controller",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Projector",
-      "hint": "Movie Night",
-      "decoy": "Smart TV",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Polaroid",
-      "hint": "Scrapbook",
-      "decoy": "Disposable Camera",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Disposable Camera",
-      "hint": "Film Roll",
-      "decoy": "Polaroid",
-      "difficulty": "medium"
-    },
-    {
-      "word": "DSLR",
-      "hint": "Wedding Photographer",
-      "decoy": "Camcorder",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Camcorder",
-      "hint": "Home Videos",
-      "decoy": "Digital Camera",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Digital Camera",
-      "hint": "Tourist",
-      "decoy": "Camcorder",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Security Camera",
-      "hint": "Burglar",
-      "decoy": "Smart Doorbell",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Smart Doorbell",
-      "hint": "Package Thief",
-      "decoy": "Security Camera",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Dashcam",
-      "hint": "Insurance Claim",
-      "decoy": "Security Camera",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Selfie",
-      "hint": "Duck Face",
-      "decoy": "Group Photo",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Selfie Stick",
-      "hint": "Tourists",
-      "decoy": "Tripod",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Ring Light",
-      "hint": "Influencer",
-      "decoy": "Selfie Stick",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Power Bank",
-      "hint": "Low Battery",
-      "decoy": "Phone Charger",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Phone Charger",
-      "hint": "Bedside Table",
-      "decoy": "Power Bank",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Phone Case",
-      "hint": "Glitter",
-      "decoy": "Screen Protector",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Screen Protector",
-      "hint": "Air Bubbles",
-      "decoy": "Phone Case",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Cracked Screen",
-      "hint": "Butterfingers",
-      "decoy": "Phone Case",
-      "difficulty": "easy"
-    },
-    {
-      "word": "USB",
-      "hint": "Upside Down",
-      "decoy": "HDMI",
-      "difficulty": "easy"
-    },
-    {
-      "word": "HDMI",
-      "hint": "Big Screen",
-      "decoy": "USB",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Flash Drive",
-      "hint": "School Project",
-      "decoy": "SD Card",
-      "difficulty": "easy"
-    },
-    {
-      "word": "SD Card",
-      "hint": "Memory Full",
-      "decoy": "Flash Drive",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Hard Drive",
-      "hint": "Backup",
-      "decoy": "SD Card",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Cloud Storage",
-      "hint": "Upload",
-      "decoy": "Hard Drive",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Ethernet Cable",
-      "hint": "Lag",
-      "decoy": "Wi-Fi",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Wi-Fi",
-      "hint": "Signal Bars",
-      "decoy": "Bluetooth",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Bluetooth",
-      "hint": "Pairing",
-      "decoy": "Wi-Fi",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Hotspot",
-      "hint": "Borrowed Data",
-      "decoy": "Wi-Fi",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Router",
-      "hint": "Blinking Lights",
-      "decoy": "Modem",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Modem",
-      "hint": "Internet Bill",
-      "decoy": "Router",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Dial-Up",
-      "hint": "Screeching Noise",
-      "decoy": "Broadband",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Internet",
-      "hint": "Cat Videos",
-      "decoy": "Wi-Fi",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Password",
-      "hint": "Sticky Note",
-      "decoy": "PIN Code",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Username",
-      "hint": "Already Taken",
-      "decoy": "Password",
-      "difficulty": "easy"
-    },
-    {
-      "word": "CAPTCHA",
-      "hint": "Traffic Lights",
-      "decoy": "Password",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Face ID",
-      "hint": "Sunglasses",
-      "decoy": "Fingerprint Scanner",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Fingerprint Scanner",
-      "hint": "Thumb",
-      "decoy": "Face ID",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Emoji",
-      "hint": "Thumbs Up",
-      "decoy": "GIF",
-      "difficulty": "easy"
-    },
-    {
-      "word": "GIF",
-      "hint": "Reaction",
-      "decoy": "Meme",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Meme",
-      "hint": "Inside Joke",
-      "decoy": "GIF",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Hashtag",
-      "hint": "Trending",
-      "decoy": "Emoji",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Computer Virus",
-      "hint": "Quarantine",
-      "decoy": "Spam Email",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Spam Email",
-      "hint": "Unsubscribe",
-      "decoy": "Pop-Up Ad",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Pop-Up Ad",
-      "hint": "Free Prize",
-      "decoy": "Spam Email",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Hacker",
-      "hint": "Hoodie",
-      "decoy": "Computer Virus",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Firewall",
-      "hint": "Blocked",
-      "decoy": "Antivirus",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Antivirus",
-      "hint": "Full Scan",
-      "decoy": "Firewall",
-      "difficulty": "medium"
-    },
-    {
-      "word": "QR Code",
-      "hint": "Restaurant Menu",
-      "decoy": "Barcode",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Barcode",
-      "hint": "Supermarket",
-      "decoy": "QR Code",
-      "difficulty": "easy"
-    },
-    {
-      "word": "App Store",
-      "hint": "Ratings",
-      "decoy": "Google Play",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Download",
-      "hint": "Progress Bar",
-      "decoy": "Upload",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Buffering",
-      "hint": "Spinning Wheel",
-      "decoy": "Lag",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Lag",
-      "hint": "Online Gaming",
-      "decoy": "Buffering",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Reboot",
-      "hint": "IT Support",
-      "decoy": "Software Update",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Software Update",
-      "hint": "Bug Fixes",
-      "decoy": "Reboot",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Spreadsheet",
-      "hint": "Accountant",
-      "decoy": "PowerPoint",
-      "difficulty": "medium"
-    },
-    {
-      "word": "PowerPoint",
-      "hint": "Boardroom",
-      "decoy": "Spreadsheet",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Calculator",
-      "hint": "Math Test",
-      "decoy": "Spreadsheet",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Email",
-      "hint": "Reply All",
-      "decoy": "Text Message",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Text Message",
-      "hint": "Typing Dots",
-      "decoy": "Email",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Voicemail",
-      "hint": "Missed Call",
-      "decoy": "Text Message",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Group Chat",
-      "hint": "Muted",
-      "decoy": "WhatsApp",
-      "difficulty": "easy"
-    },
-    {
-      "word": "WhatsApp",
-      "hint": "Voice Notes",
-      "decoy": "Messenger",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Facebook",
-      "hint": "Birthday Wishes",
-      "decoy": "Instagram",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Instagram",
-      "hint": "Brunch Photos",
-      "decoy": "TikTok",
-      "difficulty": "easy"
-    },
-    {
-      "word": "TikTok",
-      "hint": "Teenagers",
-      "decoy": "Instagram",
-      "difficulty": "easy"
-    },
-    {
-      "word": "YouTube",
-      "hint": "Unboxing",
-      "decoy": "TikTok",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Netflix",
-      "hint": "Binge Watching",
-      "decoy": "Disney Plus",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Disney Plus",
-      "hint": "Family Movies",
-      "decoy": "Netflix",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Spotify",
-      "hint": "Playlist",
-      "decoy": "Apple Music",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Snapchat",
-      "hint": "Dog Filter",
-      "decoy": "Instagram",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Twitter",
-      "hint": "Character Limit",
-      "decoy": "Facebook",
-      "difficulty": "easy"
-    },
-    {
-      "word": "LinkedIn",
-      "hint": "Job Hunting",
-      "decoy": "Facebook",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Pinterest",
-      "hint": "Mood Board",
-      "decoy": "Instagram",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Reddit",
-      "hint": "Upvote",
-      "decoy": "Twitter",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Wikipedia",
-      "hint": "Homework",
-      "decoy": "Google",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Google",
-      "hint": "Look It Up",
-      "decoy": "Wikipedia",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Google Maps",
-      "hint": "Wrong Turn",
-      "decoy": "GPS",
-      "difficulty": "easy"
-    },
-    {
-      "word": "GPS",
-      "hint": "Recalculating",
-      "decoy": "Google Maps",
-      "difficulty": "easy"
-    },
-    {
-      "word": "eBay",
-      "hint": "Bidding War",
-      "decoy": "Amazon",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Online Shopping",
-      "hint": "Cardboard Boxes",
-      "decoy": "eBay",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Uber",
-      "hint": "Driver Rating",
-      "decoy": "Airbnb",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Airbnb",
-      "hint": "Cleaning Fee",
-      "decoy": "Uber",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Zoom",
-      "hint": "Remote Work",
-      "decoy": "Skype",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Skype",
-      "hint": "Long Distance",
-      "decoy": "FaceTime",
-      "difficulty": "medium"
-    },
-    {
-      "word": "FaceTime",
-      "hint": "Grandparents",
-      "decoy": "Skype",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Video Call",
-      "hint": "Pajama Pants",
-      "decoy": "Livestream",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Livestream",
-      "hint": "Donations",
-      "decoy": "Video Call",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Siri",
-      "hint": "Misheard",
-      "decoy": "Alexa",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Alexa",
-      "hint": "Shopping List",
-      "decoy": "Siri",
-      "difficulty": "easy"
-    },
-    {
-      "word": "ChatGPT",
-      "hint": "Prompts",
-      "decoy": "Siri",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Chatbot",
-      "hint": "Customer Service",
-      "decoy": "ChatGPT",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Artificial Intelligence",
-      "hint": "Sci-Fi Movies",
-      "decoy": "Robot",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Robot",
-      "hint": "Beep Boop",
-      "decoy": "Cyborg",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Cyborg",
-      "hint": "Bionic Arm",
-      "decoy": "Robot",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Robot Dog",
-      "hint": "Fake Pet",
-      "decoy": "Tamagotchi",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Roomba",
-      "hint": "Pet Hair",
-      "decoy": "Alexa",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Hologram",
-      "hint": "Princess Leia",
-      "decoy": "VR Headset",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Augmented Reality",
-      "hint": "Pokemon Go",
-      "decoy": "VR Headset",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Bitcoin",
-      "hint": "Mining",
-      "decoy": "NFT",
-      "difficulty": "medium"
-    },
-    {
-      "word": "NFT",
-      "hint": "Digital Art",
-      "decoy": "Bitcoin",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Blockchain",
-      "hint": "Ledger",
-      "decoy": "Bitcoin",
-      "difficulty": "hard"
-    },
-    {
-      "word": "PayPal",
-      "hint": "Online Checkout",
-      "decoy": "Apple Pay",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Apple Pay",
-      "hint": "Contactless",
-      "decoy": "PayPal",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Walkie-Talkie",
-      "hint": "Static",
-      "decoy": "Baby Monitor",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Baby Monitor",
-      "hint": "Nursery",
-      "decoy": "Walkie-Talkie",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Pager",
-      "hint": "Doctors",
-      "decoy": "Flip Phone",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Flip Phone",
-      "hint": "Early 2000s",
-      "decoy": "Pager",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Nokia",
-      "hint": "Indestructible",
-      "decoy": "Flip Phone",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Landline",
-      "hint": "Kitchen Wall",
-      "decoy": "Payphone",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Payphone",
-      "hint": "Loose Coins",
-      "decoy": "Landline",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Fax Machine",
-      "hint": "Old Office",
-      "decoy": "Printer",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Photocopier",
-      "hint": "Office Gossip",
-      "decoy": "Scanner",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Typewriter",
-      "hint": "Novelist",
-      "decoy": "Keyboard",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Cassette Tape",
-      "hint": "Walkman",
-      "decoy": "CD",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Walkman",
-      "hint": "Eighties",
-      "decoy": "iPod",
-      "difficulty": "medium"
-    },
-    {
-      "word": "CD",
-      "hint": "Scratches",
-      "decoy": "DVD",
-      "difficulty": "medium"
-    },
-    {
-      "word": "DVD",
-      "hint": "Bonus Features",
-      "decoy": "VHS",
-      "difficulty": "medium"
-    },
-    {
-      "word": "VHS",
-      "hint": "Rewind",
-      "decoy": "DVD",
-      "difficulty": "medium"
-    },
-    {
-      "word": "iPod",
-      "hint": "Music Library",
-      "decoy": "MP3 Player",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Boombox",
-      "hint": "Breakdance",
-      "decoy": "Bluetooth Speaker",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Jukebox",
-      "hint": "Diner",
-      "decoy": "Boombox",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Kindle",
-      "hint": "Bookworm",
-      "decoy": "Tablet",
-      "difficulty": "medium"
-    },
-    {
-      "word": "iPad",
-      "hint": "Kids Cartoons",
-      "decoy": "Kindle",
-      "difficulty": "easy"
-    },
-    {
-      "word": "MacBook",
-      "hint": "Designers",
-      "decoy": "iPad",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Microsoft",
-      "hint": "Seattle",
-      "decoy": "Google",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Samsung",
-      "hint": "South Korea",
-      "decoy": "Sony",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Sony",
-      "hint": "Japan",
-      "decoy": "Samsung",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Night Vision Goggles",
-      "hint": "Spy Mission",
-      "decoy": "VR Headset",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Metal Detector",
-      "hint": "Beach Treasure",
-      "decoy": "Airport Scanner",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Laser Pointer",
-      "hint": "Cat Chasing",
-      "decoy": "Projector",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Stylus",
-      "hint": "Doodling",
-      "decoy": "Touchscreen",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Touchscreen",
-      "hint": "Smudges",
-      "decoy": "Trackpad",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Low Battery",
-      "hint": "Panic",
-      "decoy": "No Signal",
-      "difficulty": "easy"
-    },
-    {
-      "word": "No Signal",
-      "hint": "Tunnel",
-      "decoy": "Low Battery",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Airplane Mode",
-      "hint": "Takeoff",
-      "decoy": "Do Not Disturb",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Dark Mode",
-      "hint": "Night Owl",
-      "decoy": "Screen Brightness",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Screensaver",
-      "hint": "Bouncing Logo",
-      "decoy": "Wallpaper",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Lock Screen",
-      "hint": "Family Photo",
-      "decoy": "Screensaver",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Notification",
-      "hint": "Ding",
-      "decoy": "Pop-Up Ad",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Ringtone",
-      "hint": "Movie Theater",
-      "decoy": "Notification",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Autocorrect",
-      "hint": "Typos",
-      "decoy": "Spell Check",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Spell Check",
-      "hint": "Red Squiggle",
-      "decoy": "Autocorrect",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Copy and Paste",
-      "hint": "Plagiarism",
-      "decoy": "Screenshot",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Screenshot",
-      "hint": "Evidence",
-      "decoy": "Copy and Paste",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Web Browser",
-      "hint": "Too Many Tabs",
-      "decoy": "Search Engine",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Search Engine",
-      "hint": "Questions",
-      "decoy": "Web Browser",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Incognito Mode",
-      "hint": "Surprise Gift",
-      "decoy": "Browser History",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Browser History",
-      "hint": "Embarrassing",
-      "decoy": "Incognito Mode",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Profile Picture",
-      "hint": "First Impression",
-      "decoy": "Selfie",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Comment Section",
-      "hint": "Arguments",
-      "decoy": "Group Chat",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Podcast",
-      "hint": "True Crime",
-      "decoy": "Audiobook",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Audiobook",
-      "hint": "Road Trip",
-      "decoy": "Podcast",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Website",
-      "hint": "Domain Name",
-      "decoy": "Blog",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Blog",
-      "hint": "Diary",
-      "decoy": "Vlog",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Algorithm",
-      "hint": "Recommendations",
-      "decoy": "Artificial Intelligence",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Coding",
-      "hint": "Semicolons",
-      "decoy": "Algorithm",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Binary Code",
-      "hint": "The Matrix",
-      "decoy": "Algorithm",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Pixel",
-      "hint": "Retro Graphics",
-      "decoy": "Resolution",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Satellite",
-      "hint": "Orbit",
-      "decoy": "GPS",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Satellite Dish",
-      "hint": "Rooftop",
-      "decoy": "Antenna",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Motherboard",
-      "hint": "Circuits",
-      "decoy": "Microchip",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Microchip",
-      "hint": "Pet Tracking",
-      "decoy": "Motherboard",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Graphics Card",
-      "hint": "Crypto Mining",
-      "decoy": "Processor",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Tripod",
-      "hint": "Self Timer",
-      "decoy": "Selfie Stick",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Discord",
-      "hint": "Gamer Chat",
-      "decoy": "WhatsApp",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Twitch",
-      "hint": "Streamers",
-      "decoy": "YouTube",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Duolingo",
-      "hint": "Daily Streak",
-      "decoy": "Google Translate",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Google Translate",
-      "hint": "Vacation Menu",
-      "decoy": "Duolingo",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Shazam",
-      "hint": "Catchy Tune",
-      "decoy": "Spotify",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Ctrl Alt Delete",
-      "hint": "Frozen Screen",
-      "decoy": "Reboot",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Floppy Disk",
-      "hint": "Save Icon",
-      "decoy": "Flash Drive",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Silent Mode",
-      "hint": "Library",
-      "decoy": "Do Not Disturb",
-      "difficulty": "easy"
-    },
-    {
-      "word": "SIM Card",
-      "hint": "Traveling Abroad",
-      "decoy": "Hotspot",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Photoshop",
-      "hint": "Magazine Cover",
-      "decoy": "Microsoft Paint",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Microsoft Paint",
-      "hint": "Stick Figures",
-      "decoy": "Photoshop",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Internet Explorer",
-      "hint": "Slow Loading",
-      "decoy": "Google Chrome",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Self-Checkout",
-      "hint": "Bagging Area",
-      "decoy": "Vending Machine",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Furby",
-      "hint": "Nineties Toy",
-      "decoy": "Tamagotchi",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Viral Video",
-      "hint": "Overnight Fame",
-      "decoy": "Meme",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Clickbait",
-      "hint": "Shocking Title",
-      "decoy": "Pop-Up Ad",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Calculator Watch",
-      "hint": "Eighties Nerd",
-      "decoy": "Smartwatch",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Lie Detector",
-      "hint": "Interrogation",
-      "decoy": "Fingerprint Scanner",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Caps Lock",
-      "hint": "Shouting",
-      "decoy": "Autocorrect",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Teleporter",
-      "hint": "Star Trek",
-      "decoy": "Time Machine",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Time Machine",
-      "hint": "Paradox",
-      "decoy": "Teleporter",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Hidden Camera",
-      "hint": "Prank Show",
-      "decoy": "Baby Monitor",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Answering Machine",
-      "hint": "Old Messages",
-      "decoy": "Voicemail",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Caller ID",
-      "hint": "Unknown Number",
-      "decoy": "Voicemail",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Robocall",
-      "hint": "Car Warranty",
-      "decoy": "Spam Email",
-      "difficulty": "medium"
-    },
-    {
-      "word": "3D Glasses",
-      "hint": "Cinema",
-      "decoy": "VR Headset",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Like Button",
-      "hint": "Popularity",
-      "decoy": "Comment Section",
-      "difficulty": "medium"
-    }
+    {"word":"Smartphone","hint":"Screen Time","decoy":"Tablet","difficulty":"easy","decoyDefinition":"Flat touchscreen computer, bigger than a mobile device"},
+    {"word":"iPhone","hint":"Steve Jobs","decoy":"Android","difficulty":"easy","decoyDefinition":"Google's system that runs most of the world's smartphones"},
+    {"word":"Android","hint":"Google Play","decoy":"iPhone","difficulty":"easy","definition":"Google's system that runs most of the world's smartphones","decoyDefinition":"Apple's smartphone, first sold in 2007"},
+    {"word":"Tablet","hint":"Long Flight","decoy":"Laptop","difficulty":"easy","definition":"Flat touchscreen computer, bigger than a phone"},
+    {"word":"Laptop","hint":"Coffee Shop","decoy":"Tablet","difficulty":"easy","decoyDefinition":"Flat touchscreen computer, bigger than a phone"},
+    {"word":"Desktop Computer","hint":"Office Cubicle","decoy":"Laptop","difficulty":"easy"},
+    {"word":"Keyboard","hint":"Desk Job","decoy":"Computer Mouse","difficulty":"easy"},
+    {"word":"Computer Mouse","hint":"Double Click","decoy":"Trackpad","difficulty":"easy","decoyDefinition":"Flat panel on laptops that moves the pointer with a finger"},
+    {"word":"Trackpad","hint":"Swipe","decoy":"Computer Mouse","difficulty":"easy","definition":"Flat panel on laptops that moves the pointer with a finger"},
+    {"word":"Monitor","hint":"Desk Setup","decoy":"Projector","difficulty":"easy","definition":"Separate display screen connected to a computer","decoyDefinition":"Device that shines a big picture onto a wall or screen"},
+    {"word":"Printer","hint":"Paper Jam","decoy":"Scanner","difficulty":"easy"},
+    {"word":"Scanner","hint":"Old Photos","decoy":"Printer","difficulty":"easy"},
+    {"word":"3D Printer","hint":"Prototype","decoy":"Laser Cutter","difficulty":"hard","definition":"Machine that builds solid objects layer by layer","decoyDefinition":"Machine that cuts wood or plastic with a laser beam"},
+    {"word":"Webcam","hint":"Video Call","decoy":"Ring Light","difficulty":"easy","decoyDefinition":"Round lamp used to brighten faces in photos and videos"},
+    {"word":"Bluetooth Speaker","hint":"Beach Party","decoy":"Headphones","difficulty":"medium"},
+    {"word":"Headphones","hint":"Commute","decoy":"Earbuds","difficulty":"easy","decoyDefinition":"Tiny speakers that sit inside the ear"},
+    {"word":"Earbuds","hint":"Jogging","decoy":"Headphones","difficulty":"easy","definition":"Tiny speakers that sit inside the ear"},
+    {"word":"AirPods","hint":"Charging Case","decoy":"Earbuds","difficulty":"easy","decoyDefinition":"Tiny speakers that sit inside the ear"},
+    {"word":"Smartwatch","hint":"Fitness","decoy":"Fitness Tracker","difficulty":"easy","decoyDefinition":"Wristband that counts steps, sleep and heart rate"},
+    {"word":"Fitness Tracker","hint":"Step Count","decoy":"Smartwatch","difficulty":"medium","definition":"Wristband that counts steps, sleep and heart rate"},
+    {"word":"Drone","hint":"Wedding Video","decoy":"GoPro","difficulty":"easy","decoyDefinition":"Tough little action camera for filming sports and adventures"},
+    {"word":"GoPro","hint":"Extreme Sports","decoy":"Drone","difficulty":"easy","definition":"Tough little action camera for filming sports and adventures"},
+    {"word":"VR Headset","hint":"Motion Sickness","decoy":"Smart Glasses","difficulty":"easy","definition":"Device over your eyes that puts you inside a virtual world","decoyDefinition":"Glasses with a built-in camera, screen or speakers"},
+    {"word":"Smart Glasses","hint":"Privacy","decoy":"VR Headset","difficulty":"hard","definition":"Glasses with a built-in camera, screen or speakers","decoyDefinition":"Device over your eyes that puts you inside a virtual world"},
+    {"word":"Game Console","hint":"Sleepover","decoy":"Gaming PC","difficulty":"easy","definition":"Box you plug into a TV to play video games","decoyDefinition":"Powerful home computer with top graphics, made for playing"},
+    {"word":"PlayStation","hint":"Console War","decoy":"Xbox","difficulty":"easy"},
+    {"word":"Xbox","hint":"Microsoft","decoy":"PlayStation","difficulty":"easy"},
+    {"word":"Nintendo Switch","hint":"Family Fun","decoy":"Game Boy","difficulty":"easy","definition":"Nintendo console you can carry or plug into a TV","decoyDefinition":"Classic pocket game console from 1989"},
+    {"word":"Game Boy","hint":"Tetris","decoy":"Nintendo Switch","difficulty":"easy","definition":"Nintendo's classic pocket game console from 1989","decoyDefinition":"Nintendo console you can carry or plug into a TV"},
+    {"word":"Tamagotchi","hint":"Keychain","decoy":"Game Boy","difficulty":"hard","definition":"Egg-shaped toy with a tiny digital pet to care for","decoyDefinition":"Nintendo's classic pocket game console from 1989"},
+    {"word":"Joystick","hint":"Flight Simulator","decoy":"Game Controller","difficulty":"easy","definition":"Stick you tilt to move things in video games","decoyDefinition":"Hand-held pad with buttons for playing video games"},
+    {"word":"Game Controller","hint":"Thumbs","decoy":"Joystick","difficulty":"easy","definition":"Hand-held pad with buttons for playing video games","decoyDefinition":"Stick you tilt to steer planes or cars on screen"},
+    {"word":"Arcade Machine","hint":"High Score","decoy":"Game Console","difficulty":"easy","definition":"Big coin-operated cabinet for playing video games in public","decoyDefinition":"Box you plug into a TV to play video games"},
+    {"word":"Gaming PC","hint":"RGB Lights","decoy":"Game Console","difficulty":"medium","definition":"Powerful computer built for playing video games","decoyDefinition":"Home device you plug into a TV to play with a controller"},
+    {"word":"Gaming Headset","hint":"Team Chat","decoy":"Headphones","difficulty":"medium","definition":"Headphones with a microphone for talking while gaming"},
+    {"word":"Smart TV","hint":"Couch Potato","decoy":"Projector","difficulty":"easy","decoyDefinition":"Device that shines a big picture onto a wall or screen"},
+    {"word":"Remote Control","hint":"Couch Cushions","decoy":"Game Controller","difficulty":"easy","decoyDefinition":"Hand-held pad with buttons for playing video games"},
+    {"word":"Projector","hint":"Movie Night","decoy":"Smart TV","difficulty":"easy","definition":"Device that shines a big picture onto a wall or screen"},
+    {"word":"Polaroid","hint":"Scrapbook","decoy":"Disposable Camera","difficulty":"easy","definition":"Camera that prints the photo right after you take it","decoyDefinition":"Cheap film camera you use once and throw away"},
+    {"word":"Disposable Camera","hint":"Film Roll","decoy":"Polaroid","difficulty":"medium","definition":"Cheap film camera you use once and throw away","decoyDefinition":"Instant photo maker that prints each picture in seconds"},
+    {"word":"DSLR","hint":"Wedding Photographer","decoy":"Camcorder","difficulty":"hard","definition":"Serious camera with changeable lenses, used by professionals","decoyDefinition":"Hand-held video camera for filming home movies"},
+    {"word":"Camcorder","hint":"Home Videos","decoy":"Digital Camera","difficulty":"medium","definition":"Hand-held video camera for filming home movies"},
+    {"word":"Digital Camera","hint":"Tourist","decoy":"Camcorder","difficulty":"easy","decoyDefinition":"Hand-held recorder for filming home videos"},
+    {"word":"Security Camera","hint":"Burglar","decoy":"Smart Doorbell","difficulty":"easy","decoyDefinition":"Doorbell that shows video of visitors on your phone"},
+    {"word":"Smart Doorbell","hint":"Package Thief","decoy":"Security Camera","difficulty":"medium","definition":"Doorbell that shows video of visitors on your phone"},
+    {"word":"Dashcam","hint":"Insurance Claim","decoy":"Security Camera","difficulty":"hard","definition":"Small camera in a car that records the road ahead"},
+    {"word":"Selfie","hint":"Duck Face","decoy":"Group Photo","difficulty":"easy"},
+    {"word":"Selfie Stick","hint":"Tourists","decoy":"Tripod","difficulty":"easy","decoyDefinition":"Three-legged stand that holds a camera steady"},
+    {"word":"Ring Light","hint":"Influencer","decoy":"Selfie Stick","difficulty":"medium","definition":"Round lamp used to brighten faces in photos and videos"},
+    {"word":"Power Bank","hint":"Low Battery","decoy":"Phone Charger","difficulty":"easy","definition":"Portable battery for charging your phone on the go"},
+    {"word":"Phone Charger","hint":"Bedside Table","decoy":"Power Bank","difficulty":"easy","decoyDefinition":"Portable battery you carry to refill your mobile on the go"},
+    {"word":"Phone Case","hint":"Glitter","decoy":"Screen Protector","difficulty":"easy","decoyDefinition":"Clear film stuck on a mobile's display to stop scratches"},
+    {"word":"Screen Protector","hint":"Air Bubbles","decoy":"Phone Case","difficulty":"medium","definition":"Clear film stuck on a phone screen to stop scratches"},
+    {"word":"Cracked Screen","hint":"Butterfingers","decoy":"Phone Case","difficulty":"easy","definition":"Phone screen that is broken, with lines across the glass"},
+    {"word":"USB","hint":"Upside Down","decoy":"HDMI","difficulty":"easy","decoyDefinition":"Cable type that sends picture and sound to a TV or monitor"},
+    {"word":"HDMI","hint":"Big Screen","decoy":"USB","difficulty":"hard","definition":"Cable type that sends picture and sound to a TV or monitor"},
+    {"word":"Flash Drive","hint":"School Project","decoy":"SD Card","difficulty":"easy","definition":"Thumb-sized memory stick you plug into a USB port","decoyDefinition":"Tiny memory card used in cameras and phones"},
+    {"word":"SD Card","hint":"Memory Full","decoy":"Flash Drive","difficulty":"medium","definition":"Tiny memory card used in cameras and phones","decoyDefinition":"Thumb-sized memory stick you plug into a USB port"},
+    {"word":"Hard Drive","hint":"Backup","decoy":"SD Card","difficulty":"easy","definition":"Part inside a computer that keeps all its files and programs","decoyDefinition":"Tiny memory card used in cameras and phones"},
+    {"word":"Cloud Storage","hint":"Upload","decoy":"Hard Drive","difficulty":"medium","definition":"Keeping your files online so you can reach them anywhere","decoyDefinition":"Part inside a computer that keeps all its files and programs"},
+    {"word":"Ethernet Cable","hint":"Lag","decoy":"Wi-Fi","difficulty":"hard","definition":"Network cable that plugs a computer into a router"},
+    {"word":"Wi-Fi","hint":"Signal Bars","decoy":"Bluetooth","difficulty":"easy"},
+    {"word":"Bluetooth","hint":"Pairing","decoy":"Wi-Fi","difficulty":"easy"},
+    {"word":"Hotspot","hint":"Borrowed Data","decoy":"Wi-Fi","difficulty":"medium","definition":"Sharing your phone's internet so others can connect"},
+    {"word":"Router","hint":"Blinking Lights","decoy":"Modem","difficulty":"easy","definition":"Box that shares the internet with devices in a home","decoyDefinition":"Box that links a home to the internet provider's line"},
+    {"word":"Modem","hint":"Internet Bill","decoy":"Router","difficulty":"hard","definition":"Box that links a home to the internet provider's line","decoyDefinition":"Box that shares the internet with devices in a home"},
+    {"word":"Dial-Up","hint":"Screeching Noise","decoy":"Broadband","difficulty":"hard","definition":"Old, slow internet connection over the phone line","decoyDefinition":"Fast, always-on internet connection"},
+    {"word":"Internet","hint":"Cat Videos","decoy":"Wi-Fi","difficulty":"easy"},
+    {"word":"Password","hint":"Sticky Note","decoy":"PIN Code","difficulty":"easy"},
+    {"word":"Username","hint":"Already Taken","decoy":"Password","difficulty":"easy"},
+    {"word":"CAPTCHA","hint":"Traffic Lights","decoy":"Password","difficulty":"hard","definition":"Website puzzle that checks you are a human, not a bot"},
+    {"word":"Face ID","hint":"Sunglasses","decoy":"Fingerprint Scanner","difficulty":"medium","definition":"iPhone feature that unlocks by recognizing your face","decoyDefinition":"Sensor that unlocks a phone by reading your fingerprint"},
+    {"word":"Fingerprint Scanner","hint":"Thumb","decoy":"Face ID","difficulty":"medium","definition":"Sensor that unlocks a phone by reading your fingerprint","decoyDefinition":"iPhone feature that unlocks by recognizing your face"},
+    {"word":"Emoji","hint":"Thumbs Up","decoy":"GIF","difficulty":"easy","decoyDefinition":"Short looping animated image shared in chats"},
+    {"word":"GIF","hint":"Reaction","decoy":"Meme","difficulty":"medium","definition":"Short looping animated image shared in chats","decoyDefinition":"Funny image with text that spreads quickly online"},
+    {"word":"Meme","hint":"Inside Joke","decoy":"GIF","difficulty":"easy","definition":"Funny image with text that spreads quickly online","decoyDefinition":"Short looping animated image shared in chats"},
+    {"word":"Hashtag","hint":"Trending","decoy":"Emoji","difficulty":"easy"},
+    {"word":"Computer Virus","hint":"Quarantine","decoy":"Spam Email","difficulty":"easy"},
+    {"word":"Spam Email","hint":"Unsubscribe","decoy":"Pop-Up Ad","difficulty":"medium","decoyDefinition":"Ad window that suddenly appears on a website"},
+    {"word":"Pop-Up Ad","hint":"Free Prize","decoy":"Spam Email","difficulty":"medium","definition":"Ad window that suddenly appears on a website"},
+    {"word":"Hacker","hint":"Hoodie","decoy":"Computer Virus","difficulty":"easy"},
+    {"word":"Firewall","hint":"Blocked","decoy":"Antivirus","difficulty":"hard","definition":"Security barrier that blocks unwanted network traffic"},
+    {"word":"Antivirus","hint":"Full Scan","decoy":"Firewall","difficulty":"medium","decoyDefinition":"Security barrier that blocks unwanted network traffic"},
+    {"word":"QR Code","hint":"Restaurant Menu","decoy":"Barcode","difficulty":"easy"},
+    {"word":"Barcode","hint":"Supermarket","decoy":"QR Code","difficulty":"easy"},
+    {"word":"App Store","hint":"Ratings","decoy":"Google Play","difficulty":"easy","decoyDefinition":"Android's official shop for downloading programs"},
+    {"word":"Download","hint":"Progress Bar","decoy":"Upload","difficulty":"easy"},
+    {"word":"Buffering","hint":"Spinning Wheel","decoy":"Lag","difficulty":"medium","definition":"Waiting while an online video loads more data","decoyDefinition":"Annoying delay between your action and the screen reacting"},
+    {"word":"Lag","hint":"Online Gaming","decoy":"Buffering","difficulty":"medium","definition":"Annoying delay between your action and the screen reacting","decoyDefinition":"Waiting while an online video loads more data"},
+    {"word":"Reboot","hint":"IT Support","decoy":"Software Update","difficulty":"medium","definition":"Turning a device off and on again"},
+    {"word":"Software Update","hint":"Bug Fixes","decoy":"Reboot","difficulty":"medium","decoyDefinition":"Turning a device off and on again"},
+    {"word":"Spreadsheet","hint":"Accountant","decoy":"PowerPoint","difficulty":"medium","definition":"Grid of cells for numbers and sums, like Excel"},
+    {"word":"PowerPoint","hint":"Boardroom","decoy":"Spreadsheet","difficulty":"medium","decoyDefinition":"Grid of cells for numbers and sums, like Excel"},
+    {"word":"Calculator","hint":"Math Test","decoy":"Spreadsheet","difficulty":"easy","decoyDefinition":"Grid of cells for numbers and sums, like Excel"},
+    {"word":"Email","hint":"Reply All","decoy":"Text Message","difficulty":"easy"},
+    {"word":"Text Message","hint":"Typing Dots","decoy":"Email","difficulty":"easy"},
+    {"word":"Voicemail","hint":"Missed Call","decoy":"Text Message","difficulty":"easy","definition":"Recorded voice message left when nobody picks up"},
+    {"word":"Group Chat","hint":"Muted","decoy":"WhatsApp","difficulty":"easy"},
+    {"word":"WhatsApp","hint":"Voice Notes","decoy":"Messenger","difficulty":"easy","decoyDefinition":"Facebook's app for private chats and calls"},
+    {"word":"Facebook","hint":"Birthday Wishes","decoy":"Instagram","difficulty":"easy"},
+    {"word":"Instagram","hint":"Brunch Photos","decoy":"TikTok","difficulty":"easy"},
+    {"word":"TikTok","hint":"Teenagers","decoy":"Instagram","difficulty":"easy"},
+    {"word":"YouTube","hint":"Unboxing","decoy":"TikTok","difficulty":"easy"},
+    {"word":"Netflix","hint":"Binge Watching","decoy":"Disney Plus","difficulty":"easy","decoyDefinition":"Streaming service with Marvel, Pixar and Star Wars films"},
+    {"word":"Disney Plus","hint":"Family Movies","decoy":"Netflix","difficulty":"easy","definition":"Streaming service with Marvel, Pixar and Star Wars films"},
+    {"word":"Spotify","hint":"Playlist","decoy":"Apple Music","difficulty":"easy"},
+    {"word":"Snapchat","hint":"Dog Filter","decoy":"Instagram","difficulty":"easy","definition":"App for photos and messages that disappear after viewing"},
+    {"word":"Twitter","hint":"Character Limit","decoy":"Facebook","difficulty":"easy"},
+    {"word":"LinkedIn","hint":"Job Hunting","decoy":"Facebook","difficulty":"medium","definition":"Social network for jobs, careers and work contacts"},
+    {"word":"Pinterest","hint":"Mood Board","decoy":"Instagram","difficulty":"medium","definition":"Site for saving and sharing ideas as picture boards"},
+    {"word":"Reddit","hint":"Upvote","decoy":"Twitter","difficulty":"hard","definition":"Site of topic forums where people post and vote"},
+    {"word":"Wikipedia","hint":"Homework","decoy":"Google","difficulty":"medium"},
+    {"word":"Google","hint":"Look It Up","decoy":"Wikipedia","difficulty":"easy"},
+    {"word":"Google Maps","hint":"Wrong Turn","decoy":"GPS","difficulty":"easy"},
+    {"word":"GPS","hint":"Recalculating","decoy":"Google Maps","difficulty":"easy"},
+    {"word":"eBay","hint":"Bidding War","decoy":"Amazon","difficulty":"medium","definition":"Website where people buy and sell, often by auction","decoyDefinition":"Giant online store that delivers almost anything"},
+    {"word":"Online Shopping","hint":"Cardboard Boxes","decoy":"eBay","difficulty":"easy","decoyDefinition":"Website where people buy and sell, often by auction"},
+    {"word":"Uber","hint":"Driver Rating","decoy":"Airbnb","difficulty":"medium","decoyDefinition":"App for renting people's homes or rooms when traveling"},
+    {"word":"Airbnb","hint":"Cleaning Fee","decoy":"Uber","difficulty":"medium","definition":"App for renting people's homes or rooms when traveling"},
+    {"word":"Zoom","hint":"Remote Work","decoy":"Skype","difficulty":"easy","definition":"App for group video meetings, popular for working from home","decoyDefinition":"Older Microsoft app for video calls over the internet"},
+    {"word":"Skype","hint":"Long Distance","decoy":"FaceTime","difficulty":"medium","definition":"Older Microsoft app for video calls over the internet","decoyDefinition":"Apple's app for video calls"},
+    {"word":"FaceTime","hint":"Grandparents","decoy":"Skype","difficulty":"medium","definition":"Apple's app for video calls","decoyDefinition":"Older Microsoft app for video calls over the internet"},
+    {"word":"Video Call","hint":"Pajama Pants","decoy":"Livestream","difficulty":"easy","decoyDefinition":"Real-time online broadcast that viewers watch as it happens"},
+    {"word":"Livestream","hint":"Donations","decoy":"Video Call","difficulty":"hard","definition":"Live video broadcast online that people watch as it happens"},
+    {"word":"Siri","hint":"Misheard","decoy":"Alexa","difficulty":"easy","definition":"Apple's voice assistant that answers spoken questions","decoyDefinition":"Amazon's voice assistant in home speakers"},
+    {"word":"Alexa","hint":"Shopping List","decoy":"Siri","difficulty":"easy","definition":"Amazon's voice assistant in home speakers","decoyDefinition":"Apple's voice assistant that answers spoken questions"},
+    {"word":"ChatGPT","hint":"Prompts","decoy":"Siri","difficulty":"easy","decoyDefinition":"Apple's voice assistant that answers spoken questions"},
+    {"word":"Chatbot","hint":"Customer Service","decoy":"ChatGPT","difficulty":"hard","definition":"Program that answers your typed questions automatically"},
+    {"word":"Artificial Intelligence","hint":"Sci-Fi Movies","decoy":"Robot","difficulty":"medium"},
+    {"word":"Robot","hint":"Beep Boop","decoy":"Cyborg","difficulty":"easy","decoyDefinition":"Half-human, half-machine being"},
+    {"word":"Cyborg","hint":"Bionic Arm","decoy":"Robot","difficulty":"hard","definition":"Half-human, half-machine being"},
+    {"word":"Robot Dog","hint":"Fake Pet","decoy":"Tamagotchi","difficulty":"hard","definition":"Robot shaped like a dog that walks and does tricks","decoyDefinition":"Egg-shaped toy with a tiny digital pet to care for"},
+    {"word":"Roomba","hint":"Pet Hair","decoy":"Alexa","difficulty":"medium","definition":"Small round machine that vacuums floors by itself","decoyDefinition":"Amazon's voice assistant in home speakers"},
+    {"word":"Hologram","hint":"Princess Leia","decoy":"VR Headset","difficulty":"hard","definition":"3D image made of light that seems to float in the air","decoyDefinition":"Device over your eyes that puts you inside a virtual world"},
+    {"word":"Augmented Reality","hint":"Pokemon Go","decoy":"VR Headset","difficulty":"hard","definition":"Digital images added to the real world through your camera","decoyDefinition":"Device over your eyes that puts you inside a virtual world"},
+    {"word":"Bitcoin","hint":"Mining","decoy":"NFT","difficulty":"medium","decoyDefinition":"Digital certificate of owning a unique online item"},
+    {"word":"NFT","hint":"Digital Art","decoy":"Bitcoin","difficulty":"hard","definition":"Digital certificate of owning a unique online item"},
+    {"word":"Blockchain","hint":"Ledger","decoy":"Bitcoin","difficulty":"hard","definition":"Shared digital record of transactions that can't be changed"},
+    {"word":"PayPal","hint":"Online Checkout","decoy":"Apple Pay","difficulty":"medium","decoyDefinition":"Paying in shops by tapping your iPhone"},
+    {"word":"Apple Pay","hint":"Contactless","decoy":"PayPal","difficulty":"medium","definition":"Paying in shops by tapping your iPhone"},
+    {"word":"Walkie-Talkie","hint":"Static","decoy":"Baby Monitor","difficulty":"easy","definition":"Hand-held radio for talking to someone nearby","decoyDefinition":"Device that lets parents hear or see a sleeping baby"},
+    {"word":"Baby Monitor","hint":"Nursery","decoy":"Walkie-Talkie","difficulty":"medium","definition":"Device that lets parents hear or see a sleeping baby","decoyDefinition":"Hand-held radio for talking to someone nearby"},
+    {"word":"Pager","hint":"Doctors","decoy":"Flip Phone","difficulty":"hard","definition":"Small beeping device that shows short messages or numbers","decoyDefinition":"Old-style phone that folds in half"},
+    {"word":"Flip Phone","hint":"Early 2000s","decoy":"Pager","difficulty":"medium","definition":"Old-style phone that folds in half","decoyDefinition":"Small beeping device that shows short messages or numbers"},
+    {"word":"Nokia","hint":"Indestructible","decoy":"Flip Phone","difficulty":"medium","decoyDefinition":"Old-style phone that folds in half"},
+    {"word":"Landline","hint":"Kitchen Wall","decoy":"Payphone","difficulty":"medium","definition":"Home telephone connected by a wire","decoyDefinition":"Public street telephone that takes coins"},
+    {"word":"Payphone","hint":"Loose Coins","decoy":"Landline","difficulty":"medium","definition":"Public street telephone that takes coins","decoyDefinition":"Home telephone connected by a wire"},
+    {"word":"Fax Machine","hint":"Old Office","decoy":"Printer","difficulty":"hard","definition":"Office device that sends paper copies over a phone line"},
+    {"word":"Photocopier","hint":"Office Gossip","decoy":"Scanner","difficulty":"hard","definition":"Office machine that makes paper copies of documents"},
+    {"word":"Typewriter","hint":"Novelist","decoy":"Keyboard","difficulty":"easy","definition":"Old machine for typing letters straight onto paper"},
+    {"word":"Cassette Tape","hint":"Walkman","decoy":"CD","difficulty":"medium","definition":"Small plastic case with tape inside for playing music"},
+    {"word":"Walkman","hint":"Eighties","decoy":"iPod","difficulty":"medium","definition":"Sony's portable cassette player, a hit in the 1980s"},
+    {"word":"CD","hint":"Scratches","decoy":"DVD","difficulty":"medium"},
+    {"word":"DVD","hint":"Bonus Features","decoy":"VHS","difficulty":"medium","decoyDefinition":"Old video tape for watching movies at home"},
+    {"word":"VHS","hint":"Rewind","decoy":"DVD","difficulty":"medium","definition":"Old video tape for watching movies at home"},
+    {"word":"iPod","hint":"Music Library","decoy":"MP3 Player","difficulty":"medium"},
+    {"word":"Boombox","hint":"Breakdance","decoy":"Bluetooth Speaker","difficulty":"medium","definition":"Large portable stereo for playing music loud"},
+    {"word":"Jukebox","hint":"Diner","decoy":"Boombox","difficulty":"medium","definition":"Coin machine that plays the song you pick","decoyDefinition":"Large portable stereo for playing music loud"},
+    {"word":"Kindle","hint":"Bookworm","decoy":"Tablet","difficulty":"medium","definition":"Amazon's device for reading e-books","decoyDefinition":"Flat touchscreen computer, bigger than a phone"},
+    {"word":"iPad","hint":"Kids Cartoons","decoy":"Kindle","difficulty":"easy","decoyDefinition":"Amazon's device for reading e-books"},
+    {"word":"MacBook","hint":"Designers","decoy":"iPad","difficulty":"medium"},
+    {"word":"Microsoft","hint":"Seattle","decoy":"Google","difficulty":"easy"},
+    {"word":"Samsung","hint":"South Korea","decoy":"Sony","difficulty":"medium"},
+    {"word":"Sony","hint":"Japan","decoy":"Samsung","difficulty":"medium"},
+    {"word":"Night Vision Goggles","hint":"Spy Mission","decoy":"VR Headset","difficulty":"hard","definition":"Goggles that let you see in the dark","decoyDefinition":"Device over your eyes that puts you inside a virtual world"},
+    {"word":"Metal Detector","hint":"Beach Treasure","decoy":"Airport Scanner","difficulty":"hard","definition":"Device that beeps when it finds buried metal","decoyDefinition":"Airport machine that scans bags before a flight"},
+    {"word":"Laser Pointer","hint":"Cat Chasing","decoy":"Projector","difficulty":"medium","definition":"Pen that shines a small red laser dot","decoyDefinition":"Device that shines a big picture onto a wall or screen"},
+    {"word":"Stylus","hint":"Doodling","decoy":"Touchscreen","difficulty":"medium","definition":"Pen used to write or draw on a touchscreen"},
+    {"word":"Touchscreen","hint":"Smudges","decoy":"Trackpad","difficulty":"medium","decoyDefinition":"Flat panel on laptops that moves the pointer with a finger"},
+    {"word":"Low Battery","hint":"Panic","decoy":"No Signal","difficulty":"easy"},
+    {"word":"No Signal","hint":"Tunnel","decoy":"Low Battery","difficulty":"medium"},
+    {"word":"Airplane Mode","hint":"Takeoff","decoy":"Do Not Disturb","difficulty":"medium","definition":"Setting that turns off a device's wireless connections","decoyDefinition":"Setting that mutes calls and alerts for a set time"},
+    {"word":"Dark Mode","hint":"Night Owl","decoy":"Screen Brightness","difficulty":"hard","definition":"Setting that shows light text on a dark background","decoyDefinition":"Setting for how bright or dim your screen is"},
+    {"word":"Screensaver","hint":"Bouncing Logo","decoy":"Wallpaper","difficulty":"medium","definition":"Moving picture that appears when a computer sits idle","decoyDefinition":"Background picture on a computer or phone screen"},
+    {"word":"Lock Screen","hint":"Family Photo","decoy":"Screensaver","difficulty":"medium","definition":"Screen you see before you unlock your phone","decoyDefinition":"Moving picture that appears when a computer sits idle"},
+    {"word":"Notification","hint":"Ding","decoy":"Pop-Up Ad","difficulty":"easy","decoyDefinition":"Ad window that suddenly appears on a website"},
+    {"word":"Ringtone","hint":"Movie Theater","decoy":"Notification","difficulty":"medium"},
+    {"word":"Autocorrect","hint":"Typos","decoy":"Spell Check","difficulty":"medium","definition":"Feature that fixes your typing mistakes automatically","decoyDefinition":"Tool that checks and marks spelling mistakes"},
+    {"word":"Spell Check","hint":"Red Squiggle","decoy":"Autocorrect","difficulty":"hard","definition":"Tool that checks and marks spelling mistakes","decoyDefinition":"Feature that fixes your typing mistakes automatically"},
+    {"word":"Copy and Paste","hint":"Plagiarism","decoy":"Screenshot","difficulty":"medium"},
+    {"word":"Screenshot","hint":"Evidence","decoy":"Copy and Paste","difficulty":"medium"},
+    {"word":"Web Browser","hint":"Too Many Tabs","decoy":"Search Engine","difficulty":"medium","definition":"Program for visiting websites, like Chrome or Safari","decoyDefinition":"Site that searches the internet for you, like Google"},
+    {"word":"Search Engine","hint":"Questions","decoy":"Web Browser","difficulty":"medium","definition":"Site that searches the internet for you, like Google","decoyDefinition":"Program for visiting websites, like Chrome or Safari"},
+    {"word":"Incognito Mode","hint":"Surprise Gift","decoy":"Browser History","difficulty":"hard","definition":"Private browsing that doesn't save your history","decoyDefinition":"List of every website you have visited"},
+    {"word":"Browser History","hint":"Embarrassing","decoy":"Incognito Mode","difficulty":"hard","definition":"List of every website you have visited","decoyDefinition":"Private window that forgets the sites you visit"},
+    {"word":"Profile Picture","hint":"First Impression","decoy":"Selfie","difficulty":"medium"},
+    {"word":"Comment Section","hint":"Arguments","decoy":"Group Chat","difficulty":"medium","definition":"Area under a post where people write replies"},
+    {"word":"Podcast","hint":"True Crime","decoy":"Audiobook","difficulty":"medium","decoyDefinition":"Book read aloud that you listen to"},
+    {"word":"Audiobook","hint":"Road Trip","decoy":"Podcast","difficulty":"medium","definition":"Book read aloud that you listen to"},
+    {"word":"Website","hint":"Domain Name","decoy":"Blog","difficulty":"medium"},
+    {"word":"Blog","hint":"Diary","decoy":"Vlog","difficulty":"medium","decoyDefinition":"Videos about someone's daily life, often posted on YouTube"},
+    {"word":"Algorithm","hint":"Recommendations","decoy":"Artificial Intelligence","difficulty":"hard","definition":"Step-by-step rules a computer follows to solve a task"},
+    {"word":"Coding","hint":"Semicolons","decoy":"Algorithm","difficulty":"medium","definition":"Writing instructions for computers in languages like Python","decoyDefinition":"Step-by-step rules a computer follows to solve a task"},
+    {"word":"Binary Code","hint":"The Matrix","decoy":"Algorithm","difficulty":"hard","definition":"Computer language made only of 0s and 1s","decoyDefinition":"Step-by-step rules a computer follows to solve a task"},
+    {"word":"Pixel","hint":"Retro Graphics","decoy":"Resolution","difficulty":"hard","definition":"Tiny dot of color that makes up a digital image","decoyDefinition":"Number of tiny dots on a screen; more means sharper"},
+    {"word":"Satellite","hint":"Orbit","decoy":"GPS","difficulty":"medium","definition":"Machine circling Earth that relays signals and pictures"},
+    {"word":"Satellite Dish","hint":"Rooftop","decoy":"Antenna","difficulty":"hard","definition":"Big round dish that gets TV signals from satellites","decoyDefinition":"Metal rod that picks up radio or TV signals"},
+    {"word":"Motherboard","hint":"Circuits","decoy":"Microchip","difficulty":"hard","definition":"Main circuit board that connects all parts of a computer","decoyDefinition":"Tiny silicon circuit in electronics, also used to ID pets"},
+    {"word":"Microchip","hint":"Pet Tracking","decoy":"Motherboard","difficulty":"hard","definition":"Tiny silicon circuit in electronics, also used to ID pets","decoyDefinition":"Main circuit board that connects all parts of a computer"},
+    {"word":"Graphics Card","hint":"Crypto Mining","decoy":"Processor","difficulty":"hard","definition":"Computer part that draws images and 3D scenes on screen","decoyDefinition":"Computer's main chip that does the calculations"},
+    {"word":"Tripod","hint":"Self Timer","decoy":"Selfie Stick","difficulty":"easy","definition":"Three-legged stand that holds a camera steady"},
+    {"word":"Discord","hint":"Gamer Chat","decoy":"WhatsApp","difficulty":"hard","definition":"Chat app popular with gamers, with voice and text rooms"},
+    {"word":"Twitch","hint":"Streamers","decoy":"YouTube","difficulty":"medium","definition":"Site where people watch others play video games live"},
+    {"word":"Duolingo","hint":"Daily Streak","decoy":"Google Translate","difficulty":"medium","definition":"Language-learning app with a green owl"},
+    {"word":"Google Translate","hint":"Vacation Menu","decoy":"Duolingo","difficulty":"easy","decoyDefinition":"Language-learning app with a green owl"},
+    {"word":"Shazam","hint":"Catchy Tune","decoy":"Spotify","difficulty":"medium","definition":"App that names a song by listening to it"},
+    {"word":"Ctrl Alt Delete","hint":"Frozen Screen","decoy":"Reboot","difficulty":"medium","definition":"Three-key combo on Windows used when a computer freezes","decoyDefinition":"Turning a device off and on again"},
+    {"word":"Floppy Disk","hint":"Save Icon","decoy":"Flash Drive","difficulty":"medium","definition":"Old square plastic disk for saving computer files","decoyDefinition":"Thumb-sized memory stick you plug into a USB port"},
+    {"word":"Silent Mode","hint":"Library","decoy":"Do Not Disturb","difficulty":"easy","decoyDefinition":"Setting that mutes calls and alerts for a set time"},
+    {"word":"SIM Card","hint":"Traveling Abroad","decoy":"Hotspot","difficulty":"hard","decoyDefinition":"Sharing your phone's internet so others can connect"},
+    {"word":"Photoshop","hint":"Magazine Cover","decoy":"Microsoft Paint","difficulty":"easy","decoyDefinition":"Simple drawing program that came with Windows"},
+    {"word":"Microsoft Paint","hint":"Stick Figures","decoy":"Photoshop","difficulty":"hard","definition":"Simple drawing program that came with Windows"},
+    {"word":"Internet Explorer","hint":"Slow Loading","decoy":"Google Chrome","difficulty":"hard","definition":"Microsoft's old web browser, now retired"},
+    {"word":"Self-Checkout","hint":"Bagging Area","decoy":"Vending Machine","difficulty":"medium","definition":"Supermarket machine where you scan and pay by yourself","decoyDefinition":"Coin-operated box that sells snacks and drinks"},
+    {"word":"Furby","hint":"Nineties Toy","decoy":"Tamagotchi","difficulty":"hard","definition":"Furry talking toy from the late 1990s","decoyDefinition":"Egg-shaped toy with a tiny digital pet to care for"},
+    {"word":"Viral Video","hint":"Overnight Fame","decoy":"Meme","difficulty":"easy","definition":"Clip that spreads fast online and gets millions of views","decoyDefinition":"Funny image with text that spreads quickly online"},
+    {"word":"Clickbait","hint":"Shocking Title","decoy":"Pop-Up Ad","difficulty":"medium","definition":"Misleading headline made to make you click","decoyDefinition":"Ad window that suddenly appears on a website"},
+    {"word":"Calculator Watch","hint":"Eighties Nerd","decoy":"Smartwatch","difficulty":"hard","definition":"Digital watch with a tiny calculator on it"},
+    {"word":"Lie Detector","hint":"Interrogation","decoy":"Fingerprint Scanner","difficulty":"hard","definition":"Machine that tries to tell if someone is lying","decoyDefinition":"Sensor that unlocks a phone by reading your fingerprint"},
+    {"word":"Caps Lock","hint":"Shouting","decoy":"Autocorrect","difficulty":"medium","definition":"Key that makes every letter you type a capital","decoyDefinition":"Feature that fixes your typing mistakes automatically"},
+    {"word":"Teleporter","hint":"Star Trek","decoy":"Time Machine","difficulty":"hard","definition":"Sci-fi device that instantly moves people to another place","decoyDefinition":"Sci-fi device for traveling to the past or future"},
+    {"word":"Time Machine","hint":"Paradox","decoy":"Teleporter","difficulty":"hard","definition":"Sci-fi device for traveling to the past or future","decoyDefinition":"Sci-fi device that instantly moves people to another place"},
+    {"word":"Hidden Camera","hint":"Prank Show","decoy":"Baby Monitor","difficulty":"medium","decoyDefinition":"Device that lets parents hear or see a sleeping baby"},
+    {"word":"Answering Machine","hint":"Old Messages","decoy":"Voicemail","difficulty":"hard","definition":"Old machine that recorded phone messages when you were out","decoyDefinition":"Recorded voice message left when nobody picks up"},
+    {"word":"Caller ID","hint":"Unknown Number","decoy":"Voicemail","difficulty":"medium","definition":"Shows who is calling before you answer","decoyDefinition":"Recorded voice message left when nobody picks up"},
+    {"word":"Robocall","hint":"Car Warranty","decoy":"Spam Email","difficulty":"medium","definition":"Automatic recorded phone call, often selling something"},
+    {"word":"3D Glasses","hint":"Cinema","decoy":"VR Headset","difficulty":"medium","definition":"Special glasses that make a movie look 3D in the cinema","decoyDefinition":"Device over your eyes that puts you inside a virtual world"},
+    {"word":"Like Button","hint":"Popularity","decoy":"Comment Section","difficulty":"medium","decoyDefinition":"Area under a post where people write replies"}
   ]
 }

@@ -13,6 +13,7 @@ import {
 } from '@shared/settings';
 import { CATEGORY_META, CUSTOM_META } from '@shared/words/bank';
 import { useEffect, useState } from 'react';
+import { formatCustomWords, parseCustomWords } from '@/lib/custom-words';
 import { Emoji } from './Emoji';
 import { Button, SectionTitle, Segmented, Sheet, Stepper, Toggle } from './ui';
 
@@ -332,9 +333,9 @@ function Row({ label, hint, children }: { label: string; hint?: string | undefin
 }
 
 function WordSettings({ s, ro, onChange }: { s: Settings; ro: boolean; onChange(p: SettingsPatch): void }) {
-  const [customText, setCustomText] = useState(() => s.customWords.map((w) => (w.hint ? `${w.word} - ${w.hint}` : w.word)).join('\n'));
+  const [customText, setCustomText] = useState(() => formatCustomWords(s.customWords));
   useEffect(() => {
-    if (ro) setCustomText(s.customWords.map((w) => (w.hint ? `${w.word} - ${w.hint}` : w.word)).join('\n'));
+    if (ro) setCustomText(formatCustomWords(s.customWords));
   }, [ro, s.customWords]);
   const toggle = (id: string) => {
     const has = s.categories.includes(id);
@@ -401,27 +402,27 @@ function WordSettings({ s, ro, onChange }: { s: Settings; ro: boolean; onChange(
           })}
         </div>
       </Row>
+      <Toggle
+        disabled={ro}
+        checked={s.showDefinition}
+        onChange={(showDefinition) => onChange({ showDefinition })}
+        label="Explain the secret word"
+        hint="A short line under less common words saying what they mean. Also shown when the word is revealed."
+      />
       {s.categories.includes(CUSTOM_CATEGORY) && (
-        <Row label="Custom words" hint={'One per line. Add a hint for the imposter after a dash, e.g. "Pizza night - Friday".'}>
+        <Row
+          label="Custom words"
+          hint={
+            'One per line. After dashes, optionally add a hint for the imposter and a definition, e.g. "Pizza night - Friday - Our weekly takeaway".'
+          }
+        >
           <textarea
             value={customText}
             readOnly={ro}
             rows={5}
             onChange={(e) => setCustomText(e.target.value)}
-            onBlur={() => {
-              const customWords = customText
-                .split('\n')
-                .map((line) => line.trim())
-                .filter(Boolean)
-                .slice(0, 200)
-                .map((line) => {
-                  const [word = '', hint] = line.split(/\s+-\s+/);
-                  return { word: word.slice(0, 24), ...(hint ? { hint: hint.slice(0, 24) } : {}) };
-                })
-                .filter((w) => w.word);
-              onChange({ customWords });
-            }}
-            placeholder={'Pizza night - Friday\nOur first apartment'}
+            onBlur={() => onChange({ customWords: parseCustomWords(customText) })}
+            placeholder={'Pizza night - Friday - Our weekly takeaway\nOur first apartment'}
             className="rounded-2xl border-[3px] border-ink bg-paper p-3 font-body shadow-chunky-sm outline-none focus:bg-mustard-soft/30"
           />
         </Row>

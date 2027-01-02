@@ -8,6 +8,13 @@ const DATA_DIR = resolve(import.meta.dirname, '../shared/words/data');
 const DIFFICULTIES = new Set(['easy', 'medium', 'hard']);
 const MIN_WORDS = 200;
 const MAX_LEN = 24;
+const DEF_MAX = 70;
+// Words too common to count as giving a word away inside a definition.
+const STOP = new Set(
+  'the a an and or of in on at to for with by from as is it its into over than then this that who what de la le el du des los las st mr dr vs no'.split(
+    ' ',
+  ),
+);
 
 const norm = (s) =>
   s
@@ -36,6 +43,28 @@ function tokenClash(a, b) {
     }
   }
   return { exact, prefix };
+}
+
+/** Significant words of `name` that appear in `text` (so the text would give the name away). */
+function leaks(name, text) {
+  const t = new Set(tokens(text));
+  return tokens(name).filter((w) => w.length >= 2 && !STOP.has(w) && t.has(w));
+}
+
+function checkDefinition(at, key, text, mustNotName, errors, warnings) {
+  // Optional: common words need no explanation.
+  if (text === undefined) return;
+  if (typeof text !== 'string' || !text.trim()) {
+    errors.push(`${at}: ${key} must be a non-empty string when present`);
+    return;
+  }
+  if (text !== text.trim()) errors.push(`${at}: ${key} has surrounding whitespace`);
+  if (text.length > DEF_MAX) errors.push(`${at}: ${key} longer than ${DEF_MAX} chars`);
+  if (/\.$/.test(text)) warnings.push(`${at}: ${key} ends with a full stop`);
+  for (const name of mustNotName) {
+    const hit = leaks(name, text);
+    if (hit.length) errors.push(`${at}: ${key} "${text}" contains "${hit.join(', ')}" from "${name}"`);
+  }
 }
 
 function validateFile(file) {
@@ -86,6 +115,11 @@ function validateFile(file) {
 
     const dc = tokenClash(e.word, e.decoy);
     if (dc.exact) warnings.push(`${at}: decoy "${e.decoy}" shares a word with it`);
+
+    // The crew sees `definition` right under the word, so it may reuse the word; clarity matters more.
+    // An Undercover imposter sees `decoyDefinition` under the decoy, so it must never name the real word.
+    checkDefinition(at, 'definition', e.definition, [], errors, warnings);
+    checkDefinition(at, 'decoyDefinition', e.decoyDefinition, [e.word], errors, warnings);
   });
 
   return { errors, warnings, pack, dist };

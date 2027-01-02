@@ -1,6 +1,6 @@
 import { pick, type Rng, shuffle } from '../rng';
 import { type CategoryId, CUSTOM_CATEGORY, type Settings } from '../settings';
-import { normalize } from '../text';
+import { textKey } from '../text';
 
 export type Difficulty = 'easy' | 'medium' | 'hard';
 export interface WordEntry {
@@ -8,6 +8,10 @@ export interface WordEntry {
   hint: string;
   decoy: string;
   difficulty: Difficulty;
+  /** One short line explaining `word`, shown to the crew under it. Left out for words everyone knows. */
+  definition?: string;
+  /** Explains `decoy`, shown to an Undercover imposter under it. Must never name `word`. */
+  decoyDefinition?: string;
 }
 export interface WordPack {
   id: string;
@@ -43,14 +47,16 @@ export interface ChosenWord {
   word: string;
   hint: string | null;
   decoy: string;
+  definition: string | null;
+  decoyDefinition: string | null;
 }
 
-const wordKey = (categoryId: string, word: string) => `${categoryId}:${normalize(word)}`;
+const wordKey = (categoryId: string, word: string) => `${categoryId}:${textKey(word)}`;
 
 interface Candidate {
   categoryId: string;
   categoryName: string;
-  entry: { word: string; hint?: string; decoy?: string };
+  entry: { word: string; hint?: string | undefined; decoy?: string; definition?: string | undefined; decoyDefinition?: string };
 }
 
 function candidates(bank: WordBank, settings: Settings): Candidate[] {
@@ -64,7 +70,7 @@ function candidates(bank: WordBank, settings: Settings): Candidate[] {
   }
   if (wanted.has(CUSTOM_CATEGORY) || out.length === 0) {
     for (const cw of settings.customWords) {
-      out.push({ categoryId: CUSTOM_CATEGORY, categoryName: CUSTOM_META.name, entry: { word: cw.word, hint: cw.hint } });
+      out.push({ categoryId: CUSTOM_CATEGORY, categoryName: CUSTOM_META.name, entry: { word: cw.word, hint: cw.hint, definition: cw.definition } });
     }
   }
   return out;
@@ -79,32 +85,42 @@ export function chooseWord(bank: WordBank, settings: Settings, used: ReadonlySet
   if (pool.length === 0) pool = candidates(bank, { ...settings, categories: bank.packs.map((p) => p.id), difficulties: ['easy', 'medium', 'hard'] });
   const fresh = pool.filter((c) => !used.has(wordKey(c.categoryId, c.entry.word)));
   const chosen = pick(rng, fresh.length ? fresh : pool);
+  const decoy = chosen.entry.decoy
+    ? { word: chosen.entry.decoy, definition: chosen.entry.decoyDefinition ?? null }
+    : fallbackDecoy(bank, settings, chosen, rng);
   return {
     key: wordKey(chosen.categoryId, chosen.entry.word),
     categoryId: chosen.categoryId,
     categoryName: chosen.categoryName,
     word: chosen.entry.word,
     hint: chosen.entry.hint?.trim() || null,
-    decoy: chosen.entry.decoy ?? fallbackDecoy(bank, settings, chosen, rng),
+    decoy: decoy.word,
+    definition: chosen.entry.definition?.trim() || null,
+    decoyDefinition: decoy.definition?.trim() || null,
   };
 }
 
-function fallbackDecoy(bank: WordBank, settings: Settings, chosen: Candidate, rng: Rng): string {
-  const same = settings.customWords.map((c) => c.word).filter((w) => normalize(w) !== normalize(chosen.entry.word));
-  if (same.length) return pick(rng, same);
-  const any = bank.packs.flatMap((p) => p.words.map((w) => w.word));
-  return any.length ? pick(rng, any) : 'Mystery';
+function fallbackDecoy(bank: WordBank, settings: Settings, chosen: Candidate, rng: Rng): { word: string; definition: string | null } {
+  const same = settings.customWords.filter((c) => textKey(c.word) !== textKey(chosen.entry.word));
+  if (same.length) {
+    const c = pick(rng, same);
+    return { word: c.word, definition: c.definition ?? null };
+  }
+  const any = bank.packs.flatMap((p) => p.words);
+  if (!any.length) return { word: 'Mystery', definition: null };
+  const e = pick(rng, any);
+  return { word: e.word, definition: e.definition ?? null };
 }
 
 /** Eight options for the imposter's last-chance guess: the word plus seven from the same category. */
 export function guessOptions(bank: WordBank, settings: Settings, chosen: ChosenWord, rng: Rng, count = 8): string[] {
-  const exclude = new Set([normalize(chosen.word), normalize(chosen.decoy)]);
+  const exclude = new Set([textKey(chosen.word), textKey(chosen.decoy)]);
   let pool: string[];
   if (chosen.categoryId === CUSTOM_CATEGORY) pool = settings.customWords.map((c) => c.word);
   else pool = bank.packs.find((p) => p.id === chosen.categoryId)?.words.map((w) => w.word) ?? [];
-  pool = pool.filter((w) => !exclude.has(normalize(w)));
+  pool = pool.filter((w) => !exclude.has(textKey(w)));
   if (pool.length < count - 1) {
-    const extra = bank.packs.flatMap((p) => p.words.map((w) => w.word)).filter((w) => !exclude.has(normalize(w)));
+    const extra = bank.packs.flatMap((p) => p.words.map((w) => w.word)).filter((w) => !exclude.has(textKey(w)));
     pool = [...new Set([...pool, ...shuffle(rng, extra).slice(0, count * 2)])];
   }
   const others = shuffle(rng, [...new Set(pool)]).slice(0, count - 1);

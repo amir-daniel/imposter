@@ -10,7 +10,16 @@ const bank: WordBank = {
       id: 'food',
       name: 'Food & Drinks',
       emoji: '🍕',
-      words: [{ word: 'Pizza', hint: 'Italy', decoy: 'Lasagna', difficulty: 'easy' }],
+      words: [
+        {
+          word: 'Pizza',
+          hint: 'Italy',
+          decoy: 'Lasagna',
+          difficulty: 'easy',
+          definition: 'Italian flatbread',
+          decoyDefinition: 'Layered pasta bake',
+        },
+      ],
     },
   ],
 };

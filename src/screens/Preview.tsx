@@ -48,11 +48,14 @@ const record: VoteRecord = {
   calledBy: null,
 };
 
+const LIGHTHOUSE = 'Coastal tower whose bright light guides ships';
+
 const result: GameResult = {
   gameId: 3,
   winner: 'crew',
   outcome: 'caught',
   word: 'Lighthouse',
+  definition: LIGHTHOUSE,
   decoy: 'Windmill',
   undercover: false,
   categoryId: 'places',
@@ -87,10 +90,18 @@ const SCENES: Record<string, () => ReactNode> = {
   recap: () => <GameRecap result={result} players={players} />,
   'vote-tally': () => <VoteRevealShow record={record} startedAt={NOW - 5_000} players={players} ejectedRole="imposter" />,
   'vote-ejected': () => <VoteRevealShow record={record} startedAt={NOW - 30_000} players={players} ejectedRole="imposter" />,
-  'card-back': () => <RoleCard card={{ kind: 'word', word: 'Lighthouse', category: 'Places', hint: null, teammates: [] }} players={players} />,
-  'card-crew': () => <RoleCard open card={{ kind: 'word', word: 'Lighthouse', category: 'Places', hint: null, teammates: [] }} players={players} />,
+  'card-back': () => (
+    <RoleCard card={{ kind: 'word', word: 'Lighthouse', category: 'Places', hint: null, definition: LIGHTHOUSE, teammates: [] }} players={players} />
+  ),
+  'card-crew': () => (
+    <RoleCard
+      open
+      card={{ kind: 'word', word: 'Lighthouse', category: 'Places', hint: null, definition: LIGHTHOUSE, teammates: [] }}
+      players={players}
+    />
+  ),
   'card-imposter': () => (
-    <RoleCard open card={{ kind: 'imposter', word: null, category: 'Places', hint: 'Fog', teammates: ['b'] }} players={players} />
+    <RoleCard open card={{ kind: 'imposter', word: null, category: 'Places', hint: 'Fog', definition: null, teammates: ['b'] }} players={players} />
   ),
   clues: () => <ClueBoard clues={clues} players={players} spoken={false} />,
 };

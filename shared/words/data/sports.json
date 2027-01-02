@@ -3,1469 +3,249 @@
   "name": "Sports & Games",
   "emoji": "⚽",
   "words": [
-    {
-      "word": "Soccer",
-      "hint": "Halftime",
-      "decoy": "Rugby",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Basketball",
-      "hint": "Sneakers",
-      "decoy": "Volleyball",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Tennis",
-      "hint": "Serve",
-      "decoy": "Badminton",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Badminton",
-      "hint": "Feathers",
-      "decoy": "Tennis",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Volleyball",
-      "hint": "Beach",
-      "decoy": "Basketball",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Baseball",
-      "hint": "Peanuts",
-      "decoy": "Cricket",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Cricket",
-      "hint": "Tea Break",
-      "decoy": "Baseball",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Golf",
-      "hint": "Country Club",
-      "decoy": "Croquet",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Swimming",
-      "hint": "Goggles",
-      "decoy": "Diving",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Diving",
-      "hint": "Splash",
-      "decoy": "Swimming",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Marathon",
-      "hint": "Blisters",
-      "decoy": "Triathlon",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Cycling",
-      "hint": "Spandex",
-      "decoy": "Mountain Biking",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Surfing",
-      "hint": "Summer",
-      "decoy": "Windsurfing",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Skiing",
-      "hint": "Chairlift",
-      "decoy": "Snowboarding",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Snowboarding",
-      "hint": "Powder",
-      "decoy": "Skiing",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Skateboarding",
-      "hint": "Scraped Knees",
-      "decoy": "Snowboarding",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Archery",
-      "hint": "Bullseye",
-      "decoy": "Darts",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Darts",
-      "hint": "Pub",
-      "decoy": "Archery",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Boxing",
-      "hint": "Corner",
-      "decoy": "Wrestling",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Wrestling",
-      "hint": "Mat",
-      "decoy": "Judo",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Karate",
-      "hint": "Dojo",
-      "decoy": "Taekwondo",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Bowling",
-      "hint": "Rental Shoes",
-      "decoy": "Curling",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Mini Golf",
-      "hint": "Windmill",
-      "decoy": "Bowling",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Rugby",
-      "hint": "Tackles",
-      "decoy": "American Football",
-      "difficulty": "easy"
-    },
-    {
-      "word": "American Football",
-      "hint": "Shoulder Pads",
-      "decoy": "Rugby",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Ice Hockey",
-      "hint": "Penalty Box",
-      "decoy": "Lacrosse",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Formula One",
-      "hint": "Pit Stop",
-      "decoy": "Go-Karting",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Ping Pong",
-      "hint": "Basement",
-      "decoy": "Air Hockey",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Air Hockey",
-      "hint": "Arcade",
-      "decoy": "Foosball",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Figure Skating",
-      "hint": "Sequins",
-      "decoy": "Gymnastics",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Gymnastics",
-      "hint": "Chalk",
-      "decoy": "Figure Skating",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Yoga",
-      "hint": "Barefoot",
-      "decoy": "Pilates",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Hiking",
-      "hint": "Trail Mix",
-      "decoy": "Mountaineering",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Ice Skating",
-      "hint": "Wobbly Ankles",
-      "decoy": "Skiing",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Sledding",
-      "hint": "Snow Day",
-      "decoy": "Skiing",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Skydiving",
-      "hint": "Jumpsuit",
-      "decoy": "Bungee Jumping",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Horse Racing",
-      "hint": "Big Hats",
-      "decoy": "Show Jumping",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Hide and Seek",
-      "hint": "Counting",
-      "decoy": "Tag",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Tag",
-      "hint": "Recess",
-      "decoy": "Hide and Seek",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Hopscotch",
-      "hint": "Sidewalk",
-      "decoy": "Jump Rope",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Jump Rope",
-      "hint": "Rhymes",
-      "decoy": "Hopscotch",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Musical Chairs",
-      "hint": "Scramble",
-      "decoy": "Hot Potato",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Hot Potato",
-      "hint": "Passing",
-      "decoy": "Musical Chairs",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Simon Says",
-      "hint": "Instructions",
-      "decoy": "Follow the Leader",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Rock Paper Scissors",
-      "hint": "Tie Breaker",
-      "decoy": "Thumb War",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Tug of War",
-      "hint": "Teamwork",
-      "decoy": "Sack Race",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Dodgeball",
-      "hint": "Gym Class",
-      "decoy": "Capture the Flag",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Snowball Fight",
-      "hint": "Mittens",
-      "decoy": "Dodgeball",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Charades",
-      "hint": "Gestures",
-      "decoy": "Pictionary",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Pictionary",
-      "hint": "Whiteboard",
-      "decoy": "Charades",
-      "difficulty": "easy"
-    },
-    {
-      "word": "I Spy",
-      "hint": "Road Trip",
-      "decoy": "Twenty Questions",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Truth or Dare",
-      "hint": "Sleepover",
-      "decoy": "Would You Rather",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Karaoke",
-      "hint": "Off Key",
-      "decoy": "Just Dance",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Laser Tag",
-      "hint": "Glowing Vests",
-      "decoy": "Paintball",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Paintball",
-      "hint": "Bruises",
-      "decoy": "Laser Tag",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Bingo",
-      "hint": "Community Hall",
-      "decoy": "Yahtzee",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Monopoly",
-      "hint": "Bankruptcy",
-      "decoy": "Game of Life",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Scrabble",
-      "hint": "Tiles",
-      "decoy": "Boggle",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Chess",
-      "hint": "Strategy",
-      "decoy": "Checkers",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Checkers",
-      "hint": "Diagonal",
-      "decoy": "Chess",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Snakes and Ladders",
-      "hint": "Luck",
-      "decoy": "Ludo",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Guess Who",
-      "hint": "Mustache",
-      "decoy": "Twenty Questions",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Connect Four",
-      "hint": "Gravity",
-      "decoy": "Tic-Tac-Toe",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Tic-Tac-Toe",
-      "hint": "Grid",
-      "decoy": "Connect Four",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Battleship",
-      "hint": "Coordinates",
-      "decoy": "Minesweeper",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Jenga",
-      "hint": "Wobbly",
-      "decoy": "Dominoes",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Dominoes",
-      "hint": "Dots",
-      "decoy": "Mahjong",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Uno",
-      "hint": "Shouting",
-      "decoy": "Crazy Eights",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Poker",
-      "hint": "Bluffing",
-      "decoy": "Blackjack",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Solitaire",
-      "hint": "Rainy Day",
-      "decoy": "Minesweeper",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Go Fish",
-      "hint": "Pairs",
-      "decoy": "Snap",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Hangman",
-      "hint": "Stick Figure",
-      "decoy": "Wordle",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Crossword",
-      "hint": "Newspaper",
-      "decoy": "Sudoku",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Sudoku",
-      "hint": "Pencil",
-      "decoy": "Crossword",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Jigsaw Puzzle",
-      "hint": "Missing Piece",
-      "decoy": "Rubik's Cube",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Rubik's Cube",
-      "hint": "Twisting",
-      "decoy": "Jigsaw Puzzle",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Twister",
-      "hint": "Spinner",
-      "decoy": "Limbo",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Tetris",
-      "hint": "Stacking",
-      "decoy": "Candy Crush",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Pac-Man",
-      "hint": "Maze",
-      "decoy": "Space Invaders",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Super Mario",
-      "hint": "Princess",
-      "decoy": "Sonic the Hedgehog",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Sonic the Hedgehog",
-      "hint": "Speed",
-      "decoy": "Super Mario",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Mario Kart",
-      "hint": "Shortcuts",
-      "decoy": "Go-Karting",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Minecraft",
-      "hint": "Pickaxe",
-      "decoy": "Roblox",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Fortnite",
-      "hint": "Dance Moves",
-      "decoy": "Roblox",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Angry Birds",
-      "hint": "Physics",
-      "decoy": "Candy Crush",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Candy Crush",
-      "hint": "Matching",
-      "decoy": "Tetris",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Among Us",
-      "hint": "Spaceship",
-      "decoy": "Cluedo",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Dice",
-      "hint": "Snake Eyes",
-      "decoy": "Playing Cards",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Playing Cards",
-      "hint": "Shuffle",
-      "decoy": "Dice",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Trophy",
-      "hint": "Display Case",
-      "decoy": "Medal",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Medal",
-      "hint": "Podium",
-      "decoy": "Trophy",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Tennis Racket",
-      "hint": "Grip Tape",
-      "decoy": "Ping Pong Paddle",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Baseball Bat",
-      "hint": "Swing",
-      "decoy": "Golf Club",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Dumbbell",
-      "hint": "Reps",
-      "decoy": "Kettlebell",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Hula Hoop",
-      "hint": "Hips",
-      "decoy": "Jump Rope",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Frisbee",
-      "hint": "Park",
-      "decoy": "Boomerang",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Triathlon",
-      "hint": "Wetsuit",
-      "decoy": "Marathon",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Sprinting",
-      "hint": "Starting Blocks",
-      "decoy": "Hurdles",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Hurdles",
-      "hint": "Lanes",
-      "decoy": "Sprinting",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Relay Race",
-      "hint": "Handoff",
-      "decoy": "Sprinting",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Long Jump",
-      "hint": "Sandpit",
-      "decoy": "Pole Vault",
-      "difficulty": "medium"
-    },
-    {
-      "word": "High Jump",
-      "hint": "Backwards",
-      "decoy": "Pole Vault",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Pole Vault",
-      "hint": "Crossbar",
-      "decoy": "High Jump",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Javelin",
-      "hint": "Run-Up",
-      "decoy": "Discus",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Discus",
-      "hint": "Spin",
-      "decoy": "Shot Put",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Shot Put",
-      "hint": "Heavy",
-      "decoy": "Discus",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Mountain Biking",
-      "hint": "Trails",
-      "decoy": "BMX",
-      "difficulty": "medium"
-    },
-    {
-      "word": "BMX",
-      "hint": "Ramps",
-      "decoy": "Skateboarding",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Motocross",
-      "hint": "Mud",
-      "decoy": "BMX",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Go-Karting",
-      "hint": "Birthday Party",
-      "decoy": "Formula One",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Windsurfing",
-      "hint": "Breeze",
-      "decoy": "Surfing",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Sailing",
-      "hint": "Life Jacket",
-      "decoy": "Rowing",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Rowing",
-      "hint": "Rhythm",
-      "decoy": "Kayaking",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Kayaking",
-      "hint": "River",
-      "decoy": "Rowing",
-      "difficulty": "medium"
-    },
-    {
-      "word": "White Water Rafting",
-      "hint": "Helmets",
-      "decoy": "Kayaking",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Water Polo",
-      "hint": "Swim Cap",
-      "decoy": "Handball",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Water Skiing",
-      "hint": "Speedboat",
-      "decoy": "Surfing",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Scuba Diving",
-      "hint": "Oxygen Tank",
-      "decoy": "Snorkeling",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Snorkeling",
-      "hint": "Reef",
-      "decoy": "Scuba Diving",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Synchronized Swimming",
-      "hint": "Nose Clips",
-      "decoy": "Diving",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Handball",
-      "hint": "Indoor Court",
-      "decoy": "Basketball",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Field Hockey",
-      "hint": "Shin Guards",
-      "decoy": "Lacrosse",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Curling",
-      "hint": "Sweeping",
-      "decoy": "Bowling",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Ski Jumping",
-      "hint": "Takeoff",
-      "decoy": "Snowboarding",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Bobsled",
-      "hint": "Push Start",
-      "decoy": "Luge",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Roller Skating",
-      "hint": "Knee Pads",
-      "decoy": "Skateboarding",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Fencing",
-      "hint": "Mask",
-      "decoy": "Boxing",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Judo",
-      "hint": "Black Belt",
-      "decoy": "Karate",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Taekwondo",
-      "hint": "High Kicks",
-      "decoy": "Karate",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Kung Fu",
-      "hint": "Temple",
-      "decoy": "Karate",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Sumo",
-      "hint": "Heavyweight",
-      "decoy": "Wrestling",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Kickboxing",
-      "hint": "Shin Pads",
-      "decoy": "Boxing",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Mixed Martial Arts",
-      "hint": "Cage",
-      "decoy": "Kickboxing",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Breakdancing",
-      "hint": "Cardboard",
-      "decoy": "Gymnastics",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Cheerleading",
-      "hint": "Pyramid",
-      "decoy": "Gymnastics",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Trampolining",
-      "hint": "Backyard",
-      "decoy": "Gymnastics",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Rock Climbing",
-      "hint": "Harness",
-      "decoy": "Mountaineering",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Mountaineering",
-      "hint": "Base Camp",
-      "decoy": "Rock Climbing",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Parkour",
-      "hint": "Rooftops",
-      "decoy": "Skateboarding",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Paragliding",
-      "hint": "Cliff Launch",
-      "decoy": "Skydiving",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Bungee Jumping",
-      "hint": "Bridge",
-      "decoy": "Skydiving",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Pilates",
-      "hint": "Core Strength",
-      "decoy": "Yoga",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Aerobics",
-      "hint": "Leg Warmers",
-      "decoy": "Pilates",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Weightlifting",
-      "hint": "Protein Shake",
-      "decoy": "Bodybuilding",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Bodybuilding",
-      "hint": "Spray Tan",
-      "decoy": "Weightlifting",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Billiards",
-      "hint": "Green Felt",
-      "decoy": "Snooker",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Snooker",
-      "hint": "Bow Tie",
-      "decoy": "Billiards",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Foosball",
-      "hint": "Break Room",
-      "decoy": "Air Hockey",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Polo",
-      "hint": "Ponies",
-      "decoy": "Horse Racing",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Show Jumping",
-      "hint": "Fences",
-      "decoy": "Horse Racing",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Rodeo",
-      "hint": "Eight Seconds",
-      "decoy": "Horse Racing",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Softball",
-      "hint": "Underhand",
-      "decoy": "Baseball",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Squash",
-      "hint": "Glass Wall",
-      "decoy": "Tennis",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Pickleball",
-      "hint": "Paddles",
-      "decoy": "Ping Pong",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Croquet",
-      "hint": "Garden Party",
-      "decoy": "Mini Golf",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Limbo",
-      "hint": "Beach Party",
-      "decoy": "Twister",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Duck Duck Goose",
-      "hint": "Circle",
-      "decoy": "Tag",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Marco Polo",
-      "hint": "Eyes Closed",
-      "decoy": "Hide and Seek",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Capture the Flag",
-      "hint": "Territory",
-      "decoy": "Dodgeball",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Leapfrog",
-      "hint": "Crouching",
-      "decoy": "Hopscotch",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Sack Race",
-      "hint": "Field Day",
-      "decoy": "Hopscotch",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Three-Legged Race",
-      "hint": "Partner",
-      "decoy": "Tug of War",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Freeze Dance",
-      "hint": "Statue",
-      "decoy": "Musical Chairs",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Pass the Parcel",
-      "hint": "Wrapping Paper",
-      "decoy": "Hot Potato",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Pinata",
-      "hint": "Blindfold",
-      "decoy": "Pin the Tail",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Pin the Tail",
-      "hint": "Dizzy",
-      "decoy": "Pinata",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Bobbing for Apples",
-      "hint": "Halloween",
-      "decoy": "Pinata",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Thumb War",
-      "hint": "Pinning",
-      "decoy": "Arm Wrestling",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Arm Wrestling",
-      "hint": "Elbows",
-      "decoy": "Thumb War",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Marbles",
-      "hint": "Glass",
-      "decoy": "Hopscotch",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Twenty Questions",
-      "hint": "Guessing",
-      "decoy": "I Spy",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Would You Rather",
-      "hint": "Tough Choices",
-      "decoy": "Truth or Dare",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Scavenger Hunt",
-      "hint": "Checklist",
-      "decoy": "Escape Room",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Trivia Night",
-      "hint": "Team Names",
-      "decoy": "Trivial Pursuit",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Trivial Pursuit",
-      "hint": "Wedges",
-      "decoy": "Trivia Night",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Spelling Bee",
-      "hint": "Stage Fright",
-      "decoy": "Trivia Night",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Word Search",
-      "hint": "Highlighter",
-      "decoy": "Crossword",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Wordle",
-      "hint": "Daily Puzzle",
-      "decoy": "Hangman",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Boggle",
-      "hint": "Sand Timer",
-      "decoy": "Scrabble",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Backgammon",
-      "hint": "Dice Cup",
-      "decoy": "Checkers",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Ludo",
-      "hint": "Four Players",
-      "decoy": "Snakes and Ladders",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Cluedo",
-      "hint": "Mansion",
-      "decoy": "Guess Who",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Game of Life",
-      "hint": "Retirement",
-      "decoy": "Monopoly",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Risk",
-      "hint": "World Map",
-      "decoy": "Catan",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Catan",
-      "hint": "Hexagons",
-      "decoy": "Risk",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Operation",
-      "hint": "Buzzer",
-      "decoy": "Jenga",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Mahjong",
-      "hint": "Clacking",
-      "decoy": "Dominoes",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Taboo",
-      "hint": "Describing",
-      "decoy": "Charades",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Yahtzee",
-      "hint": "Score Sheet",
-      "decoy": "Bingo",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Crazy Eights",
-      "hint": "Suits",
-      "decoy": "Uno",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Blackjack",
-      "hint": "Dealer",
-      "decoy": "Poker",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Snap",
-      "hint": "Reflexes",
-      "decoy": "Go Fish",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Rummy",
-      "hint": "Matching Sets",
-      "decoy": "Go Fish",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Space Invaders",
-      "hint": "Retro",
-      "decoy": "Pac-Man",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Donkey Kong",
-      "hint": "Barrels",
-      "decoy": "Pac-Man",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Street Fighter",
-      "hint": "Combos",
-      "decoy": "Tekken",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Roblox",
-      "hint": "Avatars",
-      "decoy": "Minecraft",
-      "difficulty": "medium"
-    },
-    {
-      "word": "The Sims",
-      "hint": "Dollhouse",
-      "decoy": "Animal Crossing",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Animal Crossing",
-      "hint": "Island",
-      "decoy": "The Sims",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Pokemon Go",
-      "hint": "Walking",
-      "decoy": "Geocaching",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Fruit Ninja",
-      "hint": "Swiping",
-      "decoy": "Angry Birds",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Just Dance",
-      "hint": "Living Room",
-      "decoy": "Guitar Hero",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Guitar Hero",
-      "hint": "Rock Songs",
-      "decoy": "Just Dance",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Minesweeper",
-      "hint": "Flags",
-      "decoy": "Solitaire",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Pinball",
-      "hint": "Tilt",
-      "decoy": "Air Hockey",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Claw Machine",
-      "hint": "Stuffed Toys",
-      "decoy": "Pinball",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Skee-Ball",
-      "hint": "Prize Tickets",
-      "decoy": "Bowling",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Whack-a-Mole",
-      "hint": "Popping Up",
-      "decoy": "Skee-Ball",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Boomerang",
-      "hint": "Outback",
-      "decoy": "Frisbee",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Kettlebell",
-      "hint": "Handle",
-      "decoy": "Dumbbell",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Treadmill",
-      "hint": "Cardio",
-      "decoy": "Exercise Bike",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Boxing Gloves",
-      "hint": "Padding",
-      "decoy": "Punching Bag",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Punching Bag",
-      "hint": "Stress Relief",
-      "decoy": "Boxing Gloves",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Hockey Stick",
-      "hint": "Curved",
-      "decoy": "Golf Club",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Chess Clock",
-      "hint": "Tournament",
-      "decoy": "Stopwatch",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Stopwatch",
-      "hint": "Lap Times",
-      "decoy": "Chess Clock",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Whistle",
-      "hint": "Lanyard",
-      "decoy": "Stopwatch",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Shuttlecock",
-      "hint": "Cork",
-      "decoy": "Ping Pong Ball",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Hammer Throw",
-      "hint": "Safety Cage",
-      "decoy": "Shot Put",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Decathlon",
-      "hint": "Two Days",
-      "decoy": "Triathlon",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Steeplechase",
-      "hint": "Water Jump",
-      "decoy": "Hurdles",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Race Walking",
-      "hint": "Hip Wiggle",
-      "decoy": "Marathon",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Biathlon",
-      "hint": "Target Practice",
-      "decoy": "Triathlon",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Luge",
-      "hint": "Feet First",
-      "decoy": "Bobsled",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Lacrosse",
-      "hint": "Helmet",
-      "decoy": "Field Hockey",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Netball",
-      "hint": "Bibs",
-      "decoy": "Basketball",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Futsal",
-      "hint": "Small Pitch",
-      "decoy": "Soccer",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Jiu-Jitsu",
-      "hint": "Ground Fighting",
-      "decoy": "Judo",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Capoeira",
-      "hint": "Music",
-      "decoy": "Breakdancing",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Jousting",
-      "hint": "Knights",
-      "decoy": "Fencing",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Disc Golf",
-      "hint": "Park Course",
-      "decoy": "Frisbee",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Rummikub",
-      "hint": "Number Tiles",
-      "decoy": "Mahjong",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Mancala",
-      "hint": "Pebbles",
-      "decoy": "Backgammon",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Scattergories",
-      "hint": "Alphabet",
-      "decoy": "Boggle",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Hearts",
-      "hint": "Tricks",
-      "decoy": "Rummy",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Cribbage",
-      "hint": "Pegs",
-      "decoy": "Rummy",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Codenames",
-      "hint": "Word Grid",
-      "decoy": "Taboo",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Ticket to Ride",
-      "hint": "Railways",
-      "decoy": "Catan",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Mastermind",
-      "hint": "Code Breaking",
-      "decoy": "Battleship",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Dots and Boxes",
-      "hint": "Graph Paper",
-      "decoy": "Tic-Tac-Toe",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Cat's Cradle",
-      "hint": "String Loop",
-      "decoy": "Thumb War",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Geocaching",
-      "hint": "Hidden Box",
-      "decoy": "Scavenger Hunt",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Frogger",
-      "hint": "Busy Road",
-      "decoy": "Pac-Man",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Rocket League",
-      "hint": "Flying Cars",
-      "decoy": "Mario Kart",
-      "difficulty": "hard"
-    }
+    {"word":"Soccer","hint":"Halftime","decoy":"Rugby","difficulty":"easy"},
+    {"word":"Basketball","hint":"Sneakers","decoy":"Volleyball","difficulty":"easy"},
+    {"word":"Tennis","hint":"Serve","decoy":"Badminton","difficulty":"easy"},
+    {"word":"Badminton","hint":"Feathers","decoy":"Tennis","difficulty":"easy"},
+    {"word":"Volleyball","hint":"Beach","decoy":"Basketball","difficulty":"easy"},
+    {"word":"Baseball","hint":"Peanuts","decoy":"Cricket","difficulty":"easy","decoyDefinition":"Bat-and-ball team sport; hit the ball and run between two wickets"},
+    {"word":"Cricket","hint":"Tea Break","decoy":"Baseball","difficulty":"easy","definition":"Bat-and-ball team sport; hit the ball and run between two wickets"},
+    {"word":"Golf","hint":"Country Club","decoy":"Croquet","difficulty":"easy","decoyDefinition":"Lawn game hitting wooden balls through small hoops with mallets"},
+    {"word":"Swimming","hint":"Goggles","decoy":"Diving","difficulty":"easy","decoyDefinition":"Jumping headfirst into water from a high board, doing flips"},
+    {"word":"Diving","hint":"Splash","decoy":"Swimming","difficulty":"easy","definition":"Jumping headfirst into water from a high board, doing flips"},
+    {"word":"Marathon","hint":"Blisters","decoy":"Triathlon","difficulty":"easy"},
+    {"word":"Cycling","hint":"Spandex","decoy":"Mountain Biking","difficulty":"easy"},
+    {"word":"Surfing","hint":"Summer","decoy":"Windsurfing","difficulty":"easy"},
+    {"word":"Skiing","hint":"Chairlift","decoy":"Snowboarding","difficulty":"easy"},
+    {"word":"Snowboarding","hint":"Powder","decoy":"Skiing","difficulty":"easy"},
+    {"word":"Skateboarding","hint":"Scraped Knees","decoy":"Snowboarding","difficulty":"easy"},
+    {"word":"Archery","hint":"Bullseye","decoy":"Darts","difficulty":"easy","definition":"Shooting arrows with a bow at a round target","decoyDefinition":"Throwing small pointed darts at a round board on a wall"},
+    {"word":"Darts","hint":"Pub","decoy":"Archery","difficulty":"easy","definition":"Throwing small pointed darts at a round board on a wall","decoyDefinition":"Shooting arrows with a bow at a round target"},
+    {"word":"Boxing","hint":"Corner","decoy":"Wrestling","difficulty":"easy","decoyDefinition":"Two people grapple and try to pin each other to the ground"},
+    {"word":"Wrestling","hint":"Mat","decoy":"Judo","difficulty":"easy","definition":"Two people grapple and try to pin each other to the ground"},
+    {"word":"Karate","hint":"Dojo","decoy":"Taekwondo","difficulty":"easy"},
+    {"word":"Bowling","hint":"Rental Shoes","decoy":"Curling","difficulty":"easy","decoyDefinition":"Ice sport sliding heavy stones toward a target"},
+    {"word":"Mini Golf","hint":"Windmill","decoy":"Bowling","difficulty":"easy"},
+    {"word":"Rugby","hint":"Tackles","decoy":"American Football","difficulty":"easy"},
+    {"word":"American Football","hint":"Shoulder Pads","decoy":"Rugby","difficulty":"easy"},
+    {"word":"Ice Hockey","hint":"Penalty Box","decoy":"Lacrosse","difficulty":"easy","decoyDefinition":"Team sport using sticks with small nets to catch and throw a ball"},
+    {"word":"Formula One","hint":"Pit Stop","decoy":"Go-Karting","difficulty":"easy","decoyDefinition":"Racing small, low, open cars around a short track for fun"},
+    {"word":"Ping Pong","hint":"Basement","decoy":"Air Hockey","difficulty":"easy","decoyDefinition":"Table game: hit a puck that floats on air into the other's goal"},
+    {"word":"Air Hockey","hint":"Arcade","decoy":"Foosball","difficulty":"easy","definition":"Table game: hit a puck that floats on air into the other's goal","decoyDefinition":"Table soccer: turn rods to spin little players and kick the ball"},
+    {"word":"Figure Skating","hint":"Sequins","decoy":"Gymnastics","difficulty":"easy","definition":"Graceful ice sport with jumps, spins and dance moves on blades"},
+    {"word":"Gymnastics","hint":"Chalk","decoy":"Figure Skating","difficulty":"easy","decoyDefinition":"Graceful ice sport with jumps, spins and dance moves on blades"},
+    {"word":"Yoga","hint":"Barefoot","decoy":"Pilates","difficulty":"easy"},
+    {"word":"Hiking","hint":"Trail Mix","decoy":"Mountaineering","difficulty":"easy","decoyDefinition":"Climbing very high mountains with ropes and ice axes"},
+    {"word":"Ice Skating","hint":"Wobbly Ankles","decoy":"Skiing","difficulty":"easy"},
+    {"word":"Sledding","hint":"Snow Day","decoy":"Skiing","difficulty":"easy","definition":"Riding a sled down a snowy hill"},
+    {"word":"Skydiving","hint":"Jumpsuit","decoy":"Bungee Jumping","difficulty":"easy","definition":"Jumping from a plane and falling before opening a parachute"},
+    {"word":"Horse Racing","hint":"Big Hats","decoy":"Show Jumping","difficulty":"easy","decoyDefinition":"Riding sport: jumping over fences and poles in an arena"},
+    {"word":"Hide and Seek","hint":"Counting","decoy":"Tag","difficulty":"easy","decoyDefinition":"Playground game where one player chases and touches the others"},
+    {"word":"Tag","hint":"Recess","decoy":"Hide and Seek","difficulty":"easy","definition":"Playground game where one player chases and touches the others"},
+    {"word":"Hopscotch","hint":"Sidewalk","decoy":"Jump Rope","difficulty":"easy","definition":"Kids hop along numbered squares drawn on the ground","decoyDefinition":"Jumping over a swinging rope each time it reaches your feet"},
+    {"word":"Jump Rope","hint":"Rhymes","decoy":"Hopscotch","difficulty":"easy","definition":"Jumping over a swinging rope each time it reaches your feet","decoyDefinition":"Kids hop along numbered squares drawn on the ground"},
+    {"word":"Musical Chairs","hint":"Scramble","decoy":"Hot Potato","difficulty":"easy","definition":"Kids walk around chairs while music plays; grab one when it stops","decoyDefinition":"Quickly passing a ball around; whoever holds it at the end loses"},
+    {"word":"Hot Potato","hint":"Passing","decoy":"Musical Chairs","difficulty":"easy","definition":"Quickly passing a ball around; whoever holds it at the end loses","decoyDefinition":"Kids walk around chairs while music plays; grab one when it stops"},
+    {"word":"Simon Says","hint":"Instructions","decoy":"Follow the Leader","difficulty":"easy","definition":"Copy the leader's actions only when they start with Simon says","decoyDefinition":"Kids line up and copy whatever the one in front does"},
+    {"word":"Rock Paper Scissors","hint":"Tie Breaker","decoy":"Thumb War","difficulty":"easy","decoyDefinition":"Two players lock hands and try to pin down the other's thumb"},
+    {"word":"Tug of War","hint":"Teamwork","decoy":"Sack Race","difficulty":"easy","definition":"Two teams pull opposite ends of a rope to drag the other over","decoyDefinition":"Kids hop to the finish line with both legs inside a big bag"},
+    {"word":"Dodgeball","hint":"Gym Class","decoy":"Capture the Flag","difficulty":"easy","definition":"Teams throw balls at each other; if you're hit, you're out","decoyDefinition":"Two teams try to steal the other team's flag and bring it home"},
+    {"word":"Snowball Fight","hint":"Mittens","decoy":"Dodgeball","difficulty":"easy","decoyDefinition":"Teams throw balls at each other; if you're hit, you're out"},
+    {"word":"Charades","hint":"Gestures","decoy":"Pictionary","difficulty":"easy","definition":"Acting out a word or title without speaking so others can guess","decoyDefinition":"Drawing pictures so your team can guess the secret word"},
+    {"word":"Pictionary","hint":"Whiteboard","decoy":"Charades","difficulty":"easy","definition":"Drawing pictures so your team can guess the secret word","decoyDefinition":"Acting out a word or title without speaking so others can guess"},
+    {"word":"I Spy","hint":"Road Trip","decoy":"Twenty Questions","difficulty":"easy","definition":"Guessing something nearby from the first letter of its name","decoyDefinition":"Find a secret thing by asking up to 20 yes-or-no questions"},
+    {"word":"Truth or Dare","hint":"Sleepover","decoy":"Would You Rather","difficulty":"easy","decoyDefinition":"Choosing between two options that are both odd or hard"},
+    {"word":"Karaoke","hint":"Off Key","decoy":"Just Dance","difficulty":"easy","decoyDefinition":"Video game where you copy on-screen dance moves to songs"},
+    {"word":"Laser Tag","hint":"Glowing Vests","decoy":"Paintball","difficulty":"easy","definition":"Team shooting game with laser guns and vests that sense hits"},
+    {"word":"Paintball","hint":"Bruises","decoy":"Laser Tag","difficulty":"easy","decoyDefinition":"Team shooting game with laser guns and vests that sense hits"},
+    {"word":"Bingo","hint":"Community Hall","decoy":"Yahtzee","difficulty":"easy","decoyDefinition":"Rolling five dice to make scoring combinations"},
+    {"word":"Monopoly","hint":"Bankruptcy","decoy":"Game of Life","difficulty":"easy","decoyDefinition":"Board game: spin to move a toy car through jobs, family and old age"},
+    {"word":"Scrabble","hint":"Tiles","decoy":"Boggle","difficulty":"easy","decoyDefinition":"Find words in a grid of shaken letter dice before time runs out"},
+    {"word":"Chess","hint":"Strategy","decoy":"Checkers","difficulty":"easy","decoyDefinition":"Board game moving round discs diagonally and jumping to capture"},
+    {"word":"Checkers","hint":"Diagonal","decoy":"Chess","difficulty":"easy","definition":"Board game moving round discs diagonally and jumping to capture"},
+    {"word":"Snakes and Ladders","hint":"Luck","decoy":"Ludo","difficulty":"easy","definition":"Dice board game: climb up ladders and slide down snakes","decoyDefinition":"Dice race moving four tokens around the board to your home"},
+    {"word":"Guess Who","hint":"Mustache","decoy":"Twenty Questions","difficulty":"easy","definition":"Ask yes-or-no questions to find your opponent's secret character","decoyDefinition":"Find a secret thing by asking up to 20 yes-or-no questions"},
+    {"word":"Connect Four","hint":"Gravity","decoy":"Tic-Tac-Toe","difficulty":"easy","definition":"Drop colored discs into a standing grid to get four in a row","decoyDefinition":"Two players mark X and O on a 3x3 grid to get three in a row"},
+    {"word":"Tic-Tac-Toe","hint":"Grid","decoy":"Connect Four","difficulty":"easy","definition":"Two players mark X and O on a 3x3 grid to get three in a row","decoyDefinition":"Drop colored discs into a standing grid to get four in a row"},
+    {"word":"Battleship","hint":"Coordinates","decoy":"Minesweeper","difficulty":"easy","definition":"Guess grid spots to find and sink the other player's hidden ships","decoyDefinition":"Computer puzzle: clear a grid without clicking on hidden bombs"},
+    {"word":"Jenga","hint":"Wobbly","decoy":"Dominoes","difficulty":"easy","definition":"Pull wooden blocks from a tower without making it fall"},
+    {"word":"Dominoes","hint":"Dots","decoy":"Mahjong","difficulty":"easy","decoyDefinition":"Chinese game for four players making sets of picture tiles"},
+    {"word":"Uno","hint":"Shouting","decoy":"Crazy Eights","difficulty":"easy","decoyDefinition":"Card game: match the top card's suit or number; 8s are wild"},
+    {"word":"Poker","hint":"Bluffing","decoy":"Blackjack","difficulty":"easy"},
+    {"word":"Solitaire","hint":"Rainy Day","decoy":"Minesweeper","difficulty":"easy","definition":"Card game played alone, sorting a deck into ordered piles","decoyDefinition":"Computer puzzle: clear a grid without clicking on hidden bombs"},
+    {"word":"Go Fish","hint":"Pairs","decoy":"Snap","difficulty":"easy","definition":"Kids' card game asking others for cards to make pairs","decoyDefinition":"Card game: shout fast when two matching cards are turned up"},
+    {"word":"Hangman","hint":"Stick Figure","decoy":"Wordle","difficulty":"easy","definition":"Guessing letters one by one before a stick figure is fully drawn","decoyDefinition":"Online puzzle: guess a five-letter word in six tries"},
+    {"word":"Crossword","hint":"Newspaper","decoy":"Sudoku","difficulty":"easy"},
+    {"word":"Sudoku","hint":"Pencil","decoy":"Crossword","difficulty":"easy"},
+    {"word":"Jigsaw Puzzle","hint":"Missing Piece","decoy":"Rubik's Cube","difficulty":"easy","definition":"Fitting many odd-shaped pieces together to make a picture"},
+    {"word":"Rubik's Cube","hint":"Twisting","decoy":"Jigsaw Puzzle","difficulty":"easy","decoyDefinition":"Fitting many odd-shaped pieces together to make a picture"},
+    {"word":"Twister","hint":"Spinner","decoy":"Limbo","difficulty":"easy","definition":"Party game: put hands and feet on colored spots as a spinner says","decoyDefinition":"Leaning back to pass under a bar that gets lower each round"},
+    {"word":"Tetris","hint":"Stacking","decoy":"Candy Crush","difficulty":"easy"},
+    {"word":"Pac-Man","hint":"Maze","decoy":"Space Invaders","difficulty":"easy","decoyDefinition":"Arcade game shooting rows of alien ships as they move down"},
+    {"word":"Super Mario","hint":"Princess","decoy":"Sonic the Hedgehog","difficulty":"easy","decoyDefinition":"Sega game with a fast blue hedgehog running through loops"},
+    {"word":"Sonic the Hedgehog","hint":"Speed","decoy":"Super Mario","difficulty":"easy","definition":"Sega game with a fast blue hedgehog running through loops"},
+    {"word":"Mario Kart","hint":"Shortcuts","decoy":"Go-Karting","difficulty":"easy","definition":"Nintendo racing video game with cartoon characters and items","decoyDefinition":"Racing small, low, open cars around a short track for fun"},
+    {"word":"Minecraft","hint":"Pickaxe","decoy":"Roblox","difficulty":"easy","decoyDefinition":"Online platform where players make and play each other's games"},
+    {"word":"Fortnite","hint":"Dance Moves","decoy":"Roblox","difficulty":"easy","decoyDefinition":"Online platform where players make and play each other's games"},
+    {"word":"Angry Birds","hint":"Physics","decoy":"Candy Crush","difficulty":"easy"},
+    {"word":"Candy Crush","hint":"Matching","decoy":"Tetris","difficulty":"easy"},
+    {"word":"Among Us","hint":"Spaceship","decoy":"Cluedo","difficulty":"easy","definition":"Online game: crewmates on a ship vote out the hidden traitors","decoyDefinition":"Murder mystery board game: find who did it, where and with what"},
+    {"word":"Dice","hint":"Snake Eyes","decoy":"Playing Cards","difficulty":"easy"},
+    {"word":"Playing Cards","hint":"Shuffle","decoy":"Dice","difficulty":"easy"},
+    {"word":"Trophy","hint":"Display Case","decoy":"Medal","difficulty":"easy"},
+    {"word":"Medal","hint":"Podium","decoy":"Trophy","difficulty":"easy"},
+    {"word":"Tennis Racket","hint":"Grip Tape","decoy":"Ping Pong Paddle","difficulty":"easy","decoyDefinition":"Small round bat with rubber sides for hitting a light ball"},
+    {"word":"Baseball Bat","hint":"Swing","decoy":"Golf Club","difficulty":"easy","decoyDefinition":"Long metal club used to hit a golf ball"},
+    {"word":"Dumbbell","hint":"Reps","decoy":"Kettlebell","difficulty":"easy","definition":"Short bar with a weight on each end, lifted in one hand","decoyDefinition":"Round iron weight with a handle on top, for swings and lifts"},
+    {"word":"Hula Hoop","hint":"Hips","decoy":"Jump Rope","difficulty":"easy","decoyDefinition":"Jumping over a swinging rope each time it reaches your feet"},
+    {"word":"Frisbee","hint":"Park","decoy":"Boomerang","difficulty":"easy"},
+    {"word":"Triathlon","hint":"Wetsuit","decoy":"Marathon","difficulty":"medium"},
+    {"word":"Sprinting","hint":"Starting Blocks","decoy":"Hurdles","difficulty":"medium","definition":"Running as fast as possible over a short distance","decoyDefinition":"Running race jumping over a row of barriers in each lane"},
+    {"word":"Hurdles","hint":"Lanes","decoy":"Sprinting","difficulty":"medium","definition":"Running race jumping over a row of barriers in each lane","decoyDefinition":"Running as fast as possible over a short distance"},
+    {"word":"Relay Race","hint":"Handoff","decoy":"Sprinting","difficulty":"medium","definition":"Team running event; each runner passes a baton to the next","decoyDefinition":"Running as fast as possible over a short distance"},
+    {"word":"Long Jump","hint":"Sandpit","decoy":"Pole Vault","difficulty":"medium","decoyDefinition":"Using a bendy pole to lift yourself over a very tall bar"},
+    {"word":"High Jump","hint":"Backwards","decoy":"Pole Vault","difficulty":"medium","decoyDefinition":"Using a bendy pole to lift yourself over a very tall bar"},
+    {"word":"Pole Vault","hint":"Crossbar","decoy":"High Jump","difficulty":"medium","definition":"Using a long bendy pole to jump over a very high bar"},
+    {"word":"Javelin","hint":"Run-Up","decoy":"Discus","difficulty":"medium","definition":"Throwing a long spear as far as possible","decoyDefinition":"Spinning and throwing a heavy flat disc as far as possible"},
+    {"word":"Discus","hint":"Spin","decoy":"Shot Put","difficulty":"hard","definition":"Spinning and throwing a heavy flat disc as far as possible","decoyDefinition":"Pushing a heavy metal ball from the shoulder as far as possible"},
+    {"word":"Shot Put","hint":"Heavy","decoy":"Discus","difficulty":"medium","definition":"Pushing a heavy metal ball from the shoulder as far as possible","decoyDefinition":"Spinning and throwing a heavy flat disc as far as possible"},
+    {"word":"Mountain Biking","hint":"Trails","decoy":"BMX","difficulty":"medium","decoyDefinition":"Riding small, tough bicycles for stunts, jumps and dirt racing"},
+    {"word":"BMX","hint":"Ramps","decoy":"Skateboarding","difficulty":"medium","definition":"Riding small, tough bicycles for stunts, jumps and dirt racing"},
+    {"word":"Motocross","hint":"Mud","decoy":"BMX","difficulty":"medium","definition":"Dirt bike racing over muddy tracks with big jumps","decoyDefinition":"Riding small, tough bicycles for stunts, jumps and dirt racing"},
+    {"word":"Go-Karting","hint":"Birthday Party","decoy":"Formula One","difficulty":"medium","definition":"Racing small, low, open cars around a short track for fun"},
+    {"word":"Windsurfing","hint":"Breeze","decoy":"Surfing","difficulty":"medium"},
+    {"word":"Sailing","hint":"Life Jacket","decoy":"Rowing","difficulty":"medium","decoyDefinition":"Moving a boat with oars, sitting backward, often in teams"},
+    {"word":"Rowing","hint":"Rhythm","decoy":"Kayaking","difficulty":"medium","definition":"Moving a boat with oars, sitting backward, often in teams"},
+    {"word":"Kayaking","hint":"River","decoy":"Rowing","difficulty":"medium","decoyDefinition":"Moving a boat with oars, sitting backward, often in teams"},
+    {"word":"White Water Rafting","hint":"Helmets","decoy":"Kayaking","difficulty":"medium","definition":"Paddling an inflatable boat as a team down fast, rough rivers"},
+    {"word":"Water Polo","hint":"Swim Cap","decoy":"Handball","difficulty":"hard","definition":"Team ball sport in a pool; swimmers throw into a goal"},
+    {"word":"Water Skiing","hint":"Speedboat","decoy":"Surfing","difficulty":"medium"},
+    {"word":"Scuba Diving","hint":"Oxygen Tank","decoy":"Snorkeling","difficulty":"medium","decoyDefinition":"Swimming at the surface with a mask and breathing tube"},
+    {"word":"Snorkeling","hint":"Reef","decoy":"Scuba Diving","difficulty":"medium","definition":"Swimming at the surface with a mask and breathing tube"},
+    {"word":"Synchronized Swimming","hint":"Nose Clips","decoy":"Diving","difficulty":"hard","definition":"Team doing dance moves in a pool in perfect time to music","decoyDefinition":"Jumping headfirst into water from a high board, doing flips"},
+    {"word":"Handball","hint":"Indoor Court","decoy":"Basketball","difficulty":"hard"},
+    {"word":"Field Hockey","hint":"Shin Guards","decoy":"Lacrosse","difficulty":"medium","definition":"Team sport on grass hitting a small ball with curved sticks","decoyDefinition":"Team sport using sticks with small nets to catch and throw a ball"},
+    {"word":"Curling","hint":"Sweeping","decoy":"Bowling","difficulty":"medium","definition":"Ice sport sliding heavy stones toward a target"},
+    {"word":"Ski Jumping","hint":"Takeoff","decoy":"Snowboarding","difficulty":"hard"},
+    {"word":"Bobsled","hint":"Push Start","decoy":"Luge","difficulty":"hard","definition":"Teams of two or four race a sled down a twisting ice track","decoyDefinition":"Lying on your back on a tiny sled, racing feet first down ice"},
+    {"word":"Roller Skating","hint":"Knee Pads","decoy":"Skateboarding","difficulty":"medium"},
+    {"word":"Fencing","hint":"Mask","decoy":"Boxing","difficulty":"medium","definition":"Sword fighting sport with masks and thin blades"},
+    {"word":"Judo","hint":"Black Belt","decoy":"Karate","difficulty":"medium"},
+    {"word":"Taekwondo","hint":"High Kicks","decoy":"Karate","difficulty":"medium"},
+    {"word":"Kung Fu","hint":"Temple","decoy":"Karate","difficulty":"medium"},
+    {"word":"Sumo","hint":"Heavyweight","decoy":"Wrestling","difficulty":"medium","decoyDefinition":"Two people grapple and try to pin each other to the ground"},
+    {"word":"Kickboxing","hint":"Shin Pads","decoy":"Boxing","difficulty":"medium"},
+    {"word":"Mixed Martial Arts","hint":"Cage","decoy":"Kickboxing","difficulty":"medium","definition":"Fight sport mixing punches, kicks, throws and ground wrestling"},
+    {"word":"Breakdancing","hint":"Cardboard","decoy":"Gymnastics","difficulty":"medium"},
+    {"word":"Cheerleading","hint":"Pyramid","decoy":"Gymnastics","difficulty":"medium","definition":"Cheering for a sports team with chants, dances and stunts"},
+    {"word":"Trampolining","hint":"Backyard","decoy":"Gymnastics","difficulty":"medium","definition":"Bouncing high on a stretchy sheet and doing flips"},
+    {"word":"Rock Climbing","hint":"Harness","decoy":"Mountaineering","difficulty":"medium","decoyDefinition":"Going up very high mountains with ropes and ice axes"},
+    {"word":"Mountaineering","hint":"Base Camp","decoy":"Rock Climbing","difficulty":"medium","definition":"Climbing very high mountains with ropes and ice axes"},
+    {"word":"Parkour","hint":"Rooftops","decoy":"Skateboarding","difficulty":"medium","definition":"Moving fast through a city by running, jumping and climbing walls"},
+    {"word":"Paragliding","hint":"Cliff Launch","decoy":"Skydiving","difficulty":"hard","definition":"Flying from a hill hanging under a large fabric wing","decoyDefinition":"Jumping from a plane and falling before opening a parachute"},
+    {"word":"Bungee Jumping","hint":"Bridge","decoy":"Skydiving","difficulty":"medium","decoyDefinition":"Leaping from a plane and falling before opening a parachute"},
+    {"word":"Pilates","hint":"Core Strength","decoy":"Yoga","difficulty":"medium"},
+    {"word":"Aerobics","hint":"Leg Warmers","decoy":"Pilates","difficulty":"hard"},
+    {"word":"Weightlifting","hint":"Protein Shake","decoy":"Bodybuilding","difficulty":"medium"},
+    {"word":"Bodybuilding","hint":"Spray Tan","decoy":"Weightlifting","difficulty":"medium"},
+    {"word":"Billiards","hint":"Green Felt","decoy":"Snooker","difficulty":"medium","definition":"Table game hitting balls into pockets with a long cue","decoyDefinition":"Cue sport on a big table with 15 red balls and six colored ones"},
+    {"word":"Snooker","hint":"Bow Tie","decoy":"Billiards","difficulty":"hard","definition":"Cue sport on a big table with 15 red balls and six colored ones","decoyDefinition":"Table game hitting balls into pockets with a long cue"},
+    {"word":"Foosball","hint":"Break Room","decoy":"Air Hockey","difficulty":"medium","definition":"Table soccer: turn rods to spin little players and kick the ball","decoyDefinition":"Table game: hit a puck that floats on air into the other's goal"},
+    {"word":"Polo","hint":"Ponies","decoy":"Horse Racing","difficulty":"hard","definition":"Team sport on horseback hitting a ball with long mallets"},
+    {"word":"Show Jumping","hint":"Fences","decoy":"Horse Racing","difficulty":"medium","definition":"Horse and rider jump over fences and poles in an arena"},
+    {"word":"Rodeo","hint":"Eight Seconds","decoy":"Horse Racing","difficulty":"hard","definition":"Cowboy show riding wild bulls and horses and roping calves"},
+    {"word":"Softball","hint":"Underhand","decoy":"Baseball","difficulty":"medium","definition":"Sport like baseball with a bigger ball thrown underhand"},
+    {"word":"Squash","hint":"Glass Wall","decoy":"Tennis","difficulty":"medium","definition":"Racket sport hitting a small rubber ball against indoor walls"},
+    {"word":"Pickleball","hint":"Paddles","decoy":"Ping Pong","difficulty":"hard","definition":"Paddle sport on a small court using a plastic ball full of holes"},
+    {"word":"Croquet","hint":"Garden Party","decoy":"Mini Golf","difficulty":"hard","definition":"Lawn game hitting wooden balls through small hoops with mallets"},
+    {"word":"Limbo","hint":"Beach Party","decoy":"Twister","difficulty":"medium","definition":"Leaning back to pass under a bar that gets lower each round","decoyDefinition":"Party game: put hands and feet on colored spots as a spinner says"},
+    {"word":"Duck Duck Goose","hint":"Circle","decoy":"Tag","difficulty":"medium","definition":"Kids sit in a circle; one taps heads, picks one, and gets chased","decoyDefinition":"Playground game where one player chases and touches the others"},
+    {"word":"Marco Polo","hint":"Eyes Closed","decoy":"Hide and Seek","difficulty":"medium","definition":"Pool chasing game: a seeker with eyes shut follows shouted replies"},
+    {"word":"Capture the Flag","hint":"Territory","decoy":"Dodgeball","difficulty":"medium","definition":"Two teams try to steal the other team's flag and bring it home","decoyDefinition":"Teams throw balls at each other; if you're hit, you're out"},
+    {"word":"Leapfrog","hint":"Crouching","decoy":"Hopscotch","difficulty":"medium","definition":"Kids take turns jumping over the bent backs of other players","decoyDefinition":"Kids hop along numbered squares drawn on the ground"},
+    {"word":"Sack Race","hint":"Field Day","decoy":"Hopscotch","difficulty":"medium","definition":"Kids hop to the finish line with both legs inside a big bag","decoyDefinition":"Kids hop along numbered squares drawn on the ground"},
+    {"word":"Three-Legged Race","hint":"Partner","decoy":"Tug of War","difficulty":"medium","definition":"Partners tie two legs together and run as a pair to finish first","decoyDefinition":"Two teams pull opposite ends of a rope to drag the other over"},
+    {"word":"Freeze Dance","hint":"Statue","decoy":"Musical Chairs","difficulty":"hard","definition":"Kids move to music and must stand still like statues when it stops","decoyDefinition":"Kids walk around chairs while music plays; grab one when it stops"},
+    {"word":"Pass the Parcel","hint":"Wrapping Paper","decoy":"Hot Potato","difficulty":"hard","definition":"Party game unwrapping a gift layer by layer when the music stops","decoyDefinition":"Quickly tossing a ball around; whoever holds it at the end loses"},
+    {"word":"Pinata","hint":"Blindfold","decoy":"Pin the Tail","difficulty":"medium","definition":"Blindfolded kids hit a hanging candy-filled figure with a stick","decoyDefinition":"Blindfolded, kids try to stick a paper tail on a donkey picture"},
+    {"word":"Pin the Tail","hint":"Dizzy","decoy":"Pinata","difficulty":"medium","definition":"Blindfolded, kids try to stick a paper tail on a donkey picture","decoyDefinition":"Blindfolded kids hit a hanging candy-filled figure with a stick"},
+    {"word":"Bobbing for Apples","hint":"Halloween","decoy":"Pinata","difficulty":"hard","definition":"Catching floating apples in a tub of water using only your teeth","decoyDefinition":"Blindfolded kids hit a hanging candy-filled figure with a stick"},
+    {"word":"Thumb War","hint":"Pinning","decoy":"Arm Wrestling","difficulty":"medium","definition":"Two players lock hands and try to pin down the other's thumb","decoyDefinition":"Elbows on a table, two people try to push the other's arm down"},
+    {"word":"Arm Wrestling","hint":"Elbows","decoy":"Thumb War","difficulty":"medium","definition":"Elbows on a table, two people try to push the other's arm down","decoyDefinition":"Two players lock hands and try to pin down the other's thumb"},
+    {"word":"Marbles","hint":"Glass","decoy":"Hopscotch","difficulty":"medium","definition":"Flicking small glass balls to knock others out of a circle","decoyDefinition":"Kids hop along numbered squares drawn on the ground"},
+    {"word":"Twenty Questions","hint":"Guessing","decoy":"I Spy","difficulty":"medium","definition":"Find a secret thing by asking up to 20 yes-or-no questions","decoyDefinition":"Guessing something nearby from the first letter of its name"},
+    {"word":"Would You Rather","hint":"Tough Choices","decoy":"Truth or Dare","difficulty":"medium","definition":"Choosing between two options that are both odd or hard"},
+    {"word":"Scavenger Hunt","hint":"Checklist","decoy":"Escape Room","difficulty":"medium","definition":"Teams find items from a list before time runs out"},
+    {"word":"Trivia Night","hint":"Team Names","decoy":"Trivial Pursuit","difficulty":"medium","definition":"Teams answer general knowledge questions, often at a pub","decoyDefinition":"Quiz board game: answer questions from six topics to win"},
+    {"word":"Trivial Pursuit","hint":"Wedges","decoy":"Trivia Night","difficulty":"medium","definition":"Quiz board game: answer questions from six topics to win","decoyDefinition":"Teams answer general knowledge questions, often at a pub"},
+    {"word":"Spelling Bee","hint":"Stage Fright","decoy":"Trivia Night","difficulty":"medium","definition":"Kids spell hard words aloud; one mistake and you're out","decoyDefinition":"Teams answer general knowledge questions, often at a pub"},
+    {"word":"Word Search","hint":"Highlighter","decoy":"Crossword","difficulty":"medium","definition":"Finding and circling hidden words in a grid of letters"},
+    {"word":"Wordle","hint":"Daily Puzzle","decoy":"Hangman","difficulty":"medium","definition":"Online puzzle: guess a five-letter word in six tries","decoyDefinition":"Guessing letters one by one before a stick figure is fully drawn"},
+    {"word":"Boggle","hint":"Sand Timer","decoy":"Scrabble","difficulty":"medium","definition":"Find words in a grid of shaken letter dice before time runs out"},
+    {"word":"Backgammon","hint":"Dice Cup","decoy":"Checkers","difficulty":"hard","definition":"Ancient board game racing 15 pieces home using dice","decoyDefinition":"Board game moving round discs diagonally and jumping to capture"},
+    {"word":"Ludo","hint":"Four Players","decoy":"Snakes and Ladders","difficulty":"medium","definition":"Dice race moving four tokens around the board to your home","decoyDefinition":"Dice board game: climb up ladders and slide down snakes"},
+    {"word":"Cluedo","hint":"Mansion","decoy":"Guess Who","difficulty":"medium","definition":"Murder mystery board game: find who did it, where and with what","decoyDefinition":"Ask yes-or-no questions to find your opponent's secret character"},
+    {"word":"Game of Life","hint":"Retirement","decoy":"Monopoly","difficulty":"medium","definition":"Board game: spin to move a toy car through jobs, family and old age"},
+    {"word":"Risk","hint":"World Map","decoy":"Catan","difficulty":"medium","definition":"Board game of conquering the world with armies and dice","decoyDefinition":"Board game: gather resources and trade to build roads and towns"},
+    {"word":"Catan","hint":"Hexagons","decoy":"Risk","difficulty":"hard","definition":"Board game: gather resources and trade to build roads and towns","decoyDefinition":"Board game of conquering the world with armies and dice"},
+    {"word":"Operation","hint":"Buzzer","decoy":"Jenga","difficulty":"medium","definition":"Pull tiny parts from a patient with tweezers without touching edges","decoyDefinition":"Pull wooden blocks from a tower without making it fall"},
+    {"word":"Mahjong","hint":"Clacking","decoy":"Dominoes","difficulty":"hard","definition":"Chinese game for four players making sets of picture tiles"},
+    {"word":"Taboo","hint":"Describing","decoy":"Charades","difficulty":"medium","definition":"Describe a word for your team without saying the banned words","decoyDefinition":"Acting out a word or title without speaking so others can guess"},
+    {"word":"Yahtzee","hint":"Score Sheet","decoy":"Bingo","difficulty":"medium","definition":"Rolling five dice to make scoring combinations"},
+    {"word":"Crazy Eights","hint":"Suits","decoy":"Uno","difficulty":"hard","definition":"Card game: match the top card's suit or number; 8s are wild"},
+    {"word":"Blackjack","hint":"Dealer","decoy":"Poker","difficulty":"medium"},
+    {"word":"Snap","hint":"Reflexes","decoy":"Go Fish","difficulty":"medium","definition":"Card game: shout fast when two matching cards are turned up","decoyDefinition":"Kids' card game asking others for cards to make pairs"},
+    {"word":"Rummy","hint":"Matching Sets","decoy":"Go Fish","difficulty":"medium","definition":"Card game collecting sets and runs of matching cards","decoyDefinition":"Kids' card game asking others for cards to make pairs"},
+    {"word":"Space Invaders","hint":"Retro","decoy":"Pac-Man","difficulty":"medium","definition":"Arcade game shooting rows of alien ships as they move down"},
+    {"word":"Donkey Kong","hint":"Barrels","decoy":"Pac-Man","difficulty":"medium","definition":"Arcade game: climb ladders and jump barrels to reach a big ape"},
+    {"word":"Street Fighter","hint":"Combos","decoy":"Tekken","difficulty":"hard","definition":"Classic arcade game of one-on-one martial arts battles","decoyDefinition":"Japanese 3D video game of one-on-one martial arts battles"},
+    {"word":"Roblox","hint":"Avatars","decoy":"Minecraft","difficulty":"medium","definition":"Online platform where players make and play each other's games"},
+    {"word":"The Sims","hint":"Dollhouse","decoy":"Animal Crossing","difficulty":"medium","definition":"Video game: create virtual people and run their daily lives","decoyDefinition":"Calm Nintendo game: live on an island with cute animal neighbors"},
+    {"word":"Animal Crossing","hint":"Island","decoy":"The Sims","difficulty":"medium","definition":"Calm Nintendo game: live on an island with cute animal neighbors","decoyDefinition":"Video game: create virtual people and run their daily lives"},
+    {"word":"Pokemon Go","hint":"Walking","decoy":"Geocaching","difficulty":"medium","decoyDefinition":"Using GPS to find small hidden boxes outdoors"},
+    {"word":"Fruit Ninja","hint":"Swiping","decoy":"Angry Birds","difficulty":"medium","definition":"Phone game: swipe to slice flying fruit, but avoid the bombs"},
+    {"word":"Just Dance","hint":"Living Room","decoy":"Guitar Hero","difficulty":"medium","definition":"Video game where you copy on-screen dance moves to songs","decoyDefinition":"Video game: play rock songs on a toy guitar with colored buttons"},
+    {"word":"Guitar Hero","hint":"Rock Songs","decoy":"Just Dance","difficulty":"medium","definition":"Video game: play rock songs on a toy guitar with colored buttons","decoyDefinition":"Video game where you copy on-screen dance moves to songs"},
+    {"word":"Minesweeper","hint":"Flags","decoy":"Solitaire","difficulty":"medium","definition":"Computer puzzle: clear a grid without clicking on hidden bombs","decoyDefinition":"Card game played alone, sorting a deck into ordered piles"},
+    {"word":"Pinball","hint":"Tilt","decoy":"Air Hockey","difficulty":"medium","definition":"Arcade game using flippers to keep a steel ball in play","decoyDefinition":"Table game: hit a puck that floats on air into the other's goal"},
+    {"word":"Claw Machine","hint":"Stuffed Toys","decoy":"Pinball","difficulty":"medium","definition":"Arcade machine: move a metal claw to grab a soft toy","decoyDefinition":"Arcade game using flippers to keep a steel ball in play"},
+    {"word":"Skee-Ball","hint":"Prize Tickets","decoy":"Bowling","difficulty":"hard","definition":"Arcade game rolling balls up a ramp into scoring holes"},
+    {"word":"Whack-a-Mole","hint":"Popping Up","decoy":"Skee-Ball","difficulty":"medium","definition":"Arcade game: hit toy moles with a mallet as they pop up","decoyDefinition":"Arcade game rolling balls up a ramp into scoring holes"},
+    {"word":"Boomerang","hint":"Outback","decoy":"Frisbee","difficulty":"medium"},
+    {"word":"Kettlebell","hint":"Handle","decoy":"Dumbbell","difficulty":"medium","definition":"Round iron weight with a handle on top, for swings and lifts","decoyDefinition":"Short bar with a weight on each end, lifted in one hand"},
+    {"word":"Treadmill","hint":"Cardio","decoy":"Exercise Bike","difficulty":"medium","definition":"Machine with a moving belt for walking or running in place"},
+    {"word":"Boxing Gloves","hint":"Padding","decoy":"Punching Bag","difficulty":"medium"},
+    {"word":"Punching Bag","hint":"Stress Relief","decoy":"Boxing Gloves","difficulty":"medium"},
+    {"word":"Hockey Stick","hint":"Curved","decoy":"Golf Club","difficulty":"medium","decoyDefinition":"Long metal club used to hit a golf ball"},
+    {"word":"Chess Clock","hint":"Tournament","decoy":"Stopwatch","difficulty":"hard","definition":"Two linked timers; each player presses a button after moving"},
+    {"word":"Stopwatch","hint":"Lap Times","decoy":"Chess Clock","difficulty":"medium","decoyDefinition":"Two linked timers; each player presses a button after moving"},
+    {"word":"Whistle","hint":"Lanyard","decoy":"Stopwatch","difficulty":"medium"},
+    {"word":"Shuttlecock","hint":"Cork","decoy":"Ping Pong Ball","difficulty":"hard","definition":"Feathered cone hit back and forth over a badminton net"},
+    {"word":"Hammer Throw","hint":"Safety Cage","decoy":"Shot Put","difficulty":"hard","definition":"Spinning and hurling a metal ball on a wire as far as possible","decoyDefinition":"Pushing a heavy metal ball from the shoulder as far as possible"},
+    {"word":"Decathlon","hint":"Two Days","decoy":"Triathlon","difficulty":"hard","definition":"Ten track and field events done by one athlete over two days"},
+    {"word":"Steeplechase","hint":"Water Jump","decoy":"Hurdles","difficulty":"hard","definition":"Long running race with barriers and water pits to jump","decoyDefinition":"Running race jumping over a row of barriers in each lane"},
+    {"word":"Race Walking","hint":"Hip Wiggle","decoy":"Marathon","difficulty":"hard","definition":"Fast walking race where one foot must always touch the ground"},
+    {"word":"Biathlon","hint":"Target Practice","decoy":"Triathlon","difficulty":"hard","definition":"Winter sport combining cross-country skiing and rifle shooting"},
+    {"word":"Luge","hint":"Feet First","decoy":"Bobsled","difficulty":"hard","definition":"Lying on your back on a tiny sled, racing feet first down ice","decoyDefinition":"Teams of two or four race a sled down a twisting ice track"},
+    {"word":"Lacrosse","hint":"Helmet","decoy":"Field Hockey","difficulty":"hard","definition":"Team sport using sticks with small nets to catch and throw a ball","decoyDefinition":"Team sport on grass hitting a small ball with curved sticks"},
+    {"word":"Netball","hint":"Bibs","decoy":"Basketball","difficulty":"hard","definition":"Team sport like basketball, but you can't run with the ball"},
+    {"word":"Futsal","hint":"Small Pitch","decoy":"Soccer","difficulty":"hard","definition":"Indoor five-a-side soccer played with a smaller, heavier ball"},
+    {"word":"Jiu-Jitsu","hint":"Ground Fighting","decoy":"Judo","difficulty":"hard","definition":"Grappling martial art focused on holds and chokes on the ground"},
+    {"word":"Capoeira","hint":"Music","decoy":"Breakdancing","difficulty":"hard","definition":"Brazilian martial art mixing dance, acrobatics and music"},
+    {"word":"Jousting","hint":"Knights","decoy":"Fencing","difficulty":"hard","definition":"Knights on horseback charging at each other with long lances","decoyDefinition":"Sword fighting sport with masks and thin blades"},
+    {"word":"Disc Golf","hint":"Park Course","decoy":"Frisbee","difficulty":"hard","definition":"Like golf, but throwing a flying disc into metal baskets"},
+    {"word":"Rummikub","hint":"Number Tiles","decoy":"Mahjong","difficulty":"hard","definition":"Making runs and sets with numbered tiles, like a card game","decoyDefinition":"Chinese game for four players making sets of picture tiles"},
+    {"word":"Mancala","hint":"Pebbles","decoy":"Backgammon","difficulty":"hard","definition":"Ancient game moving seeds or stones between small pits","decoyDefinition":"Ancient board game racing 15 pieces home using dice"},
+    {"word":"Scattergories","hint":"Alphabet","decoy":"Boggle","difficulty":"hard","definition":"Naming items from a list of topics that start with one letter","decoyDefinition":"Find words in a grid of shaken letter dice before time runs out"},
+    {"word":"Hearts","hint":"Tricks","decoy":"Rummy","difficulty":"hard","definition":"Card game where you try not to win hearts or the queen of spades","decoyDefinition":"Card game collecting sets and runs of matching cards"},
+    {"word":"Cribbage","hint":"Pegs","decoy":"Rummy","difficulty":"hard","definition":"Card game scored by moving pegs along a wooden board","decoyDefinition":"Card game collecting sets and runs of matching cards"},
+    {"word":"Codenames","hint":"Word Grid","decoy":"Taboo","difficulty":"hard","definition":"Team word game: give one-word clues to find your agents on a grid","decoyDefinition":"Describe a word for your team without saying the banned words"},
+    {"word":"Ticket to Ride","hint":"Railways","decoy":"Catan","difficulty":"hard","definition":"Board game claiming train routes across a map","decoyDefinition":"Board game: gather resources and trade to build roads and towns"},
+    {"word":"Mastermind","hint":"Code Breaking","decoy":"Battleship","difficulty":"hard","definition":"Code-breaking game guessing a hidden color pattern from clues","decoyDefinition":"Guess grid spots to find and sink the other player's hidden ships"},
+    {"word":"Dots and Boxes","hint":"Graph Paper","decoy":"Tic-Tac-Toe","difficulty":"hard","definition":"Pencil game joining dots with lines to make boxes","decoyDefinition":"Two players mark X and O on a 3x3 grid to get three in a row"},
+    {"word":"Cat's Cradle","hint":"String Loop","decoy":"Thumb War","difficulty":"hard","definition":"Passing a loop of string between fingers to make shapes","decoyDefinition":"Two players lock hands and try to pin down the other's thumb"},
+    {"word":"Geocaching","hint":"Hidden Box","decoy":"Scavenger Hunt","difficulty":"hard","definition":"Using GPS to find small hidden boxes outdoors","decoyDefinition":"Teams find items from a list before time runs out"},
+    {"word":"Frogger","hint":"Busy Road","decoy":"Pac-Man","difficulty":"hard","definition":"Arcade game: help a frog cross a busy road and a river"},
+    {"word":"Rocket League","hint":"Flying Cars","decoy":"Mario Kart","difficulty":"hard","definition":"Video game where cars play soccer with a giant ball","decoyDefinition":"Nintendo racing video game with cartoon characters and items"}
   ]
 }

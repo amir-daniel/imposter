@@ -17,6 +17,8 @@ const bank: WordBank = {
         hint: `Hint${i}`,
         decoy: `Decoy${i}`,
         difficulty: 'easy' as const,
+        definition: `Meaning of food ${i}`,
+        decoyDefinition: `Meaning of decoy ${i}`,
       })),
     },
   ],
@@ -186,7 +188,37 @@ describe('secret cards', () => {
     const t = setup(4, { gameMode: 'undercover' });
     t.start();
     const card = buildView(t.engine.state, { id: t.imposters()[0] as PlayerId, kind: 'player' }, t.now).card;
-    expect(card).toEqual({ kind: 'word', word: t.game.decoy, category: 'Food & Drinks', hint: null, teammates: [] });
+    expect(card).toEqual({
+      kind: 'word',
+      word: t.game.decoy,
+      category: 'Food & Drinks',
+      hint: null,
+      definition: t.game.decoyDefinition,
+      teammates: [],
+    });
+  });
+
+  it('explains the word to the crew only, and again at the end, unless definitions are off', () => {
+    const t = setup(4, { rounds: 1, lastChance: 'off' });
+    t.start();
+    const imp = t.imposters()[0] as PlayerId;
+    const cardOf = (id: PlayerId) => buildView(t.engine.state, { id, kind: 'player' }, t.now).card;
+    expect(cardOf(t.crew()[0] as PlayerId)?.definition).toBe(t.game.definition);
+    expect(t.game.definition).toMatch(/^Meaning of food/);
+    expect(cardOf(imp)?.definition).toBeNull();
+    t.toVoting();
+    t.voteAll((v) => (v === imp ? (t.crew()[0] as PlayerId) : imp));
+    t.finishReveal();
+    expect(t.engine.state.result?.definition).toMatch(/^Meaning of food/);
+
+    const off = setup(4, { showDefinition: false, gameMode: 'undercover', rounds: 1, lastChance: 'off' });
+    off.start();
+    for (const id of off.game.order) expect(buildView(off.engine.state, { id, kind: 'player' }, off.now).card?.definition).toBeNull();
+    const offImp = off.imposters()[0] as PlayerId;
+    off.toVoting();
+    off.voteAll((v) => (v === offImp ? (off.crew()[0] as PlayerId) : offImp));
+    off.finishReveal();
+    expect(off.engine.state.result?.definition).toBeNull();
   });
 
   it('lets imposters see each other unless disabled', () => {
@@ -519,5 +551,15 @@ describe('membership', () => {
     t.act(t.host, { type: 'kick', playerId: 'p3' });
     expect(t.engine.player('p3')).toBeUndefined();
     expect(t.engine.addPlayer({ id: 'p3', name: 'Player 3', emoji: '🐙' }, t.now).ok).toBe(false);
+  });
+
+  it('tells names apart in any alphabet, and names made only of emoji', () => {
+    const t = setup(3);
+    const add = (id: string, name: string, emoji: string) => t.engine.addPlayer({ id, name, emoji }, t.now);
+    expect(add('h1', 'דני', '🐳')).toEqual({ ok: true });
+    expect(add('h2', 'מאיה', '🐝')).toEqual({ ok: true });
+    expect(add('h3', 'דני', '🦋')).toEqual({ ok: false, error: 'That name is taken.' });
+    expect(add('e1', '🔥🔥', '🐌')).toEqual({ ok: true });
+    expect(add('e2', '⭐', '🦀')).toEqual({ ok: true });
   });
 });

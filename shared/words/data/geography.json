@@ -3,1379 +3,234 @@
   "name": "Countries & Cities",
   "emoji": "🌍",
   "words": [
-    {
-      "word": "Japan",
-      "hint": "Cherry Blossom",
-      "decoy": "South Korea",
-      "difficulty": "easy"
-    },
-    {
-      "word": "China",
-      "hint": "Lanterns",
-      "decoy": "Japan",
-      "difficulty": "easy"
-    },
-    {
-      "word": "India",
-      "hint": "Spices",
-      "decoy": "Sri Lanka",
-      "difficulty": "easy"
-    },
-    {
-      "word": "France",
-      "hint": "Wine",
-      "decoy": "Italy",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Italy",
-      "hint": "Espresso",
-      "decoy": "Spain",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Spain",
-      "hint": "Siesta",
-      "decoy": "Portugal",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Portugal",
-      "hint": "Explorers",
-      "decoy": "Spain",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Germany",
-      "hint": "Engineering",
-      "decoy": "Austria",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Austria",
-      "hint": "Alps",
-      "decoy": "Switzerland",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Switzerland",
-      "hint": "Watches",
-      "decoy": "Austria",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Netherlands",
-      "hint": "Bicycles",
-      "decoy": "Belgium",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Belgium",
-      "hint": "Chocolate",
-      "decoy": "Netherlands",
-      "difficulty": "easy"
-    },
-    {
-      "word": "England",
-      "hint": "Tea Time",
-      "decoy": "Scotland",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Scotland",
-      "hint": "Misty Hills",
-      "decoy": "Ireland",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Ireland",
-      "hint": "Green Fields",
-      "decoy": "Scotland",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Wales",
-      "hint": "Sheep",
-      "decoy": "Ireland",
-      "difficulty": "medium"
-    },
-    {
-      "word": "United States",
-      "hint": "Fast Food",
-      "decoy": "Canada",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Canada",
-      "hint": "Moose",
-      "decoy": "United States",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Mexico",
-      "hint": "Chili Peppers",
-      "decoy": "Colombia",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Brazil",
-      "hint": "Rainforest",
-      "decoy": "Argentina",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Argentina",
-      "hint": "Steak",
-      "decoy": "Chile",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Chile",
-      "hint": "Andes",
-      "decoy": "Peru",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Peru",
-      "hint": "Llamas",
-      "decoy": "Bolivia",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Bolivia",
-      "hint": "Salt Flats",
-      "decoy": "Peru",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Colombia",
-      "hint": "Coffee",
-      "decoy": "Venezuela",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Venezuela",
-      "hint": "Beauty Queens",
-      "decoy": "Colombia",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Ecuador",
-      "hint": "Bananas",
-      "decoy": "Colombia",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Uruguay",
-      "hint": "Mate Tea",
-      "decoy": "Argentina",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Costa Rica",
-      "hint": "Sloths",
-      "decoy": "Panama",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Panama",
-      "hint": "Cargo Ships",
-      "decoy": "Costa Rica",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Cuba",
-      "hint": "Salsa",
-      "decoy": "Jamaica",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Jamaica",
-      "hint": "Sprinters",
-      "decoy": "Cuba",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Puerto Rico",
-      "hint": "Reggaeton",
-      "decoy": "Dominican Republic",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Dominican Republic",
-      "hint": "Baseball",
-      "decoy": "Puerto Rico",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Bahamas",
-      "hint": "Cruise Ships",
-      "decoy": "Jamaica",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Bermuda",
-      "hint": "Pink Sand",
-      "decoy": "Bahamas",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Australia",
-      "hint": "Upside Down",
-      "decoy": "New Zealand",
-      "difficulty": "easy"
-    },
-    {
-      "word": "New Zealand",
-      "hint": "Rugby",
-      "decoy": "Australia",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Egypt",
-      "hint": "Sand Dunes",
-      "decoy": "Morocco",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Morocco",
-      "hint": "Mint Tea",
-      "decoy": "Egypt",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Tunisia",
-      "hint": "Couscous",
-      "decoy": "Morocco",
-      "difficulty": "hard"
-    },
-    {
-      "word": "South Africa",
-      "hint": "Safari",
-      "decoy": "Kenya",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Kenya",
-      "hint": "Runners",
-      "decoy": "Tanzania",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Tanzania",
-      "hint": "Zebras",
-      "decoy": "Kenya",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Uganda",
-      "hint": "Gorillas",
-      "decoy": "Tanzania",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Ethiopia",
-      "hint": "Highlands",
-      "decoy": "Kenya",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Nigeria",
-      "hint": "Afrobeats",
-      "decoy": "Ghana",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Ghana",
-      "hint": "Cocoa",
-      "decoy": "Nigeria",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Madagascar",
-      "hint": "Baobab Trees",
-      "decoy": "Mauritius",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Mauritius",
-      "hint": "Dodo",
-      "decoy": "Madagascar",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Russia",
-      "hint": "Ballet",
-      "decoy": "Poland",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Poland",
-      "hint": "Dumplings",
-      "decoy": "Czech Republic",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Czech Republic",
-      "hint": "Puppets",
-      "decoy": "Hungary",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Hungary",
-      "hint": "Paprika",
-      "decoy": "Romania",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Romania",
-      "hint": "Dark Forests",
-      "decoy": "Hungary",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Croatia",
-      "hint": "Dalmatians",
-      "decoy": "Greece",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Greece",
-      "hint": "Myths",
-      "decoy": "Italy",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Turkey",
-      "hint": "Carpets",
-      "decoy": "Greece",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Iran",
-      "hint": "Saffron",
-      "decoy": "Turkey",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Sweden",
-      "hint": "Meatballs",
-      "decoy": "Norway",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Norway",
-      "hint": "Vikings",
-      "decoy": "Sweden",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Denmark",
-      "hint": "Pastries",
-      "decoy": "Norway",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Finland",
-      "hint": "Saunas",
-      "decoy": "Sweden",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Iceland",
-      "hint": "Geysers",
-      "decoy": "Greenland",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Greenland",
-      "hint": "Ice Sheet",
-      "decoy": "Iceland",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Saudi Arabia",
-      "hint": "Oil",
-      "decoy": "Qatar",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Qatar",
-      "hint": "World Cup",
-      "decoy": "Saudi Arabia",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Jordan",
-      "hint": "Dead Sea",
-      "decoy": "Egypt",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Pakistan",
-      "hint": "Cricket",
-      "decoy": "Bangladesh",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Bangladesh",
-      "hint": "Tigers",
-      "decoy": "Pakistan",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Sri Lanka",
-      "hint": "Elephants",
-      "decoy": "India",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Nepal",
-      "hint": "Prayer Flags",
-      "decoy": "Tibet",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Bhutan",
-      "hint": "Happiness",
-      "decoy": "Nepal",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Thailand",
-      "hint": "Kickboxing",
-      "decoy": "Vietnam",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Vietnam",
-      "hint": "Rice Paddies",
-      "decoy": "Thailand",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Cambodia",
-      "hint": "Temples",
-      "decoy": "Vietnam",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Indonesia",
-      "hint": "Volcanoes",
-      "decoy": "Philippines",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Philippines",
-      "hint": "Karaoke",
-      "decoy": "Indonesia",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Malaysia",
-      "hint": "Monsoon",
-      "decoy": "Singapore",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Singapore",
-      "hint": "Clean Streets",
-      "decoy": "Hong Kong",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Hong Kong",
-      "hint": "Neon Signs",
-      "decoy": "Singapore",
-      "difficulty": "easy"
-    },
-    {
-      "word": "South Korea",
-      "hint": "Skincare",
-      "decoy": "Japan",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Mongolia",
-      "hint": "Nomads",
-      "decoy": "Kazakhstan",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Kazakhstan",
-      "hint": "Horses",
-      "decoy": "Mongolia",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Fiji",
-      "hint": "Lagoon",
-      "decoy": "Tahiti",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Tahiti",
-      "hint": "Black Pearls",
-      "decoy": "Bora Bora",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Maldives",
-      "hint": "Honeymoon",
-      "decoy": "Bali",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Vatican City",
-      "hint": "Frescoes",
-      "decoy": "Monaco",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Monaco",
-      "hint": "Grand Prix",
-      "decoy": "Las Vegas",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Luxembourg",
-      "hint": "Grand Duke",
-      "decoy": "Monaco",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Malta",
-      "hint": "Knights",
-      "decoy": "Cyprus",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Cyprus",
-      "hint": "Aphrodite",
-      "decoy": "Malta",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Antarctica",
-      "hint": "Research Base",
-      "decoy": "Arctic",
-      "difficulty": "easy"
-    },
-    {
-      "word": "New York",
-      "hint": "Bagels",
-      "decoy": "Chicago",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Los Angeles",
-      "hint": "Traffic Jams",
-      "decoy": "Miami",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Chicago",
-      "hint": "Strong Winds",
-      "decoy": "Toronto",
-      "difficulty": "easy"
-    },
-    {
-      "word": "San Francisco",
-      "hint": "Steep Hills",
-      "decoy": "Seattle",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Seattle",
-      "hint": "Rainy Days",
-      "decoy": "Vancouver",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Las Vegas",
-      "hint": "Slot Machines",
-      "decoy": "Monaco",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Miami",
-      "hint": "Palm Trees",
-      "decoy": "Los Angeles",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Washington DC",
-      "hint": "Monuments",
-      "decoy": "New York",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Boston",
-      "hint": "Universities",
-      "decoy": "Philadelphia",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Philadelphia",
-      "hint": "Founding Fathers",
-      "decoy": "Boston",
-      "difficulty": "medium"
-    },
-    {
-      "word": "New Orleans",
-      "hint": "Jazz",
-      "decoy": "Nashville",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Nashville",
-      "hint": "Cowboy Boots",
-      "decoy": "New Orleans",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Orlando",
-      "hint": "Theme Parks",
-      "decoy": "Miami",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Houston",
-      "hint": "Astronauts",
-      "decoy": "Dallas",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Detroit",
-      "hint": "Assembly Lines",
-      "decoy": "Chicago",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Toronto",
-      "hint": "Hockey",
-      "decoy": "Montreal",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Vancouver",
-      "hint": "Totem Poles",
-      "decoy": "Seattle",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Montreal",
-      "hint": "Bilingual",
-      "decoy": "Toronto",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Quebec City",
-      "hint": "Winter Carnival",
-      "decoy": "Montreal",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Mexico City",
-      "hint": "Aztecs",
-      "decoy": "Havana",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Havana",
-      "hint": "Classic Cars",
-      "decoy": "Miami",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Cancun",
-      "hint": "Spring Break",
-      "decoy": "Bahamas",
-      "difficulty": "medium"
-    },
-    {
-      "word": "London",
-      "hint": "Double Decker",
-      "decoy": "Paris",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Paris",
-      "hint": "Romance",
-      "decoy": "Rome",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Rome",
-      "hint": "Scooters",
-      "decoy": "Athens",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Athens",
-      "hint": "Philosophers",
-      "decoy": "Rome",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Venice",
-      "hint": "Canals",
-      "decoy": "Amsterdam",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Amsterdam",
-      "hint": "Houseboats",
-      "decoy": "Copenhagen",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Berlin",
-      "hint": "Techno",
-      "decoy": "Munich",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Munich",
-      "hint": "Pretzels",
-      "decoy": "Vienna",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Vienna",
-      "hint": "Coffee Houses",
-      "decoy": "Budapest",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Prague",
-      "hint": "Gothic Spires",
-      "decoy": "Budapest",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Budapest",
-      "hint": "Thermal Baths",
-      "decoy": "Prague",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Madrid",
-      "hint": "Tapas Bars",
-      "decoy": "Barcelona",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Barcelona",
-      "hint": "Mosaics",
-      "decoy": "Madrid",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Lisbon",
-      "hint": "Yellow Trams",
-      "decoy": "Barcelona",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Seville",
-      "hint": "Flamenco",
-      "decoy": "Valencia",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Valencia",
-      "hint": "Orange Groves",
-      "decoy": "Seville",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Dublin",
-      "hint": "Poets",
-      "decoy": "Edinburgh",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Edinburgh",
-      "hint": "Bagpipes",
-      "decoy": "Dublin",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Belfast",
-      "hint": "Shipyards",
-      "decoy": "Dublin",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Liverpool",
-      "hint": "Rock Bands",
-      "decoy": "Manchester",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Manchester",
-      "hint": "Football",
-      "decoy": "Liverpool",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Oxford",
-      "hint": "Rowing",
-      "decoy": "Cambridge",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Cambridge",
-      "hint": "Professors",
-      "decoy": "Oxford",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Moscow",
-      "hint": "Fur Hats",
-      "decoy": "Saint Petersburg",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Saint Petersburg",
-      "hint": "White Nights",
-      "decoy": "Moscow",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Istanbul",
-      "hint": "Bazaars",
-      "decoy": "Athens",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Cairo",
-      "hint": "Papyrus",
-      "decoy": "Istanbul",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Marrakech",
-      "hint": "Snake Charmers",
-      "decoy": "Cairo",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Casablanca",
-      "hint": "Classic Film",
-      "decoy": "Marrakech",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Timbuktu",
-      "hint": "Faraway",
-      "decoy": "Casablanca",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Dubai",
-      "hint": "Luxury Malls",
-      "decoy": "Abu Dhabi",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Tokyo",
-      "hint": "Crowded Trains",
-      "decoy": "Seoul",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Kyoto",
-      "hint": "Tea Ceremony",
-      "decoy": "Osaka",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Osaka",
-      "hint": "Street Food",
-      "decoy": "Kyoto",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Seoul",
-      "hint": "Night Markets",
-      "decoy": "Tokyo",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Beijing",
-      "hint": "Emperors",
-      "decoy": "Shanghai",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Shanghai",
-      "hint": "Skyscrapers",
-      "decoy": "Hong Kong",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Bangkok",
-      "hint": "Tuk-Tuks",
-      "decoy": "Hanoi",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Hanoi",
-      "hint": "Motorbikes",
-      "decoy": "Bangkok",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Mumbai",
-      "hint": "Film Industry",
-      "decoy": "New Delhi",
-      "difficulty": "easy"
-    },
-    {
-      "word": "New Delhi",
-      "hint": "Rickshaws",
-      "decoy": "Mumbai",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Goa",
-      "hint": "Beach Parties",
-      "decoy": "Bali",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Sydney",
-      "hint": "Fireworks",
-      "decoy": "Melbourne",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Melbourne",
-      "hint": "Trams",
-      "decoy": "Sydney",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Auckland",
-      "hint": "Sailing",
-      "decoy": "Sydney",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Rio de Janeiro",
-      "hint": "Samba",
-      "decoy": "Sao Paulo",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Sao Paulo",
-      "hint": "Megacity",
-      "decoy": "Rio de Janeiro",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Buenos Aires",
-      "hint": "Tango",
-      "decoy": "Rio de Janeiro",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Lima",
-      "hint": "Ceviche",
-      "decoy": "Bogota",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Bogota",
-      "hint": "Emeralds",
-      "decoy": "Lima",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Cape Town",
-      "hint": "Penguins",
-      "decoy": "Johannesburg",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Nairobi",
-      "hint": "Giraffes",
-      "decoy": "Cape Town",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Lagos",
-      "hint": "Street Markets",
-      "decoy": "Nairobi",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Reykjavik",
-      "hint": "Northern Lights",
-      "decoy": "Oslo",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Oslo",
-      "hint": "Nobel Prize",
-      "decoy": "Stockholm",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Stockholm",
-      "hint": "Pop Music",
-      "decoy": "Copenhagen",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Copenhagen",
-      "hint": "Fairy Tales",
-      "decoy": "Stockholm",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Brussels",
-      "hint": "Waffles",
-      "decoy": "Amsterdam",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Geneva",
-      "hint": "Diplomats",
-      "decoy": "Zurich",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Zurich",
-      "hint": "Bankers",
-      "decoy": "Geneva",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Salzburg",
-      "hint": "Mozart",
-      "decoy": "Vienna",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Florence",
-      "hint": "Renaissance",
-      "decoy": "Venice",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Milan",
-      "hint": "Fashion",
-      "decoy": "Paris",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Naples",
-      "hint": "Pizza",
-      "decoy": "Rome",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Verona",
-      "hint": "Balcony",
-      "decoy": "Florence",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Cannes",
-      "hint": "Red Carpet",
-      "decoy": "Venice",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Dubrovnik",
-      "hint": "City Walls",
-      "decoy": "Santorini",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Warsaw",
-      "hint": "Old Town",
-      "decoy": "Prague",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Hawaii",
-      "hint": "Pineapples",
-      "decoy": "Fiji",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Texas",
-      "hint": "Rodeo",
-      "decoy": "Arizona",
-      "difficulty": "easy"
-    },
-    {
-      "word": "California",
-      "hint": "Surfers",
-      "decoy": "Florida",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Florida",
-      "hint": "Retirees",
-      "decoy": "California",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Alaska",
-      "hint": "Grizzly Bears",
-      "decoy": "Siberia",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Arizona",
-      "hint": "Cactus",
-      "decoy": "Nevada",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Nevada",
-      "hint": "Alien Sightings",
-      "decoy": "Arizona",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Kentucky",
-      "hint": "Horse Racing",
-      "decoy": "Tennessee",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Louisiana",
-      "hint": "Swamps",
-      "decoy": "Florida",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Colorado",
-      "hint": "Ski Towns",
-      "decoy": "Montana",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Siberia",
-      "hint": "Permafrost",
-      "decoy": "Alaska",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Silicon Valley",
-      "hint": "Startups",
-      "decoy": "San Francisco",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Brooklyn",
-      "hint": "Hipsters",
-      "decoy": "Manhattan",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Beverly Hills",
-      "hint": "Mansions",
-      "decoy": "Malibu",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Sicily",
-      "hint": "Lemons",
-      "decoy": "Sardinia",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Sardinia",
-      "hint": "Turquoise Sea",
-      "decoy": "Corsica",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Corsica",
-      "hint": "Napoleon",
-      "decoy": "Sardinia",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Bali",
-      "hint": "Yoga Retreat",
-      "decoy": "Fiji",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Santorini",
-      "hint": "Sunsets",
-      "decoy": "Mykonos",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Mykonos",
-      "hint": "Windmills",
-      "decoy": "Santorini",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Crete",
-      "hint": "Labyrinth",
-      "decoy": "Santorini",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Ibiza",
-      "hint": "Dance Parties",
-      "decoy": "Mallorca",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Mallorca",
-      "hint": "Package Holidays",
-      "decoy": "Ibiza",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Canary Islands",
-      "hint": "Black Sand",
-      "decoy": "Hawaii",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Gibraltar",
-      "hint": "Monkeys",
-      "decoy": "Malta",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Galapagos",
-      "hint": "Evolution",
-      "decoy": "Madagascar",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Easter Island",
-      "hint": "Statues",
-      "decoy": "Galapagos",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Bora Bora",
-      "hint": "Bungalows",
-      "decoy": "Maldives",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Borneo",
-      "hint": "Orangutans",
-      "decoy": "Madagascar",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Tasmania",
-      "hint": "Wilderness",
-      "decoy": "New Zealand",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Patagonia",
-      "hint": "Glaciers",
-      "decoy": "Alaska",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Lapland",
-      "hint": "Reindeer",
-      "decoy": "Greenland",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Transylvania",
-      "hint": "Garlic",
-      "decoy": "Bavaria",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Bavaria",
-      "hint": "Lederhosen",
-      "decoy": "Austria",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Tuscany",
-      "hint": "Rolling Hills",
-      "decoy": "Provence",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Provence",
-      "hint": "Lavender",
-      "decoy": "Tuscany",
-      "difficulty": "hard"
-    },
-    {
-      "word": "French Riviera",
-      "hint": "Yachts",
-      "decoy": "Amalfi Coast",
-      "difficulty": "hard"
-    },
-    {
-      "word": "San Diego",
-      "hint": "Sea Lions",
-      "decoy": "Los Angeles",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Johannesburg",
-      "hint": "Gold Mines",
-      "decoy": "Cape Town",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Abu Dhabi",
-      "hint": "Falcons",
-      "decoy": "Dubai",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Kathmandu",
-      "hint": "Trekkers",
-      "decoy": "Tibet",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Frankfurt",
-      "hint": "Stock Market",
-      "decoy": "Munich",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Manhattan",
-      "hint": "Yellow Cabs",
-      "decoy": "Brooklyn",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Amalfi Coast",
-      "hint": "Cliff Roads",
-      "decoy": "French Riviera",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Malibu",
-      "hint": "Beach Houses",
-      "decoy": "Beverly Hills",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Macau",
-      "hint": "Casinos",
-      "decoy": "Hong Kong",
-      "difficulty": "hard"
-    }
+    {"word":"Japan","hint":"Cherry Blossom","decoy":"South Korea","difficulty":"easy"},
+    {"word":"China","hint":"Lanterns","decoy":"Japan","difficulty":"easy"},
+    {"word":"India","hint":"Spices","decoy":"Sri Lanka","difficulty":"easy","decoyDefinition":"Island country in South Asia, famous for its tea"},
+    {"word":"France","hint":"Wine","decoy":"Italy","difficulty":"easy"},
+    {"word":"Italy","hint":"Espresso","decoy":"Spain","difficulty":"easy"},
+    {"word":"Spain","hint":"Siesta","decoy":"Portugal","difficulty":"easy"},
+    {"word":"Portugal","hint":"Explorers","decoy":"Spain","difficulty":"easy"},
+    {"word":"Germany","hint":"Engineering","decoy":"Austria","difficulty":"easy","decoyDefinition":"Alpine country in Central Europe, capital Vienna"},
+    {"word":"Austria","hint":"Alps","decoy":"Switzerland","difficulty":"easy","definition":"Alpine country in Central Europe, capital Vienna"},
+    {"word":"Switzerland","hint":"Watches","decoy":"Austria","difficulty":"easy","decoyDefinition":"Alpine country in Central Europe, capital Vienna"},
+    {"word":"Netherlands","hint":"Bicycles","decoy":"Belgium","difficulty":"easy","definition":"Flat European country, also called Holland, known for tulips"},
+    {"word":"Belgium","hint":"Chocolate","decoy":"Netherlands","difficulty":"easy","decoyDefinition":"Flat European country, also called Holland, known for tulips"},
+    {"word":"England","hint":"Tea Time","decoy":"Scotland","difficulty":"easy"},
+    {"word":"Scotland","hint":"Misty Hills","decoy":"Ireland","difficulty":"easy"},
+    {"word":"Ireland","hint":"Green Fields","decoy":"Scotland","difficulty":"easy"},
+    {"word":"Wales","hint":"Sheep","decoy":"Ireland","difficulty":"medium","definition":"Part of the UK west of England, with its own language"},
+    {"word":"United States","hint":"Fast Food","decoy":"Canada","difficulty":"easy"},
+    {"word":"Canada","hint":"Moose","decoy":"United States","difficulty":"easy"},
+    {"word":"Mexico","hint":"Chili Peppers","decoy":"Colombia","difficulty":"easy"},
+    {"word":"Brazil","hint":"Rainforest","decoy":"Argentina","difficulty":"easy"},
+    {"word":"Argentina","hint":"Steak","decoy":"Chile","difficulty":"easy","decoyDefinition":"Long, thin country along South America's west coast"},
+    {"word":"Chile","hint":"Andes","decoy":"Peru","difficulty":"easy","definition":"Long, thin country along South America's west coast"},
+    {"word":"Peru","hint":"Llamas","decoy":"Bolivia","difficulty":"easy","decoyDefinition":"South American country in the Andes, with huge salt flats"},
+    {"word":"Bolivia","hint":"Salt Flats","decoy":"Peru","difficulty":"hard","definition":"South American country in the Andes, with huge salt flats"},
+    {"word":"Colombia","hint":"Coffee","decoy":"Venezuela","difficulty":"easy"},
+    {"word":"Venezuela","hint":"Beauty Queens","decoy":"Colombia","difficulty":"medium"},
+    {"word":"Ecuador","hint":"Bananas","decoy":"Colombia","difficulty":"hard","definition":"South American country on the equator, famous for bananas"},
+    {"word":"Uruguay","hint":"Mate Tea","decoy":"Argentina","difficulty":"hard","definition":"Small South American country, capital Montevideo"},
+    {"word":"Costa Rica","hint":"Sloths","decoy":"Panama","difficulty":"medium","definition":"Central American country full of rainforests and wildlife","decoyDefinition":"Central American country, famous for its canal"},
+    {"word":"Panama","hint":"Cargo Ships","decoy":"Costa Rica","difficulty":"hard","definition":"Central American country, famous for its canal","decoyDefinition":"Central American country full of rainforests and wildlife"},
+    {"word":"Cuba","hint":"Salsa","decoy":"Jamaica","difficulty":"easy"},
+    {"word":"Jamaica","hint":"Sprinters","decoy":"Cuba","difficulty":"easy"},
+    {"word":"Puerto Rico","hint":"Reggaeton","decoy":"Dominican Republic","difficulty":"medium","definition":"Caribbean island that belongs to the US, capital San Juan","decoyDefinition":"Caribbean country sharing an island with Haiti"},
+    {"word":"Dominican Republic","hint":"Baseball","decoy":"Puerto Rico","difficulty":"hard","definition":"Caribbean country sharing an island with Haiti","decoyDefinition":"Caribbean island that belongs to the US, capital San Juan"},
+    {"word":"Bahamas","hint":"Cruise Ships","decoy":"Jamaica","difficulty":"medium","definition":"Island country near Florida, known for clear blue water"},
+    {"word":"Bermuda","hint":"Pink Sand","decoy":"Bahamas","difficulty":"hard","definition":"British island in the Atlantic, known for pink beaches","decoyDefinition":"Island country near Florida, known for clear blue water"},
+    {"word":"Australia","hint":"Upside Down","decoy":"New Zealand","difficulty":"easy"},
+    {"word":"New Zealand","hint":"Rugby","decoy":"Australia","difficulty":"easy"},
+    {"word":"Egypt","hint":"Sand Dunes","decoy":"Morocco","difficulty":"easy"},
+    {"word":"Morocco","hint":"Mint Tea","decoy":"Egypt","difficulty":"easy"},
+    {"word":"Tunisia","hint":"Couscous","decoy":"Morocco","difficulty":"hard","definition":"Small North African country on the Mediterranean"},
+    {"word":"South Africa","hint":"Safari","decoy":"Kenya","difficulty":"easy","decoyDefinition":"Country on the Indian Ocean, famous for safaris and runners"},
+    {"word":"Kenya","hint":"Runners","decoy":"Tanzania","difficulty":"easy","definition":"East African country, famous for safaris and runners","decoyDefinition":"East African country, home of Mount Kilimanjaro"},
+    {"word":"Tanzania","hint":"Zebras","decoy":"Kenya","difficulty":"medium","definition":"East African country, home of Mount Kilimanjaro","decoyDefinition":"East African country, famous for safaris and runners"},
+    {"word":"Uganda","hint":"Gorillas","decoy":"Tanzania","difficulty":"hard","definition":"East African country, home of mountain gorillas","decoyDefinition":"East African country, home of Mount Kilimanjaro"},
+    {"word":"Ethiopia","hint":"Highlands","decoy":"Kenya","difficulty":"medium","definition":"East African highland country, the birthplace of coffee","decoyDefinition":"East African country, famous for safaris and runners"},
+    {"word":"Nigeria","hint":"Afrobeats","decoy":"Ghana","difficulty":"medium","definition":"West African country with the most people in Africa","decoyDefinition":"West African country, famous for cocoa and gold"},
+    {"word":"Ghana","hint":"Cocoa","decoy":"Nigeria","difficulty":"hard","definition":"West African country, famous for cocoa and gold","decoyDefinition":"West African country with the most people in Africa"},
+    {"word":"Madagascar","hint":"Baobab Trees","decoy":"Mauritius","difficulty":"medium","definition":"Huge island off southeast Africa, home of lemurs","decoyDefinition":"Island country in the Indian Ocean, once home of the dodo"},
+    {"word":"Mauritius","hint":"Dodo","decoy":"Madagascar","difficulty":"hard","definition":"Island country in the Indian Ocean, once home of the dodo","decoyDefinition":"Huge island off southeast Africa, home of lemurs"},
+    {"word":"Russia","hint":"Ballet","decoy":"Poland","difficulty":"easy"},
+    {"word":"Poland","hint":"Dumplings","decoy":"Czech Republic","difficulty":"easy","decoyDefinition":"Central European country, capital Prague, famous for beer"},
+    {"word":"Czech Republic","hint":"Puppets","decoy":"Hungary","difficulty":"medium","definition":"Central European country, capital Prague, famous for beer","decoyDefinition":"Central European country, capital Budapest"},
+    {"word":"Hungary","hint":"Paprika","decoy":"Romania","difficulty":"medium","definition":"Central European country, capital Budapest"},
+    {"word":"Romania","hint":"Dark Forests","decoy":"Hungary","difficulty":"medium","decoyDefinition":"Central European country, capital Budapest"},
+    {"word":"Croatia","hint":"Dalmatians","decoy":"Greece","difficulty":"medium","definition":"Country on the Adriatic Sea, with many islands and old towns"},
+    {"word":"Greece","hint":"Myths","decoy":"Italy","difficulty":"easy"},
+    {"word":"Turkey","hint":"Carpets","decoy":"Greece","difficulty":"easy","definition":"Country between Europe and Asia, famous for kebabs"},
+    {"word":"Iran","hint":"Saffron","decoy":"Turkey","difficulty":"medium","decoyDefinition":"Country between Europe and Asia, famous for kebabs"},
+    {"word":"Sweden","hint":"Meatballs","decoy":"Norway","difficulty":"easy"},
+    {"word":"Norway","hint":"Vikings","decoy":"Sweden","difficulty":"easy"},
+    {"word":"Denmark","hint":"Pastries","decoy":"Norway","difficulty":"easy"},
+    {"word":"Finland","hint":"Saunas","decoy":"Sweden","difficulty":"easy"},
+    {"word":"Iceland","hint":"Geysers","decoy":"Greenland","difficulty":"easy","decoyDefinition":"World's biggest island, mostly covered in ice"},
+    {"word":"Greenland","hint":"Ice Sheet","decoy":"Iceland","difficulty":"medium","definition":"World's biggest island, mostly covered in ice"},
+    {"word":"Saudi Arabia","hint":"Oil","decoy":"Qatar","difficulty":"easy","decoyDefinition":"Small, rich Gulf country that hosted the 2022 World Cup"},
+    {"word":"Qatar","hint":"World Cup","decoy":"Saudi Arabia","difficulty":"medium","definition":"Small, rich Gulf country that hosted the 2022 World Cup"},
+    {"word":"Jordan","hint":"Dead Sea","decoy":"Egypt","difficulty":"medium","definition":"Middle Eastern country, home of the ancient city of Petra"},
+    {"word":"Pakistan","hint":"Cricket","decoy":"Bangladesh","difficulty":"easy","decoyDefinition":"Crowded South Asian country east of India, full of rivers"},
+    {"word":"Bangladesh","hint":"Tigers","decoy":"Pakistan","difficulty":"hard","definition":"Crowded South Asian country east of India, full of rivers"},
+    {"word":"Sri Lanka","hint":"Elephants","decoy":"India","difficulty":"medium","definition":"Island country south of India, famous for tea"},
+    {"word":"Nepal","hint":"Prayer Flags","decoy":"Tibet","difficulty":"medium","definition":"Himalayan country, home of Mount Everest","decoyDefinition":"High Himalayan region of China, known for Buddhist monks"},
+    {"word":"Bhutan","hint":"Happiness","decoy":"Nepal","difficulty":"hard","definition":"Small Himalayan kingdom that measures national happiness","decoyDefinition":"Himalayan country, home of Mount Everest"},
+    {"word":"Thailand","hint":"Kickboxing","decoy":"Vietnam","difficulty":"easy"},
+    {"word":"Vietnam","hint":"Rice Paddies","decoy":"Thailand","difficulty":"easy"},
+    {"word":"Cambodia","hint":"Temples","decoy":"Vietnam","difficulty":"medium","definition":"Southeast Asian country, home of Angkor Wat temple"},
+    {"word":"Indonesia","hint":"Volcanoes","decoy":"Philippines","difficulty":"easy"},
+    {"word":"Philippines","hint":"Karaoke","decoy":"Indonesia","difficulty":"easy"},
+    {"word":"Malaysia","hint":"Monsoon","decoy":"Singapore","difficulty":"medium","definition":"Southeast Asian country, home of the Petronas Towers"},
+    {"word":"Singapore","hint":"Clean Streets","decoy":"Hong Kong","difficulty":"easy"},
+    {"word":"Hong Kong","hint":"Neon Signs","decoy":"Singapore","difficulty":"easy"},
+    {"word":"South Korea","hint":"Skincare","decoy":"Japan","difficulty":"easy"},
+    {"word":"Mongolia","hint":"Nomads","decoy":"Kazakhstan","difficulty":"medium","definition":"Big country between Russia and China, land of nomads","decoyDefinition":"Huge Central Asian country of wide open grasslands"},
+    {"word":"Kazakhstan","hint":"Horses","decoy":"Mongolia","difficulty":"hard","definition":"Huge Central Asian country of wide open grasslands","decoyDefinition":"Big country between Russia and China, land of nomads"},
+    {"word":"Fiji","hint":"Lagoon","decoy":"Tahiti","difficulty":"medium","definition":"South Pacific island country with coral reefs","decoyDefinition":"Largest island of French Polynesia, in the South Pacific"},
+    {"word":"Tahiti","hint":"Black Pearls","decoy":"Bora Bora","difficulty":"hard","definition":"Largest island of French Polynesia, in the South Pacific","decoyDefinition":"Small island in French Polynesia, with huts over the water"},
+    {"word":"Maldives","hint":"Honeymoon","decoy":"Bali","difficulty":"medium","definition":"Indian Ocean country of tiny coral islands and water villas","decoyDefinition":"Indonesian island known for temples, rice fields and surfing"},
+    {"word":"Vatican City","hint":"Frescoes","decoy":"Monaco","difficulty":"medium","definition":"Tiny country inside Rome, home of the Pope","decoyDefinition":"Tiny, rich Mediterranean country, famous for its casino"},
+    {"word":"Monaco","hint":"Grand Prix","decoy":"Las Vegas","difficulty":"medium","definition":"Tiny, rich Mediterranean country, famous for its casino"},
+    {"word":"Luxembourg","hint":"Grand Duke","decoy":"Monaco","difficulty":"hard","definition":"Tiny, rich country between France, Belgium and Germany","decoyDefinition":"Tiny, rich Mediterranean country, famous for its casino"},
+    {"word":"Malta","hint":"Knights","decoy":"Cyprus","difficulty":"medium","definition":"Small island country in the Mediterranean, south of Sicily","decoyDefinition":"Island country in the eastern Mediterranean, near Turkey"},
+    {"word":"Cyprus","hint":"Aphrodite","decoy":"Malta","difficulty":"medium","definition":"Island country in the eastern Mediterranean, near Turkey","decoyDefinition":"Small island country in the Mediterranean, south of Sicily"},
+    {"word":"Antarctica","hint":"Research Base","decoy":"Arctic","difficulty":"easy","decoyDefinition":"Frozen region around the North Pole"},
+    {"word":"New York","hint":"Bagels","decoy":"Chicago","difficulty":"easy"},
+    {"word":"Los Angeles","hint":"Traffic Jams","decoy":"Miami","difficulty":"easy"},
+    {"word":"Chicago","hint":"Strong Winds","decoy":"Toronto","difficulty":"easy","decoyDefinition":"Canada's biggest city, home of the CN Tower"},
+    {"word":"San Francisco","hint":"Steep Hills","decoy":"Seattle","difficulty":"easy","decoyDefinition":"Rainy US city in the Northwest, home of the Space Needle"},
+    {"word":"Seattle","hint":"Rainy Days","decoy":"Vancouver","difficulty":"easy","definition":"Rainy US city in the Northwest, home of the Space Needle","decoyDefinition":"Canadian Pacific city, surrounded by sea and mountains"},
+    {"word":"Las Vegas","hint":"Slot Machines","decoy":"Monaco","difficulty":"easy","decoyDefinition":"Tiny, rich Mediterranean country, famous for its casino"},
+    {"word":"Miami","hint":"Palm Trees","decoy":"Los Angeles","difficulty":"easy"},
+    {"word":"Washington DC","hint":"Monuments","decoy":"New York","difficulty":"easy"},
+    {"word":"Boston","hint":"Universities","decoy":"Philadelphia","difficulty":"easy","definition":"Historic US city in Massachusetts, full of universities","decoyDefinition":"US city where the Declaration of Independence was signed"},
+    {"word":"Philadelphia","hint":"Founding Fathers","decoy":"Boston","difficulty":"medium","definition":"US city where the Declaration of Independence was signed","decoyDefinition":"Historic US city in Massachusetts, full of universities"},
+    {"word":"New Orleans","hint":"Jazz","decoy":"Nashville","difficulty":"medium","definition":"Louisiana city famous for jazz and Mardi Gras","decoyDefinition":"Tennessee city known as the home of country music"},
+    {"word":"Nashville","hint":"Cowboy Boots","decoy":"New Orleans","difficulty":"medium","definition":"Tennessee city known as the home of country music","decoyDefinition":"Louisiana city famous for jazz and Mardi Gras"},
+    {"word":"Orlando","hint":"Theme Parks","decoy":"Miami","difficulty":"medium","definition":"Florida city famous for Disney World and other theme parks"},
+    {"word":"Houston","hint":"Astronauts","decoy":"Dallas","difficulty":"medium","definition":"Big Texas city, home of NASA's mission control","decoyDefinition":"Big city in north Texas, known for business and cowboys"},
+    {"word":"Detroit","hint":"Assembly Lines","decoy":"Chicago","difficulty":"medium","definition":"US city in Michigan, famous for making cars"},
+    {"word":"Toronto","hint":"Hockey","decoy":"Montreal","difficulty":"easy","definition":"Canada's biggest city, home of the CN Tower","decoyDefinition":"Canada's second biggest city, mostly French-speaking"},
+    {"word":"Vancouver","hint":"Totem Poles","decoy":"Seattle","difficulty":"medium","definition":"Canadian Pacific city, surrounded by sea and mountains","decoyDefinition":"Rainy US city in the Northwest, home of the Space Needle"},
+    {"word":"Montreal","hint":"Bilingual","decoy":"Toronto","difficulty":"medium","definition":"Canada's second biggest city, mostly French-speaking","decoyDefinition":"Canada's biggest city, home of the CN Tower"},
+    {"word":"Quebec City","hint":"Winter Carnival","decoy":"Montreal","difficulty":"hard","definition":"Old walled city in Canada, capital of Quebec province","decoyDefinition":"Canada's second biggest urban area, mostly French-speaking"},
+    {"word":"Mexico City","hint":"Aztecs","decoy":"Havana","difficulty":"easy","decoyDefinition":"Capital of Cuba, famous for its old American cars"},
+    {"word":"Havana","hint":"Classic Cars","decoy":"Miami","difficulty":"medium","definition":"Capital of Cuba, famous for its old American cars"},
+    {"word":"Cancun","hint":"Spring Break","decoy":"Bahamas","difficulty":"medium","definition":"Mexican beach resort on the Caribbean coast","decoyDefinition":"Island country near Florida, known for clear blue water"},
+    {"word":"London","hint":"Double Decker","decoy":"Paris","difficulty":"easy"},
+    {"word":"Paris","hint":"Romance","decoy":"Rome","difficulty":"easy"},
+    {"word":"Rome","hint":"Scooters","decoy":"Athens","difficulty":"easy","decoyDefinition":"Capital of Greece, home of the ancient Acropolis"},
+    {"word":"Athens","hint":"Philosophers","decoy":"Rome","difficulty":"easy","definition":"Capital of Greece, home of the ancient Acropolis"},
+    {"word":"Venice","hint":"Canals","decoy":"Amsterdam","difficulty":"easy","definition":"Italian city built on water, with canals and gondolas"},
+    {"word":"Amsterdam","hint":"Houseboats","decoy":"Copenhagen","difficulty":"easy","decoyDefinition":"Capital of Denmark, home of the Little Mermaid statue"},
+    {"word":"Berlin","hint":"Techno","decoy":"Munich","difficulty":"easy","decoyDefinition":"Big city in southern Germany, home of Oktoberfest"},
+    {"word":"Munich","hint":"Pretzels","decoy":"Vienna","difficulty":"medium","definition":"Big city in southern Germany, home of Oktoberfest","decoyDefinition":"Capital of Austria, famous for classical music and cafes"},
+    {"word":"Vienna","hint":"Coffee Houses","decoy":"Budapest","difficulty":"medium","definition":"Capital of Austria, famous for classical music and cafes"},
+    {"word":"Prague","hint":"Gothic Spires","decoy":"Budapest","difficulty":"medium","definition":"Capital of the Czech Republic, known for its old castle"},
+    {"word":"Budapest","hint":"Thermal Baths","decoy":"Prague","difficulty":"hard","decoyDefinition":"Capital of the Czech Republic, known for its old castle"},
+    {"word":"Madrid","hint":"Tapas Bars","decoy":"Barcelona","difficulty":"easy"},
+    {"word":"Barcelona","hint":"Mosaics","decoy":"Madrid","difficulty":"easy"},
+    {"word":"Lisbon","hint":"Yellow Trams","decoy":"Barcelona","difficulty":"easy","definition":"Hilly capital of Portugal, on the Atlantic coast"},
+    {"word":"Seville","hint":"Flamenco","decoy":"Valencia","difficulty":"hard","definition":"City in southern Spain, home of flamenco","decoyDefinition":"Spanish city on the east coast, birthplace of paella"},
+    {"word":"Valencia","hint":"Orange Groves","decoy":"Seville","difficulty":"hard","definition":"Spanish city on the east coast, birthplace of paella","decoyDefinition":"City in southern Spain, home of flamenco"},
+    {"word":"Dublin","hint":"Poets","decoy":"Edinburgh","difficulty":"easy","decoyDefinition":"Capital of Scotland, with a castle on a hill"},
+    {"word":"Edinburgh","hint":"Bagpipes","decoy":"Dublin","difficulty":"medium","definition":"Capital of Scotland, with a castle on a hill"},
+    {"word":"Belfast","hint":"Shipyards","decoy":"Dublin","difficulty":"hard","definition":"Capital of Northern Ireland, where the Titanic was built"},
+    {"word":"Liverpool","hint":"Rock Bands","decoy":"Manchester","difficulty":"medium"},
+    {"word":"Manchester","hint":"Football","decoy":"Liverpool","difficulty":"medium"},
+    {"word":"Oxford","hint":"Rowing","decoy":"Cambridge","difficulty":"medium","definition":"English city famous for its very old university","decoyDefinition":"English city with a famous old university, north of London"},
+    {"word":"Cambridge","hint":"Professors","decoy":"Oxford","difficulty":"hard","definition":"English city with a famous old university, north of London","decoyDefinition":"English city famous for its very old university"},
+    {"word":"Moscow","hint":"Fur Hats","decoy":"Saint Petersburg","difficulty":"easy","decoyDefinition":"Russia's second biggest city and old capital, on the Baltic"},
+    {"word":"Saint Petersburg","hint":"White Nights","decoy":"Moscow","difficulty":"medium","definition":"Russia's second biggest city and old capital, on the Baltic"},
+    {"word":"Istanbul","hint":"Bazaars","decoy":"Athens","difficulty":"easy","decoyDefinition":"Capital of Greece, home of the ancient Acropolis"},
+    {"word":"Cairo","hint":"Papyrus","decoy":"Istanbul","difficulty":"easy"},
+    {"word":"Marrakech","hint":"Snake Charmers","decoy":"Cairo","difficulty":"medium","definition":"Moroccan city with famous markets and a busy main square"},
+    {"word":"Casablanca","hint":"Classic Film","decoy":"Marrakech","difficulty":"medium","definition":"Morocco's biggest city, on the Atlantic coast","decoyDefinition":"Moroccan city with famous markets and a busy main square"},
+    {"word":"Timbuktu","hint":"Faraway","decoy":"Casablanca","difficulty":"hard","definition":"Remote desert town in Mali, a symbol of faraway places","decoyDefinition":"Morocco's biggest city, on the Atlantic coast"},
+    {"word":"Dubai","hint":"Luxury Malls","decoy":"Abu Dhabi","difficulty":"easy","decoyDefinition":"Capital of the United Arab Emirates, rich from oil"},
+    {"word":"Tokyo","hint":"Crowded Trains","decoy":"Seoul","difficulty":"easy","decoyDefinition":"Capital of South Korea, a modern high-tech city"},
+    {"word":"Kyoto","hint":"Tea Ceremony","decoy":"Osaka","difficulty":"medium","definition":"Old Japanese capital, full of temples and gardens","decoyDefinition":"Big Japanese city, famous for street food and nightlife"},
+    {"word":"Osaka","hint":"Street Food","decoy":"Kyoto","difficulty":"medium","definition":"Big Japanese city, famous for street food and nightlife","decoyDefinition":"Old Japanese capital, full of temples and gardens"},
+    {"word":"Seoul","hint":"Night Markets","decoy":"Tokyo","difficulty":"easy","definition":"Capital of South Korea, a modern high-tech city"},
+    {"word":"Beijing","hint":"Emperors","decoy":"Shanghai","difficulty":"easy"},
+    {"word":"Shanghai","hint":"Skyscrapers","decoy":"Hong Kong","difficulty":"easy"},
+    {"word":"Bangkok","hint":"Tuk-Tuks","decoy":"Hanoi","difficulty":"easy","decoyDefinition":"Capital of Vietnam, full of motorbikes and lakes"},
+    {"word":"Hanoi","hint":"Motorbikes","decoy":"Bangkok","difficulty":"hard","definition":"Capital of Vietnam, full of motorbikes and lakes"},
+    {"word":"Mumbai","hint":"Film Industry","decoy":"New Delhi","difficulty":"easy","definition":"India's biggest city, home of the Bollywood film industry","decoyDefinition":"Capital of India, in the north of the country"},
+    {"word":"New Delhi","hint":"Rickshaws","decoy":"Mumbai","difficulty":"medium","definition":"Capital of India, in the north of the country","decoyDefinition":"India's biggest city, home of the Bollywood film industry"},
+    {"word":"Goa","hint":"Beach Parties","decoy":"Bali","difficulty":"hard","definition":"Small Indian state famous for beaches and parties","decoyDefinition":"Indonesian island known for temples, rice fields and surfing"},
+    {"word":"Sydney","hint":"Fireworks","decoy":"Melbourne","difficulty":"easy","decoyDefinition":"Australian city known for coffee, trams and sports"},
+    {"word":"Melbourne","hint":"Trams","decoy":"Sydney","difficulty":"medium","definition":"Australian city known for coffee, trams and sports"},
+    {"word":"Auckland","hint":"Sailing","decoy":"Sydney","difficulty":"hard","definition":"Biggest city in New Zealand, built around harbors"},
+    {"word":"Rio de Janeiro","hint":"Samba","decoy":"Sao Paulo","difficulty":"easy","decoyDefinition":"Brazil's biggest city and business center"},
+    {"word":"Sao Paulo","hint":"Megacity","decoy":"Rio de Janeiro","difficulty":"medium","definition":"Brazil's biggest city and business center"},
+    {"word":"Buenos Aires","hint":"Tango","decoy":"Rio de Janeiro","difficulty":"medium","definition":"Capital of Argentina, birthplace of tango"},
+    {"word":"Lima","hint":"Ceviche","decoy":"Bogota","difficulty":"medium","definition":"Capital of Peru, on the Pacific coast","decoyDefinition":"Capital of Colombia, high up in the Andes"},
+    {"word":"Bogota","hint":"Emeralds","decoy":"Lima","difficulty":"hard","definition":"Capital of Colombia, high up in the Andes","decoyDefinition":"Capital of Peru, on the Pacific coast"},
+    {"word":"Cape Town","hint":"Penguins","decoy":"Johannesburg","difficulty":"medium","definition":"South African city below Table Mountain, by the sea","decoyDefinition":"South Africa's biggest city, built on gold mining"},
+    {"word":"Nairobi","hint":"Giraffes","decoy":"Cape Town","difficulty":"hard","definition":"Capital of Kenya, with a wildlife park on its edge","decoyDefinition":"South African city below Table Mountain, by the sea"},
+    {"word":"Lagos","hint":"Street Markets","decoy":"Nairobi","difficulty":"hard","definition":"Nigeria's biggest city, a busy West African port","decoyDefinition":"Capital of Kenya, with a wildlife park on its edge"},
+    {"word":"Reykjavik","hint":"Northern Lights","decoy":"Oslo","difficulty":"medium","definition":"Capital of Iceland, the most northern capital in the world","decoyDefinition":"Capital of Norway, where the Nobel Peace Prize is given"},
+    {"word":"Oslo","hint":"Nobel Prize","decoy":"Stockholm","difficulty":"medium","definition":"Capital of Norway, where the Nobel Peace Prize is given","decoyDefinition":"Capital of Sweden, built on many islands"},
+    {"word":"Stockholm","hint":"Pop Music","decoy":"Copenhagen","difficulty":"medium","definition":"Capital of Sweden, built on many islands","decoyDefinition":"Capital of Denmark, home of the Little Mermaid statue"},
+    {"word":"Copenhagen","hint":"Fairy Tales","decoy":"Stockholm","difficulty":"medium","definition":"Capital of Denmark, home of the Little Mermaid statue","decoyDefinition":"Capital of Sweden, built on many islands"},
+    {"word":"Brussels","hint":"Waffles","decoy":"Amsterdam","difficulty":"medium","definition":"Capital of Belgium and main seat of the EU"},
+    {"word":"Geneva","hint":"Diplomats","decoy":"Zurich","difficulty":"medium","definition":"Swiss city on a lake, home of many UN offices","decoyDefinition":"Switzerland's biggest city, a center of banking"},
+    {"word":"Zurich","hint":"Bankers","decoy":"Geneva","difficulty":"medium","definition":"Switzerland's biggest city, a center of banking","decoyDefinition":"Swiss city on a lake, home of many UN offices"},
+    {"word":"Salzburg","hint":"Mozart","decoy":"Vienna","difficulty":"hard","definition":"Austrian city near the Alps, birthplace of Mozart","decoyDefinition":"Capital of Austria, famous for classical music and cafes"},
+    {"word":"Florence","hint":"Renaissance","decoy":"Venice","difficulty":"medium","definition":"Italian city, birthplace of the Renaissance","decoyDefinition":"Italian city built on water, with canals and gondolas"},
+    {"word":"Milan","hint":"Fashion","decoy":"Paris","difficulty":"easy","definition":"Northern Italian city, a world center of fashion"},
+    {"word":"Naples","hint":"Pizza","decoy":"Rome","difficulty":"medium","definition":"Southern Italian city, birthplace of pizza"},
+    {"word":"Verona","hint":"Balcony","decoy":"Florence","difficulty":"hard","definition":"Italian city where Romeo and Juliet is set","decoyDefinition":"Italian city, birthplace of the Renaissance"},
+    {"word":"Cannes","hint":"Red Carpet","decoy":"Venice","difficulty":"medium","definition":"French seaside town, famous for its film festival","decoyDefinition":"Italian city built on water, with canals and gondolas"},
+    {"word":"Dubrovnik","hint":"City Walls","decoy":"Santorini","difficulty":"hard","definition":"Croatian old town on the sea, with huge stone walls","decoyDefinition":"Greek island with white houses and famous sunsets"},
+    {"word":"Warsaw","hint":"Old Town","decoy":"Prague","difficulty":"medium","definition":"Capital of Poland, rebuilt after World War II","decoyDefinition":"Capital of the Czech Republic, known for its old castle"},
+    {"word":"Hawaii","hint":"Pineapples","decoy":"Fiji","difficulty":"easy","decoyDefinition":"South Pacific island country with coral reefs"},
+    {"word":"Texas","hint":"Rodeo","decoy":"Arizona","difficulty":"easy","decoyDefinition":"Desert US state, home of the Grand Canyon"},
+    {"word":"California","hint":"Surfers","decoy":"Florida","difficulty":"easy"},
+    {"word":"Florida","hint":"Retirees","decoy":"California","difficulty":"easy"},
+    {"word":"Alaska","hint":"Grizzly Bears","decoy":"Siberia","difficulty":"easy","decoyDefinition":"Huge, freezing part of Russia in northern Asia"},
+    {"word":"Arizona","hint":"Cactus","decoy":"Nevada","difficulty":"medium","definition":"Desert US state, home of the Grand Canyon","decoyDefinition":"Desert US state, home of Las Vegas"},
+    {"word":"Nevada","hint":"Alien Sightings","decoy":"Arizona","difficulty":"medium","definition":"Desert US state, home of Las Vegas","decoyDefinition":"Desert US state, home of the Grand Canyon"},
+    {"word":"Kentucky","hint":"Horse Racing","decoy":"Tennessee","difficulty":"medium","definition":"US state famous for horse racing and bourbon","decoyDefinition":"Southern US state, home of Nashville and country music"},
+    {"word":"Louisiana","hint":"Swamps","decoy":"Florida","difficulty":"hard","definition":"Southern US state of swamps, home of New Orleans"},
+    {"word":"Colorado","hint":"Ski Towns","decoy":"Montana","difficulty":"medium","definition":"US state in the Rocky Mountains, known for skiing","decoyDefinition":"Big, wild US state in the north, called Big Sky Country"},
+    {"word":"Siberia","hint":"Permafrost","decoy":"Alaska","difficulty":"medium","definition":"Huge, freezing part of Russia in northern Asia"},
+    {"word":"Silicon Valley","hint":"Startups","decoy":"San Francisco","difficulty":"medium","definition":"Tech area south of San Francisco, home of Apple and Google"},
+    {"word":"Brooklyn","hint":"Hipsters","decoy":"Manhattan","difficulty":"medium","definition":"Trendy part of New York City, famous for its bridge","decoyDefinition":"Central island of New York, full of skyscrapers"},
+    {"word":"Beverly Hills","hint":"Mansions","decoy":"Malibu","difficulty":"medium","definition":"Rich town inside Los Angeles, known for mansions and fancy shops","decoyDefinition":"Beach town near Los Angeles, where many movie stars live"},
+    {"word":"Sicily","hint":"Lemons","decoy":"Sardinia","difficulty":"medium","definition":"Largest Mediterranean island, part of southern Italy","decoyDefinition":"Large Italian island, famous for beaches and clear water"},
+    {"word":"Sardinia","hint":"Turquoise Sea","decoy":"Corsica","difficulty":"hard","definition":"Large Italian island, famous for beaches and clear water","decoyDefinition":"French island in the Mediterranean, birthplace of Napoleon"},
+    {"word":"Corsica","hint":"Napoleon","decoy":"Sardinia","difficulty":"hard","definition":"French island in the Mediterranean, birthplace of Napoleon","decoyDefinition":"Large Italian island, famous for beaches and clear water"},
+    {"word":"Bali","hint":"Yoga Retreat","decoy":"Fiji","difficulty":"medium","definition":"Indonesian island known for temples, rice fields and surfing","decoyDefinition":"South Pacific island country with coral reefs"},
+    {"word":"Santorini","hint":"Sunsets","decoy":"Mykonos","difficulty":"medium","definition":"Greek island with white houses and famous sunsets","decoyDefinition":"Greek party island famous for its windmills"},
+    {"word":"Mykonos","hint":"Windmills","decoy":"Santorini","difficulty":"hard","definition":"Greek party island famous for its windmills","decoyDefinition":"Greek island with white houses and famous sunsets"},
+    {"word":"Crete","hint":"Labyrinth","decoy":"Santorini","difficulty":"medium","definition":"Largest Greek island, home of the ancient Minoans","decoyDefinition":"Greek island with white houses and famous sunsets"},
+    {"word":"Ibiza","hint":"Dance Parties","decoy":"Mallorca","difficulty":"medium","definition":"Spanish island famous for nightclubs and parties","decoyDefinition":"Largest Spanish Balearic island, a popular holiday spot"},
+    {"word":"Mallorca","hint":"Package Holidays","decoy":"Ibiza","difficulty":"medium","definition":"Largest Spanish Balearic island, a popular holiday spot","decoyDefinition":"Spanish island famous for nightclubs and parties"},
+    {"word":"Canary Islands","hint":"Black Sand","decoy":"Hawaii","difficulty":"hard","definition":"Spanish volcanic islands off the coast of northwest Africa"},
+    {"word":"Gibraltar","hint":"Monkeys","decoy":"Malta","difficulty":"hard","definition":"British territory on a rock at the south tip of Spain","decoyDefinition":"Small island country in the Mediterranean, south of Sicily"},
+    {"word":"Galapagos","hint":"Evolution","decoy":"Madagascar","difficulty":"medium","definition":"Pacific islands of Ecuador, famous for giant tortoises","decoyDefinition":"Huge island off southeast Africa, home of lemurs"},
+    {"word":"Easter Island","hint":"Statues","decoy":"Galapagos","difficulty":"medium","definition":"Remote Chilean island in the Pacific, famous for stone heads","decoyDefinition":"Remote part of Ecuador in the Pacific, with giant tortoises"},
+    {"word":"Bora Bora","hint":"Bungalows","decoy":"Maldives","difficulty":"medium","definition":"Small island in French Polynesia, with huts over the water","decoyDefinition":"Indian Ocean country of tiny coral islands and water villas"},
+    {"word":"Borneo","hint":"Orangutans","decoy":"Madagascar","difficulty":"hard","definition":"Huge Asian island shared by three countries, with orangutans","decoyDefinition":"Huge island off southeast Africa, home of lemurs"},
+    {"word":"Tasmania","hint":"Wilderness","decoy":"New Zealand","difficulty":"medium","definition":"Wild island state south of mainland Australia"},
+    {"word":"Patagonia","hint":"Glaciers","decoy":"Alaska","difficulty":"hard","definition":"Wild region at the south end of Argentina and Chile"},
+    {"word":"Lapland","hint":"Reindeer","decoy":"Greenland","difficulty":"medium","definition":"Arctic region in Europe's far north, home of Santa Claus","decoyDefinition":"World's biggest island, mostly covered in ice"},
+    {"word":"Transylvania","hint":"Garlic","decoy":"Bavaria","difficulty":"medium","definition":"Region in Romania, famous as the home of Dracula","decoyDefinition":"Region in southern Germany, home of Munich and beer"},
+    {"word":"Bavaria","hint":"Lederhosen","decoy":"Austria","difficulty":"medium","definition":"Region in southern Germany, home of Munich and beer","decoyDefinition":"Alpine country in Central Europe, capital Vienna"},
+    {"word":"Tuscany","hint":"Rolling Hills","decoy":"Provence","difficulty":"medium","definition":"Region in central Italy, famous for hills and wine","decoyDefinition":"Region in southern France, known for lavender fields"},
+    {"word":"Provence","hint":"Lavender","decoy":"Tuscany","difficulty":"hard","definition":"Region in southern France, known for lavender fields","decoyDefinition":"Region in central Italy, famous for hills and wine"},
+    {"word":"French Riviera","hint":"Yachts","decoy":"Amalfi Coast","difficulty":"hard","definition":"Famous Mediterranean coast of southeast France, with Nice","decoyDefinition":"Steep, beautiful coast in southern Italy, near Naples"},
+    {"word":"San Diego","hint":"Sea Lions","decoy":"Los Angeles","difficulty":"hard","definition":"California city near the Mexican border, known for its zoo"},
+    {"word":"Johannesburg","hint":"Gold Mines","decoy":"Cape Town","difficulty":"medium","definition":"South Africa's biggest city, built on gold mining","decoyDefinition":"South African city below Table Mountain, by the sea"},
+    {"word":"Abu Dhabi","hint":"Falcons","decoy":"Dubai","difficulty":"medium","definition":"Capital of the United Arab Emirates, rich from oil"},
+    {"word":"Kathmandu","hint":"Trekkers","decoy":"Tibet","difficulty":"hard","definition":"Capital of Nepal, a base for Himalayan treks","decoyDefinition":"High Himalayan region of China, known for Buddhist monks"},
+    {"word":"Frankfurt","hint":"Stock Market","decoy":"Munich","difficulty":"hard","definition":"German city of banks and skyscrapers, with a big airport","decoyDefinition":"Big city in southern Germany, home of Oktoberfest"},
+    {"word":"Manhattan","hint":"Yellow Cabs","decoy":"Brooklyn","difficulty":"medium","definition":"Central island of New York, full of skyscrapers","decoyDefinition":"Trendy part of New York City, famous for its bridge"},
+    {"word":"Amalfi Coast","hint":"Cliff Roads","decoy":"French Riviera","difficulty":"hard","definition":"Steep, beautiful coast in southern Italy, near Naples","decoyDefinition":"Rich seaside area in southeast France, with Nice and Cannes"},
+    {"word":"Malibu","hint":"Beach Houses","decoy":"Beverly Hills","difficulty":"medium","definition":"Beach town near Los Angeles, where many movie stars live","decoyDefinition":"Rich town inside Los Angeles, known for mansions and fancy shops"},
+    {"word":"Macau","hint":"Casinos","decoy":"Hong Kong","difficulty":"hard","definition":"Former Portuguese colony in China, famous for casinos"}
   ]
 }

@@ -3,1397 +3,237 @@
   "name": "Vehicles",
   "emoji": "🚗",
   "words": [
-    {
-      "word": "Car",
-      "hint": "Driving Test",
-      "decoy": "Van",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Taxi",
-      "hint": "Fare",
-      "decoy": "Limousine",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Limousine",
-      "hint": "Prom Night",
-      "decoy": "Party Bus",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Convertible",
-      "hint": "Sunglasses",
-      "decoy": "Sports Car",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Sports Car",
-      "hint": "Midlife Crisis",
-      "decoy": "Convertible",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Race Car",
-      "hint": "Sponsors",
-      "decoy": "Go Kart",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Go Kart",
-      "hint": "Birthday Party",
-      "decoy": "Bumper Car",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Bumper Car",
-      "hint": "Fairground",
-      "decoy": "Go Kart",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Minivan",
-      "hint": "Soccer Practice",
-      "decoy": "SUV",
-      "difficulty": "easy"
-    },
-    {
-      "word": "SUV",
-      "hint": "Suburbs",
-      "decoy": "Minivan",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Pickup Truck",
-      "hint": "Country Music",
-      "decoy": "SUV",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Station Wagon",
-      "hint": "Family Vacation",
-      "decoy": "Minivan",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Hatchback",
-      "hint": "City Driving",
-      "decoy": "Sedan",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Sedan",
-      "hint": "Commuter",
-      "decoy": "Hatchback",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Jeep",
-      "hint": "Safari",
-      "decoy": "Dune Buggy",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Dune Buggy",
-      "hint": "Desert",
-      "decoy": "ATV",
-      "difficulty": "medium"
-    },
-    {
-      "word": "ATV",
-      "hint": "Mud",
-      "decoy": "Dirt Bike",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Dirt Bike",
-      "hint": "Jumps",
-      "decoy": "ATV",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Motorcycle",
-      "hint": "Leather Jacket",
-      "decoy": "Moped",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Moped",
-      "hint": "Pizza Delivery",
-      "decoy": "Motorcycle",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Scooter",
-      "hint": "Sidewalk",
-      "decoy": "Skateboard",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Segway",
-      "hint": "Tour Group",
-      "decoy": "Hoverboard",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Hoverboard",
-      "hint": "Balance",
-      "decoy": "Segway",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Bicycle",
-      "hint": "Helmet",
-      "decoy": "Tricycle",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Tricycle",
-      "hint": "Toddler",
-      "decoy": "Bicycle",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Unicycle",
-      "hint": "Circus",
-      "decoy": "Bicycle",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Tandem Bike",
-      "hint": "Couple",
-      "decoy": "Tricycle",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Mountain Bike",
-      "hint": "Trail",
-      "decoy": "BMX",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Skateboard",
-      "hint": "Half Pipe",
-      "decoy": "Scooter",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Longboard",
-      "hint": "Downhill",
-      "decoy": "Skateboard",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Roller Skates",
-      "hint": "Disco",
-      "decoy": "Rollerblades",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Rollerblades",
-      "hint": "Knee Pads",
-      "decoy": "Roller Skates",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Wheelchair",
-      "hint": "Accessibility",
-      "decoy": "Mobility Scooter",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Mobility Scooter",
-      "hint": "Elderly",
-      "decoy": "Wheelchair",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Stroller",
-      "hint": "Diaper Bag",
-      "decoy": "Wheelchair",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Covered Wagon",
-      "hint": "Pioneers",
-      "decoy": "Stagecoach",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Stagecoach",
-      "hint": "Bandits",
-      "decoy": "Covered Wagon",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Carriage",
-      "hint": "Fairy Tale",
-      "decoy": "Stagecoach",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Chariot",
-      "hint": "Gladiator",
-      "decoy": "Carriage",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Sleigh",
-      "hint": "Snowfall",
-      "decoy": "Sled",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Sled",
-      "hint": "Snow Day",
-      "decoy": "Toboggan",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Toboggan",
-      "hint": "Hillside",
-      "decoy": "Sled",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Dog Sled",
-      "hint": "Arctic",
-      "decoy": "Sleigh",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Snowmobile",
-      "hint": "Ski Lodge",
-      "decoy": "Jet Ski",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Snowplow",
-      "hint": "Blizzard",
-      "decoy": "Bulldozer",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Jet Ski",
-      "hint": "Spring Break",
-      "decoy": "Speedboat",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Speedboat",
-      "hint": "Waterskiing",
-      "decoy": "Yacht",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Yacht",
-      "hint": "Millionaire",
-      "decoy": "Cruise Ship",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Cruise Ship",
-      "hint": "Buffet",
-      "decoy": "Ferry",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Ferry",
-      "hint": "Island",
-      "decoy": "Cruise Ship",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Canoe",
-      "hint": "Summer Camp",
-      "decoy": "Kayak",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Kayak",
-      "hint": "Rapids",
-      "decoy": "Canoe",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Rowboat",
-      "hint": "Fishing Trip",
-      "decoy": "Canoe",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Sailboat",
-      "hint": "Breeze",
-      "decoy": "Yacht",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Gondola",
-      "hint": "Romantic",
-      "decoy": "Rowboat",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Raft",
-      "hint": "Castaway",
-      "decoy": "Rowboat",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Pirate Ship",
-      "hint": "Treasure Map",
-      "decoy": "Galleon",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Viking Ship",
-      "hint": "Raiders",
-      "decoy": "Galleon",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Galleon",
-      "hint": "Spanish Gold",
-      "decoy": "Pirate Ship",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Submarine",
-      "hint": "Navy",
-      "decoy": "Battleship",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Warship",
-      "hint": "Admiral",
-      "decoy": "Submarine",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Aircraft Carrier",
-      "hint": "Top Gun",
-      "decoy": "Warship",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Tugboat",
-      "hint": "Harbor",
-      "decoy": "Barge",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Barge",
-      "hint": "Canal",
-      "decoy": "Tugboat",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Cargo Ship",
-      "hint": "Global Trade",
-      "decoy": "Oil Tanker",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Oil Tanker",
-      "hint": "Gas Prices",
-      "decoy": "Cargo Ship",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Steamboat",
-      "hint": "River Cruise",
-      "decoy": "Ferry",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Hovercraft",
-      "hint": "Amphibious",
-      "decoy": "Speedboat",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Lifeboat",
-      "hint": "Titanic",
-      "decoy": "Raft",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Pedal Boat",
-      "hint": "Duck Pond",
-      "decoy": "Rowboat",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Houseboat",
-      "hint": "Amsterdam",
-      "decoy": "Barge",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Fishing Boat",
-      "hint": "Fresh Catch",
-      "decoy": "Tugboat",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Catamaran",
-      "hint": "Caribbean",
-      "decoy": "Sailboat",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Dinghy",
-      "hint": "Outboard Motor",
-      "decoy": "Rowboat",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Airplane",
-      "hint": "Jet Lag",
-      "decoy": "Helicopter",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Private Jet",
-      "hint": "Celebrity",
-      "decoy": "Helicopter",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Fighter Jet",
-      "hint": "Air Show",
-      "decoy": "Stealth Bomber",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Stealth Bomber",
-      "hint": "Invisible",
-      "decoy": "Fighter Jet",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Helicopter",
-      "hint": "News Crew",
-      "decoy": "Airplane",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Glider",
-      "hint": "Updraft",
-      "decoy": "Paraglider",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Hang Glider",
-      "hint": "Cliffside",
-      "decoy": "Paraglider",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Paraglider",
-      "hint": "Mountain Top",
-      "decoy": "Hang Glider",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Hot Air Balloon",
-      "hint": "Sunrise",
-      "decoy": "Blimp",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Blimp",
-      "hint": "Stadium",
-      "decoy": "Hot Air Balloon",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Zeppelin",
-      "hint": "Germany",
-      "decoy": "Blimp",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Seaplane",
-      "hint": "Remote Lake",
-      "decoy": "Airplane",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Biplane",
-      "hint": "World War One",
-      "decoy": "Crop Duster",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Crop Duster",
-      "hint": "Farm Fields",
-      "decoy": "Biplane",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Concorde",
-      "hint": "Sonic Boom",
-      "decoy": "Private Jet",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Air Force One",
-      "hint": "President",
-      "decoy": "Private Jet",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Space Shuttle",
-      "hint": "NASA",
-      "decoy": "Rocket",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Rocket",
-      "hint": "Countdown",
-      "decoy": "Space Shuttle",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Moon Lander",
-      "hint": "Apollo",
-      "decoy": "Mars Rover",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Mars Rover",
-      "hint": "Red Dust",
-      "decoy": "Moon Lander",
-      "difficulty": "medium"
-    },
-    {
-      "word": "UFO",
-      "hint": "Conspiracy",
-      "decoy": "Spaceship",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Spaceship",
-      "hint": "Warp Speed",
-      "decoy": "UFO",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Flying Carpet",
-      "hint": "Arabian Nights",
-      "decoy": "Broomstick",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Broomstick",
-      "hint": "Halloween",
-      "decoy": "Flying Carpet",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Jetpack",
-      "hint": "Spy Gadget",
-      "decoy": "Hoverboard",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Flying Car",
-      "hint": "Future City",
-      "decoy": "Jetpack",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Train",
-      "hint": "Platform",
-      "decoy": "Subway",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Subway",
-      "hint": "Rush Hour",
-      "decoy": "Tram",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Tram",
-      "hint": "Overhead Wires",
-      "decoy": "Bus",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Monorail",
-      "hint": "Futuristic",
-      "decoy": "Tram",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Cable Car",
-      "hint": "Steep Hills",
-      "decoy": "Tram",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Ski Lift",
-      "hint": "Snowboarder",
-      "decoy": "Cable Car",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Steam Engine",
-      "hint": "Coal",
-      "decoy": "Bullet Train",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Bullet Train",
-      "hint": "Japan",
-      "decoy": "Monorail",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Freight Train",
-      "hint": "Graffiti",
-      "decoy": "Cargo Ship",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Caboose",
-      "hint": "Tail End",
-      "decoy": "Steam Engine",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Bus",
-      "hint": "Timetable",
-      "decoy": "Tram",
-      "difficulty": "easy"
-    },
-    {
-      "word": "School Bus",
-      "hint": "Field Trip",
-      "decoy": "Minibus",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Double Decker Bus",
-      "hint": "Sightseeing",
-      "decoy": "Tram",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Minibus",
-      "hint": "Hotel Shuttle",
-      "decoy": "Van",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Tour Bus",
-      "hint": "Rock Band",
-      "decoy": "Motorhome",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Motorhome",
-      "hint": "Campsite",
-      "decoy": "Camper Van",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Camper Van",
-      "hint": "Road Trip",
-      "decoy": "Motorhome",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Ice Cream Van",
-      "hint": "Jingle",
-      "decoy": "Food Truck",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Food Truck",
-      "hint": "Street Festival",
-      "decoy": "Ice Cream Van",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Fire Truck",
-      "hint": "Dalmatian",
-      "decoy": "Ambulance",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Ambulance",
-      "hint": "Emergency",
-      "decoy": "Fire Truck",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Police Car",
-      "hint": "Speeding Ticket",
-      "decoy": "Ambulance",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Tow Truck",
-      "hint": "Breakdown",
-      "decoy": "Police Car",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Garbage Truck",
-      "hint": "Recycling",
-      "decoy": "Street Sweeper",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Street Sweeper",
-      "hint": "Brushes",
-      "decoy": "Garbage Truck",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Cement Mixer",
-      "hint": "Foundation",
-      "decoy": "Dump Truck",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Dump Truck",
-      "hint": "Gravel",
-      "decoy": "Cement Mixer",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Bulldozer",
-      "hint": "Demolition",
-      "decoy": "Excavator",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Excavator",
-      "hint": "Trench",
-      "decoy": "Bulldozer",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Backhoe",
-      "hint": "Ditch",
-      "decoy": "Excavator",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Steamroller",
-      "hint": "Asphalt",
-      "decoy": "Bulldozer",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Forklift",
-      "hint": "Warehouse",
-      "decoy": "Bulldozer",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Cherry Picker",
-      "hint": "Power Lines",
-      "decoy": "Forklift",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Tractor",
-      "hint": "Farmer",
-      "decoy": "Combine Harvester",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Combine Harvester",
-      "hint": "Wheat",
-      "decoy": "Tractor",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Golf Cart",
-      "hint": "Country Club",
-      "decoy": "Go Kart",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Zamboni",
-      "hint": "Ice Rink",
-      "decoy": "Snowplow",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Monster Truck",
-      "hint": "Stunt Show",
-      "decoy": "Dune Buggy",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Tank",
-      "hint": "Camouflage",
-      "decoy": "Armored Truck",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Armored Truck",
-      "hint": "Bank Heist",
-      "decoy": "Police Car",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Delivery Van",
-      "hint": "Online Shopping",
-      "decoy": "Mail Truck",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Mail Truck",
-      "hint": "Stamps",
-      "decoy": "Delivery Van",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Van",
-      "hint": "Moving Day",
-      "decoy": "Pickup Truck",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Moving Truck",
-      "hint": "New Apartment",
-      "decoy": "Van",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Truck",
-      "hint": "Diesel",
-      "decoy": "Van",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Rickshaw",
-      "hint": "Tourist Ride",
-      "decoy": "Tuk Tuk",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Tuk Tuk",
-      "hint": "Thailand",
-      "decoy": "Rickshaw",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Hearse",
-      "hint": "Mourning",
-      "decoy": "Limousine",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Popemobile",
-      "hint": "Bulletproof",
-      "decoy": "Limousine",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Batmobile",
-      "hint": "Superhero",
-      "decoy": "Sports Car",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Ferrari",
-      "hint": "Red Paint",
-      "decoy": "Lamborghini",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Lamborghini",
-      "hint": "Bedroom Poster",
-      "decoy": "Ferrari",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Tesla",
-      "hint": "Charging Station",
-      "decoy": "Prius",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Prius",
-      "hint": "Fuel Economy",
-      "decoy": "Tesla",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Volkswagen Beetle",
-      "hint": "Hippie",
-      "decoy": "Mini Cooper",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Mini Cooper",
-      "hint": "Union Jack",
-      "decoy": "Volkswagen Beetle",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Smart Car",
-      "hint": "Parallel Parking",
-      "decoy": "Mini Cooper",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Rolls Royce",
-      "hint": "Chauffeur",
-      "decoy": "Limousine",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Model T",
-      "hint": "Assembly Line",
-      "decoy": "Vintage Car",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Vintage Car",
-      "hint": "Collector",
-      "decoy": "Model T",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Lowrider",
-      "hint": "Bouncing",
-      "decoy": "Convertible",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Hot Rod",
-      "hint": "Flame Decals",
-      "decoy": "Muscle Car",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Muscle Car",
-      "hint": "V8 Engine",
-      "decoy": "Hot Rod",
-      "difficulty": "medium"
-    },
-    {
-      "word": "DeLorean",
-      "hint": "Time Travel",
-      "decoy": "Batmobile",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Self-Driving Car",
-      "hint": "Sensors",
-      "decoy": "Tesla",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Sidecar",
-      "hint": "Goggles",
-      "decoy": "Motorcycle",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Penny Farthing",
-      "hint": "Victorian",
-      "decoy": "Unicycle",
-      "difficulty": "hard"
-    },
-    {
-      "word": "E-Bike",
-      "hint": "Battery",
-      "decoy": "Moped",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Party Bus",
-      "hint": "Night Out",
-      "decoy": "Limousine",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Soapbox Car",
-      "hint": "Downhill Race",
-      "decoy": "Go Kart",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Riding Mower",
-      "hint": "Big Lawn",
-      "decoy": "Golf Cart",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Ocean Liner",
-      "hint": "Transatlantic",
-      "decoy": "Cruise Ship",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Dragon Boat",
-      "hint": "Drummer",
-      "decoy": "Canoe",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Maglev",
-      "hint": "Floating",
-      "decoy": "Bullet Train",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Mine Cart",
-      "hint": "Gold Rush",
-      "decoy": "Roller Coaster",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Orient Express",
-      "hint": "Detective Novel",
-      "decoy": "Steam Engine",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Steering Wheel",
-      "hint": "Road Rage",
-      "decoy": "Handlebars",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Seat Belt",
-      "hint": "Turbulence",
-      "decoy": "Airbag",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Airbag",
-      "hint": "Crash Test",
-      "decoy": "Seat Belt",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Windshield",
-      "hint": "Bug Splat",
-      "decoy": "Sunroof",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Windshield Wiper",
-      "hint": "Rainstorm",
-      "decoy": "Headlights",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Headlights",
-      "hint": "Night Drive",
-      "decoy": "Turn Signal",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Turn Signal",
-      "hint": "Lane Change",
-      "decoy": "Brake Lights",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Car Horn",
-      "hint": "Traffic Jam",
-      "decoy": "Siren",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Rearview Mirror",
-      "hint": "Fuzzy Dice",
-      "decoy": "Windshield",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Sunroof",
-      "hint": "Stargazing",
-      "decoy": "Convertible",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Gear Shift",
-      "hint": "Manual",
-      "decoy": "Handbrake",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Handbrake",
-      "hint": "Hill Start",
-      "decoy": "Gear Shift",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Spare Tire",
-      "hint": "Puncture",
-      "decoy": "Hubcap",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Hubcap",
-      "hint": "Pothole",
-      "decoy": "Spare Tire",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Engine",
-      "hint": "Oil Change",
-      "decoy": "Car Battery",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Exhaust Pipe",
-      "hint": "Pollution",
-      "decoy": "Muffler",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Car Battery",
-      "hint": "Jump Start",
-      "decoy": "Spark Plug",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Gas Pedal",
-      "hint": "Lead Foot",
-      "decoy": "Brakes",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Brakes",
-      "hint": "Screeching",
-      "decoy": "Gas Pedal",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Speedometer",
-      "hint": "Dashboard",
-      "decoy": "Fuel Gauge",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Fuel Gauge",
-      "hint": "Running Low",
-      "decoy": "Speedometer",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Odometer",
-      "hint": "Used Car Sale",
-      "decoy": "Speedometer",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Glove Box",
-      "hint": "Insurance Papers",
-      "decoy": "Cup Holder",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Cup Holder",
-      "hint": "Drive Thru",
-      "decoy": "Glove Box",
-      "difficulty": "medium"
-    },
-    {
-      "word": "License Plate",
-      "hint": "Registration",
-      "decoy": "Bumper Sticker",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Bumper Sticker",
-      "hint": "Slogan",
-      "decoy": "License Plate",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Car Seat",
-      "hint": "Baby Shower",
-      "decoy": "Stroller",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Cruise Control",
-      "hint": "Long Highway",
-      "decoy": "Autopilot",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Autopilot",
-      "hint": "Long Flight",
-      "decoy": "Cruise Control",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Cockpit",
-      "hint": "Captain",
-      "decoy": "Dashboard",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Propeller",
-      "hint": "Spin",
-      "decoy": "Jet Engine",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Jet Engine",
-      "hint": "Thrust",
-      "decoy": "Propeller",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Landing Gear",
-      "hint": "Touchdown",
-      "decoy": "Propeller",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Ejection Seat",
-      "hint": "Fighter Pilot",
-      "decoy": "Parachute",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Sail",
-      "hint": "Canvas",
-      "decoy": "Mast",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Anchor",
-      "hint": "Tattoo",
-      "decoy": "Rudder",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Rudder",
-      "hint": "Steering",
-      "decoy": "Propeller",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Mast",
-      "hint": "Lookout",
-      "decoy": "Sail",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Life Jacket",
-      "hint": "Safety Demo",
-      "decoy": "Lifeboat",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Oar",
-      "hint": "Blisters",
-      "decoy": "Paddle",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Periscope",
-      "hint": "Spying",
-      "decoy": "Sonar",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Handlebars",
-      "hint": "Mustache",
-      "decoy": "Steering Wheel",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Kickstand",
-      "hint": "Lean",
-      "decoy": "Training Wheels",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Training Wheels",
-      "hint": "Wobbly",
-      "decoy": "Tricycle",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Bike Lock",
-      "hint": "Lamp Post",
-      "decoy": "Kickstand",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Traffic Light",
-      "hint": "Intersection",
-      "decoy": "Stop Sign",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Stop Sign",
-      "hint": "Crossroads",
-      "decoy": "Traffic Light",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Speed Bump",
-      "hint": "School Zone",
-      "decoy": "Pothole",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Pothole",
-      "hint": "Road Repair",
-      "decoy": "Speed Bump",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Roundabout",
-      "hint": "Missed Exit",
-      "decoy": "Traffic Light",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Crosswalk",
-      "hint": "Pedestrians",
-      "decoy": "Traffic Light",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Traffic Cone",
-      "hint": "Detour",
-      "decoy": "Speed Bump",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Parking Meter",
-      "hint": "Loose Change",
-      "decoy": "Speed Camera",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Speed Camera",
-      "hint": "Flash",
-      "decoy": "Traffic Light",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Toll Booth",
-      "hint": "Exact Change",
-      "decoy": "Parking Meter",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Railroad Crossing",
-      "hint": "Flashing Lights",
-      "decoy": "Traffic Light",
-      "difficulty": "medium"
-    }
+    {"word":"Car","hint":"Driving Test","decoy":"Van","difficulty":"easy"},
+    {"word":"Taxi","hint":"Fare","decoy":"Limousine","difficulty":"easy"},
+    {"word":"Limousine","hint":"Prom Night","decoy":"Party Bus","difficulty":"medium"},
+    {"word":"Convertible","hint":"Sunglasses","decoy":"Sports Car","difficulty":"easy","definition":"Car whose roof folds down for open-air driving"},
+    {"word":"Sports Car","hint":"Midlife Crisis","decoy":"Convertible","difficulty":"easy","decoyDefinition":"Vehicle whose roof folds down for open-air driving"},
+    {"word":"Race Car","hint":"Sponsors","decoy":"Go Kart","difficulty":"easy","decoyDefinition":"Small low open vehicle driven on tracks for fun"},
+    {"word":"Go Kart","hint":"Birthday Party","decoy":"Bumper Car","difficulty":"easy","definition":"Small low open car raced on tracks for fun","decoyDefinition":"Small electric ride at a fair where you crash into others"},
+    {"word":"Bumper Car","hint":"Fairground","decoy":"Go Kart","difficulty":"easy","definition":"Small electric ride at a fair where you crash into others","decoyDefinition":"Small low open vehicle driven on tracks for fun"},
+    {"word":"Minivan","hint":"Soccer Practice","decoy":"SUV","difficulty":"easy","definition":"Tall family car with sliding doors and many seats","decoyDefinition":"Big tall car, often with four-wheel drive"},
+    {"word":"SUV","hint":"Suburbs","decoy":"Minivan","difficulty":"easy","definition":"Big tall car, often with four-wheel drive","decoyDefinition":"Tall family car with sliding doors and many seats"},
+    {"word":"Pickup Truck","hint":"Country Music","decoy":"SUV","difficulty":"easy","definition":"Truck with an open cargo bed at the back","decoyDefinition":"Big tall car, often with four-wheel drive"},
+    {"word":"Station Wagon","hint":"Family Vacation","decoy":"Minivan","difficulty":"medium","definition":"Long family car with a big cargo space behind the seats","decoyDefinition":"Tall family car with sliding doors and many seats"},
+    {"word":"Hatchback","hint":"City Driving","decoy":"Sedan","difficulty":"hard","definition":"Small car with a rear door that opens upward","decoyDefinition":"Common car with four doors and a separate trunk"},
+    {"word":"Sedan","hint":"Commuter","decoy":"Hatchback","difficulty":"medium","definition":"Common car with four doors and a separate trunk","decoyDefinition":"Small car with a rear door that opens upward"},
+    {"word":"Jeep","hint":"Safari","decoy":"Dune Buggy","difficulty":"easy","decoyDefinition":"Light open car with big tires for driving on sand"},
+    {"word":"Dune Buggy","hint":"Desert","decoy":"ATV","difficulty":"medium","definition":"Light open car with big tires for driving on sand","decoyDefinition":"Four-wheeled off-road vehicle you ride like a motorbike"},
+    {"word":"ATV","hint":"Mud","decoy":"Dirt Bike","difficulty":"medium","definition":"Four-wheeled off-road vehicle you ride like a motorbike","decoyDefinition":"Light motorcycle made for riding off-road on rough tracks"},
+    {"word":"Dirt Bike","hint":"Jumps","decoy":"ATV","difficulty":"medium","definition":"Light motorcycle made for riding off-road on rough tracks","decoyDefinition":"Four-wheeled off-road vehicle you ride like a motorbike"},
+    {"word":"Motorcycle","hint":"Leather Jacket","decoy":"Moped","difficulty":"easy","decoyDefinition":"Light low-powered motorbike for short city trips"},
+    {"word":"Moped","hint":"Pizza Delivery","decoy":"Motorcycle","difficulty":"medium","definition":"Light low-powered motorbike for short city trips"},
+    {"word":"Scooter","hint":"Sidewalk","decoy":"Skateboard","difficulty":"easy","definition":"Board with handlebars that you push along with one foot"},
+    {"word":"Segway","hint":"Tour Group","decoy":"Hoverboard","difficulty":"medium","definition":"Self-balancing two-wheeled standing vehicle with a handle","decoyDefinition":"Self-balancing board with two wheels that you stand on"},
+    {"word":"Hoverboard","hint":"Balance","decoy":"Segway","difficulty":"medium","definition":"Self-balancing board with two wheels that you stand on","decoyDefinition":"Self-balancing two-wheeled standing vehicle with a handle"},
+    {"word":"Bicycle","hint":"Helmet","decoy":"Tricycle","difficulty":"easy","decoyDefinition":"Three-wheeled pedal vehicle, often for small children"},
+    {"word":"Tricycle","hint":"Toddler","decoy":"Bicycle","difficulty":"easy","definition":"Three-wheeled pedal vehicle, often for small children"},
+    {"word":"Unicycle","hint":"Circus","decoy":"Bicycle","difficulty":"easy","definition":"One-wheeled pedal vehicle ridden by balancing"},
+    {"word":"Tandem Bike","hint":"Couple","decoy":"Tricycle","difficulty":"hard","definition":"Bike for two riders, one sitting behind the other","decoyDefinition":"Three-wheeled pedal vehicle, often for small children"},
+    {"word":"Mountain Bike","hint":"Trail","decoy":"BMX","difficulty":"medium","decoyDefinition":"Small sturdy bicycle for stunts and dirt racing"},
+    {"word":"Skateboard","hint":"Half Pipe","decoy":"Scooter","difficulty":"easy","decoyDefinition":"Platform on wheels with handlebars, pushed with one foot"},
+    {"word":"Longboard","hint":"Downhill","decoy":"Skateboard","difficulty":"hard","definition":"Long skateboard for cruising and riding downhill"},
+    {"word":"Roller Skates","hint":"Disco","decoy":"Rollerblades","difficulty":"medium","decoyDefinition":"Boots with wheels set in one straight line, for gliding"},
+    {"word":"Rollerblades","hint":"Knee Pads","decoy":"Roller Skates","difficulty":"medium","definition":"Skates with wheels in one straight line"},
+    {"word":"Wheelchair","hint":"Accessibility","decoy":"Mobility Scooter","difficulty":"easy","decoyDefinition":"Small electric vehicle for people who have trouble walking"},
+    {"word":"Mobility Scooter","hint":"Elderly","decoy":"Wheelchair","difficulty":"medium","definition":"Small electric vehicle for people who have trouble walking"},
+    {"word":"Stroller","hint":"Diaper Bag","decoy":"Wheelchair","difficulty":"easy","definition":"Small wheeled chair for pushing a baby around"},
+    {"word":"Covered Wagon","hint":"Pioneers","decoy":"Stagecoach","difficulty":"medium","definition":"Horse-drawn wagon with a cloth cover, used by US settlers","decoyDefinition":"Old horse-drawn coach that carried passengers between towns"},
+    {"word":"Stagecoach","hint":"Bandits","decoy":"Covered Wagon","difficulty":"medium","definition":"Old horse-drawn coach that carried passengers between towns","decoyDefinition":"Horse-drawn wagon with a cloth cover, used by US settlers"},
+    {"word":"Carriage","hint":"Fairy Tale","decoy":"Stagecoach","difficulty":"medium","definition":"Elegant horse-drawn passenger vehicle with four wheels","decoyDefinition":"Old horse-drawn coach that carried passengers between towns"},
+    {"word":"Chariot","hint":"Gladiator","decoy":"Carriage","difficulty":"medium","definition":"Two-wheeled horse-drawn cart used in ancient races and wars","decoyDefinition":"Elegant horse-drawn passenger vehicle with four wheels"},
+    {"word":"Sleigh","hint":"Snowfall","decoy":"Sled","difficulty":"easy","definition":"Large sled pulled by horses or reindeer over snow","decoyDefinition":"Small vehicle on runners for sliding down snowy hills"},
+    {"word":"Sled","hint":"Snow Day","decoy":"Toboggan","difficulty":"easy","definition":"Small vehicle on runners for sliding down snowy hills","decoyDefinition":"Long flat wooden board with a curled front, for snowy hills"},
+    {"word":"Toboggan","hint":"Hillside","decoy":"Sled","difficulty":"hard","definition":"Long flat wooden sled for sliding down snowy hills","decoyDefinition":"Small vehicle on runners for sliding down snowy hills"},
+    {"word":"Dog Sled","hint":"Arctic","decoy":"Sleigh","difficulty":"easy","definition":"Sled pulled by a team of dogs over snow","decoyDefinition":"Large snow vehicle on runners, pulled by horses or reindeer"},
+    {"word":"Snowmobile","hint":"Ski Lodge","decoy":"Jet Ski","difficulty":"easy","definition":"Motor vehicle on skis for driving over snow"},
+    {"word":"Snowplow","hint":"Blizzard","decoy":"Bulldozer","difficulty":"medium","definition":"Truck with a big front blade that pushes snow off roads","decoyDefinition":"Heavy tracked machine with a wide front blade to push earth"},
+    {"word":"Jet Ski","hint":"Spring Break","decoy":"Speedboat","difficulty":"easy"},
+    {"word":"Speedboat","hint":"Waterskiing","decoy":"Yacht","difficulty":"easy"},
+    {"word":"Yacht","hint":"Millionaire","decoy":"Cruise Ship","difficulty":"easy"},
+    {"word":"Cruise Ship","hint":"Buffet","decoy":"Ferry","difficulty":"easy","decoyDefinition":"Boat that regularly carries people and cars across water"},
+    {"word":"Ferry","hint":"Island","decoy":"Cruise Ship","difficulty":"easy","definition":"Boat that regularly carries people and cars across water"},
+    {"word":"Canoe","hint":"Summer Camp","decoy":"Kayak","difficulty":"easy","definition":"Narrow open boat moved with a single-bladed paddle"},
+    {"word":"Kayak","hint":"Rapids","decoy":"Canoe","difficulty":"easy","decoyDefinition":"Narrow open boat moved with a single-bladed paddle"},
+    {"word":"Rowboat","hint":"Fishing Trip","decoy":"Canoe","difficulty":"easy","definition":"Small boat you move by pulling two oars","decoyDefinition":"Narrow open boat moved with a single-bladed paddle"},
+    {"word":"Sailboat","hint":"Breeze","decoy":"Yacht","difficulty":"easy"},
+    {"word":"Gondola","hint":"Romantic","decoy":"Rowboat","difficulty":"medium","definition":"Long flat Venetian boat rowed with one oar","decoyDefinition":"Small boat you move by pulling two oars"},
+    {"word":"Raft","hint":"Castaway","decoy":"Rowboat","difficulty":"easy","definition":"Flat floating platform, often of logs tied together","decoyDefinition":"Small boat you move by pulling two oars"},
+    {"word":"Pirate Ship","hint":"Treasure Map","decoy":"Galleon","difficulty":"easy","decoyDefinition":"Large old sailing vessel from the 1500s and 1600s"},
+    {"word":"Viking Ship","hint":"Raiders","decoy":"Galleon","difficulty":"medium","decoyDefinition":"Large old sailing vessel from the 1500s and 1600s"},
+    {"word":"Galleon","hint":"Spanish Gold","decoy":"Pirate Ship","difficulty":"hard","definition":"Large old sailing ship from the 1500s and 1600s"},
+    {"word":"Submarine","hint":"Navy","decoy":"Battleship","difficulty":"easy","decoyDefinition":"Huge navy ship with big guns"},
+    {"word":"Warship","hint":"Admiral","decoy":"Submarine","difficulty":"medium"},
+    {"word":"Aircraft Carrier","hint":"Top Gun","decoy":"Warship","difficulty":"medium","definition":"Huge navy ship with a deck where planes take off and land"},
+    {"word":"Tugboat","hint":"Harbor","decoy":"Barge","difficulty":"medium","definition":"Small strong boat that pulls or pushes big ships","decoyDefinition":"Flat boat that carries goods on rivers and canals"},
+    {"word":"Barge","hint":"Canal","decoy":"Tugboat","difficulty":"medium","definition":"Flat boat that carries goods on rivers and canals","decoyDefinition":"Small strong boat that pulls or pushes big ships"},
+    {"word":"Cargo Ship","hint":"Global Trade","decoy":"Oil Tanker","difficulty":"medium","definition":"Large ship that carries goods across the sea","decoyDefinition":"Huge vessel that carries oil across the sea"},
+    {"word":"Oil Tanker","hint":"Gas Prices","decoy":"Cargo Ship","difficulty":"hard","definition":"Huge ship that carries oil across the sea","decoyDefinition":"Large ship that carries goods across the sea"},
+    {"word":"Steamboat","hint":"River Cruise","decoy":"Ferry","difficulty":"medium","definition":"Old boat powered by steam, often with a big paddle wheel","decoyDefinition":"Boat that regularly carries people and cars across water"},
+    {"word":"Hovercraft","hint":"Amphibious","decoy":"Speedboat","difficulty":"medium","definition":"Vehicle that floats on a cushion of air over land or water"},
+    {"word":"Lifeboat","hint":"Titanic","decoy":"Raft","difficulty":"easy","definition":"Small emergency boat for escaping a sinking ship","decoyDefinition":"Flat floating platform, often of logs tied together"},
+    {"word":"Pedal Boat","hint":"Duck Pond","decoy":"Rowboat","difficulty":"medium","definition":"Small boat you move by pedaling with your feet","decoyDefinition":"Small open vessel you move by pulling two oars"},
+    {"word":"Houseboat","hint":"Amsterdam","decoy":"Barge","difficulty":"medium","definition":"Boat that people live on, usually on a river or canal","decoyDefinition":"Flat boat that carries goods on rivers and canals"},
+    {"word":"Fishing Boat","hint":"Fresh Catch","decoy":"Tugboat","difficulty":"medium","decoyDefinition":"Small strong vessel that pulls or pushes big ships"},
+    {"word":"Catamaran","hint":"Caribbean","decoy":"Sailboat","difficulty":"medium","definition":"Boat with two parallel hulls side by side"},
+    {"word":"Dinghy","hint":"Outboard Motor","decoy":"Rowboat","difficulty":"hard","definition":"Small inflatable or rowing boat, often tied to a larger one","decoyDefinition":"Small boat you move by pulling two oars"},
+    {"word":"Airplane","hint":"Jet Lag","decoy":"Helicopter","difficulty":"easy"},
+    {"word":"Private Jet","hint":"Celebrity","decoy":"Helicopter","difficulty":"easy"},
+    {"word":"Fighter Jet","hint":"Air Show","decoy":"Stealth Bomber","difficulty":"easy","decoyDefinition":"Military plane that is hard to see on radar and drops bombs"},
+    {"word":"Stealth Bomber","hint":"Invisible","decoy":"Fighter Jet","difficulty":"hard","definition":"Military plane that is hard to see on radar and drops bombs"},
+    {"word":"Helicopter","hint":"News Crew","decoy":"Airplane","difficulty":"easy"},
+    {"word":"Glider","hint":"Updraft","decoy":"Paraglider","difficulty":"medium","definition":"Light plane with no engine that flies on rising air","decoyDefinition":"Soft parachute-like wing for flying from hills"},
+    {"word":"Hang Glider","hint":"Cliffside","decoy":"Paraglider","difficulty":"medium","definition":"Big triangle-shaped wing that a pilot hangs under to fly","decoyDefinition":"Soft parachute-like wing for flying from hills"},
+    {"word":"Paraglider","hint":"Mountain Top","decoy":"Hang Glider","difficulty":"hard","definition":"Soft parachute-like wing for flying from hills","decoyDefinition":"Big triangle-shaped wing that a pilot hangs under to fly"},
+    {"word":"Hot Air Balloon","hint":"Sunrise","decoy":"Blimp","difficulty":"easy","decoyDefinition":"Slow gas-filled airship, often used for advertising"},
+    {"word":"Blimp","hint":"Stadium","decoy":"Hot Air Balloon","difficulty":"medium","definition":"Slow gas-filled airship, often used for advertising"},
+    {"word":"Zeppelin","hint":"Germany","decoy":"Blimp","difficulty":"hard","definition":"Large rigid German airship from the early 1900s","decoyDefinition":"Slow gas-filled airship, often used for advertising"},
+    {"word":"Seaplane","hint":"Remote Lake","decoy":"Airplane","difficulty":"hard","definition":"Plane that can take off from and land on water"},
+    {"word":"Biplane","hint":"World War One","decoy":"Crop Duster","difficulty":"hard","definition":"Old plane with two wings, one above the other","decoyDefinition":"Low-flying plane that sprays chemicals on farm fields"},
+    {"word":"Crop Duster","hint":"Farm Fields","decoy":"Biplane","difficulty":"hard","definition":"Low-flying plane that sprays chemicals on farm fields","decoyDefinition":"Old plane with two wings, one above the other"},
+    {"word":"Concorde","hint":"Sonic Boom","decoy":"Private Jet","difficulty":"hard","definition":"Retired supersonic British-French passenger jet"},
+    {"word":"Air Force One","hint":"President","decoy":"Private Jet","difficulty":"hard","definition":"Plane that carries the US President"},
+    {"word":"Space Shuttle","hint":"NASA","decoy":"Rocket","difficulty":"easy"},
+    {"word":"Rocket","hint":"Countdown","decoy":"Space Shuttle","difficulty":"easy"},
+    {"word":"Moon Lander","hint":"Apollo","decoy":"Mars Rover","difficulty":"medium","definition":"Spacecraft that landed astronauts on the moon","decoyDefinition":"Robot vehicle that drives around exploring Mars"},
+    {"word":"Mars Rover","hint":"Red Dust","decoy":"Moon Lander","difficulty":"medium","definition":"Robot vehicle that drives around exploring Mars","decoyDefinition":"Spacecraft that landed astronauts on the moon"},
+    {"word":"UFO","hint":"Conspiracy","decoy":"Spaceship","difficulty":"easy"},
+    {"word":"Spaceship","hint":"Warp Speed","decoy":"UFO","difficulty":"easy"},
+    {"word":"Flying Carpet","hint":"Arabian Nights","decoy":"Broomstick","difficulty":"medium","decoyDefinition":"Witch's magic broom that she flies on"},
+    {"word":"Broomstick","hint":"Halloween","decoy":"Flying Carpet","difficulty":"easy","definition":"Witch's magic broom that she flies on"},
+    {"word":"Jetpack","hint":"Spy Gadget","decoy":"Hoverboard","difficulty":"medium","definition":"Backpack with small engines that lets a person fly","decoyDefinition":"Self-balancing board with two wheels that you stand on"},
+    {"word":"Flying Car","hint":"Future City","decoy":"Jetpack","difficulty":"medium","decoyDefinition":"Backpack with small engines that lets a person fly"},
+    {"word":"Train","hint":"Platform","decoy":"Subway","difficulty":"easy","decoyDefinition":"Underground railway in a city"},
+    {"word":"Subway","hint":"Rush Hour","decoy":"Tram","difficulty":"easy","definition":"Underground train system in a city","decoyDefinition":"Electric train that runs on tracks along city streets"},
+    {"word":"Tram","hint":"Overhead Wires","decoy":"Bus","difficulty":"easy","definition":"Electric train that runs on tracks along city streets"},
+    {"word":"Monorail","hint":"Futuristic","decoy":"Tram","difficulty":"easy","definition":"Train that runs on a single raised rail","decoyDefinition":"Electric train that runs on tracks along city streets"},
+    {"word":"Cable Car","hint":"Steep Hills","decoy":"Tram","difficulty":"easy","definition":"Car pulled up steep hills by a moving steel cable","decoyDefinition":"Electric train that runs on tracks along city streets"},
+    {"word":"Ski Lift","hint":"Snowboarder","decoy":"Cable Car","difficulty":"easy","decoyDefinition":"Car pulled up steep hills by a moving steel cable"},
+    {"word":"Steam Engine","hint":"Coal","decoy":"Bullet Train","difficulty":"medium","definition":"Old train engine powered by steam from burning coal","decoyDefinition":"Very fast passenger train, first built in Japan"},
+    {"word":"Bullet Train","hint":"Japan","decoy":"Monorail","difficulty":"medium","definition":"Very fast passenger train, first built in Japan","decoyDefinition":"Railway that runs on a single raised rail"},
+    {"word":"Freight Train","hint":"Graffiti","decoy":"Cargo Ship","difficulty":"medium","definition":"Long train that carries goods, not people","decoyDefinition":"Large ship that carries goods across the sea"},
+    {"word":"Caboose","hint":"Tail End","decoy":"Steam Engine","difficulty":"hard","definition":"Crew car at the very back of a freight train","decoyDefinition":"Old train engine powered by steam from burning coal"},
+    {"word":"Bus","hint":"Timetable","decoy":"Tram","difficulty":"easy","decoyDefinition":"Electric train that runs on tracks along city streets"},
+    {"word":"School Bus","hint":"Field Trip","decoy":"Minibus","difficulty":"easy"},
+    {"word":"Double Decker Bus","hint":"Sightseeing","decoy":"Tram","difficulty":"easy","definition":"Tall bus with two floors, famous in London","decoyDefinition":"Electric train that runs on tracks along city streets"},
+    {"word":"Minibus","hint":"Hotel Shuttle","decoy":"Van","difficulty":"medium"},
+    {"word":"Tour Bus","hint":"Rock Band","decoy":"Motorhome","difficulty":"medium","decoyDefinition":"Large vehicle with a kitchen and beds for living on the road"},
+    {"word":"Motorhome","hint":"Campsite","decoy":"Camper Van","difficulty":"medium","definition":"Large vehicle with a kitchen and beds for living on the road","decoyDefinition":"Van with a bed and small kitchen for road trips"},
+    {"word":"Camper Van","hint":"Road Trip","decoy":"Motorhome","difficulty":"medium","definition":"Van with a bed and small kitchen for road trips","decoyDefinition":"Large vehicle with a kitchen and beds for living on the road"},
+    {"word":"Ice Cream Van","hint":"Jingle","decoy":"Food Truck","difficulty":"easy"},
+    {"word":"Food Truck","hint":"Street Festival","decoy":"Ice Cream Van","difficulty":"medium"},
+    {"word":"Fire Truck","hint":"Dalmatian","decoy":"Ambulance","difficulty":"easy"},
+    {"word":"Ambulance","hint":"Emergency","decoy":"Fire Truck","difficulty":"easy"},
+    {"word":"Police Car","hint":"Speeding Ticket","decoy":"Ambulance","difficulty":"easy"},
+    {"word":"Tow Truck","hint":"Breakdown","decoy":"Police Car","difficulty":"medium","definition":"Truck that pulls away broken-down or badly parked cars"},
+    {"word":"Garbage Truck","hint":"Recycling","decoy":"Street Sweeper","difficulty":"easy","decoyDefinition":"Vehicle with spinning brushes that cleans streets"},
+    {"word":"Street Sweeper","hint":"Brushes","decoy":"Garbage Truck","difficulty":"hard","definition":"Vehicle with spinning brushes that cleans streets"},
+    {"word":"Cement Mixer","hint":"Foundation","decoy":"Dump Truck","difficulty":"easy","definition":"Truck with a turning drum that mixes wet cement","decoyDefinition":"Truck whose back tips up to dump sand or rocks"},
+    {"word":"Dump Truck","hint":"Gravel","decoy":"Cement Mixer","difficulty":"easy","definition":"Truck whose back tips up to dump sand or rocks","decoyDefinition":"Vehicle with a turning drum that mixes wet cement"},
+    {"word":"Bulldozer","hint":"Demolition","decoy":"Excavator","difficulty":"easy","definition":"Heavy tracked machine with a wide front blade to push earth","decoyDefinition":"Digging machine with a long arm and bucket on a turning cab"},
+    {"word":"Excavator","hint":"Trench","decoy":"Bulldozer","difficulty":"easy","definition":"Digging machine with a long arm and bucket on a turning cab","decoyDefinition":"Heavy tracked machine with a wide front blade to push earth"},
+    {"word":"Backhoe","hint":"Ditch","decoy":"Excavator","difficulty":"hard","definition":"Digger with a front loader and a rear digging bucket","decoyDefinition":"Digging machine with a long arm and bucket on a turning cab"},
+    {"word":"Steamroller","hint":"Asphalt","decoy":"Bulldozer","difficulty":"medium","definition":"Heavy machine with a big roller that flattens new roads","decoyDefinition":"Heavy tracked machine with a wide front blade to push earth"},
+    {"word":"Forklift","hint":"Warehouse","decoy":"Bulldozer","difficulty":"easy","definition":"Small machine with prongs that lifts heavy pallets","decoyDefinition":"Heavy tracked machine with a wide front blade to push earth"},
+    {"word":"Cherry Picker","hint":"Power Lines","decoy":"Forklift","difficulty":"hard","definition":"Crane with a basket that raises workers up high","decoyDefinition":"Small machine with prongs that lifts heavy pallets"},
+    {"word":"Tractor","hint":"Farmer","decoy":"Combine Harvester","difficulty":"easy","decoyDefinition":"Big farm machine that cuts grain and separates the seeds"},
+    {"word":"Combine Harvester","hint":"Wheat","decoy":"Tractor","difficulty":"medium","definition":"Big farm machine that cuts grain and separates the seeds"},
+    {"word":"Golf Cart","hint":"Country Club","decoy":"Go Kart","difficulty":"easy","decoyDefinition":"Small low open vehicle driven on tracks for fun"},
+    {"word":"Zamboni","hint":"Ice Rink","decoy":"Snowplow","difficulty":"hard","definition":"Machine that smooths the ice surface at a skating rink","decoyDefinition":"Truck with a big front blade that pushes snow off roads"},
+    {"word":"Monster Truck","hint":"Stunt Show","decoy":"Dune Buggy","difficulty":"easy","definition":"Truck with giant wheels that crushes cars in shows","decoyDefinition":"Light open car with big tires for driving on sand"},
+    {"word":"Tank","hint":"Camouflage","decoy":"Armored Truck","difficulty":"easy","definition":"Armored military vehicle on tracks with a big gun","decoyDefinition":"Strong, secure truck that carries cash for banks"},
+    {"word":"Armored Truck","hint":"Bank Heist","decoy":"Police Car","difficulty":"hard","definition":"Strong, secure truck that carries cash for banks"},
+    {"word":"Delivery Van","hint":"Online Shopping","decoy":"Mail Truck","difficulty":"medium"},
+    {"word":"Mail Truck","hint":"Stamps","decoy":"Delivery Van","difficulty":"medium"},
+    {"word":"Van","hint":"Moving Day","decoy":"Pickup Truck","difficulty":"easy","decoyDefinition":"Truck with an open cargo bed at the back"},
+    {"word":"Moving Truck","hint":"New Apartment","decoy":"Van","difficulty":"medium","definition":"Big rental vehicle for taking furniture to a new home"},
+    {"word":"Truck","hint":"Diesel","decoy":"Van","difficulty":"easy"},
+    {"word":"Rickshaw","hint":"Tourist Ride","decoy":"Tuk Tuk","difficulty":"medium","definition":"Small cart pulled by a person or bike to carry passengers","decoyDefinition":"Three-wheeled motorized taxi common in Asia"},
+    {"word":"Tuk Tuk","hint":"Thailand","decoy":"Rickshaw","difficulty":"medium","definition":"Three-wheeled motorized taxi common in Asia","decoyDefinition":"Small cart pulled by a person or bike to carry passengers"},
+    {"word":"Hearse","hint":"Mourning","decoy":"Limousine","difficulty":"medium","definition":"Long black car that carries a coffin to a funeral"},
+    {"word":"Popemobile","hint":"Bulletproof","decoy":"Limousine","difficulty":"hard","definition":"Glass-topped car the Pope rides in to greet crowds"},
+    {"word":"Batmobile","hint":"Superhero","decoy":"Sports Car","difficulty":"medium","definition":"Batman's famous armored car"},
+    {"word":"Ferrari","hint":"Red Paint","decoy":"Lamborghini","difficulty":"easy"},
+    {"word":"Lamborghini","hint":"Bedroom Poster","decoy":"Ferrari","difficulty":"medium"},
+    {"word":"Tesla","hint":"Charging Station","decoy":"Prius","difficulty":"medium","definition":"American electric car brand, linked with Elon Musk","decoyDefinition":"Toyota hybrid that runs on both gas and electricity"},
+    {"word":"Prius","hint":"Fuel Economy","decoy":"Tesla","difficulty":"hard","definition":"Toyota hybrid that runs on both gas and electricity","decoyDefinition":"American electric car brand, linked with Elon Musk"},
+    {"word":"Volkswagen Beetle","hint":"Hippie","decoy":"Mini Cooper","difficulty":"medium","definition":"Small round German classic car shaped like a bug","decoyDefinition":"Small classic British car, now built by BMW"},
+    {"word":"Mini Cooper","hint":"Union Jack","decoy":"Volkswagen Beetle","difficulty":"medium","definition":"Small classic British car, now built by BMW","decoyDefinition":"Small round German classic car shaped like a bug"},
+    {"word":"Smart Car","hint":"Parallel Parking","decoy":"Mini Cooper","difficulty":"medium","definition":"Tiny two-seat city car that is easy to park","decoyDefinition":"Small classic British model, now built by BMW"},
+    {"word":"Rolls Royce","hint":"Chauffeur","decoy":"Limousine","difficulty":"medium","definition":"Very expensive British luxury car brand"},
+    {"word":"Model T","hint":"Assembly Line","decoy":"Vintage Car","difficulty":"hard","definition":"Early Ford car from 1908 that made driving affordable","decoyDefinition":"Old car from decades ago, kept and shown by collectors"},
+    {"word":"Vintage Car","hint":"Collector","decoy":"Model T","difficulty":"medium","definition":"Old car from decades ago, kept and shown by collectors","decoyDefinition":"Early Ford from 1908 that made driving affordable"},
+    {"word":"Lowrider","hint":"Bouncing","decoy":"Convertible","difficulty":"hard","definition":"Custom car that sits very close to the ground","decoyDefinition":"Car whose roof folds down for open-air driving"},
+    {"word":"Hot Rod","hint":"Flame Decals","decoy":"Muscle Car","difficulty":"hard","definition":"Old car rebuilt with a bigger engine for speed","decoyDefinition":"Powerful American car with a big engine, 1960s style"},
+    {"word":"Muscle Car","hint":"V8 Engine","decoy":"Hot Rod","difficulty":"medium","definition":"Powerful American car with a big engine, 1960s style","decoyDefinition":"Classic vehicle rebuilt with a bigger engine for speed"},
+    {"word":"DeLorean","hint":"Time Travel","decoy":"Batmobile","difficulty":"hard","definition":"Stainless steel 1980s car with gull-wing doors","decoyDefinition":"Batman's famous armored car"},
+    {"word":"Self-Driving Car","hint":"Sensors","decoy":"Tesla","difficulty":"medium","decoyDefinition":"American electric vehicle brand, linked with Elon Musk"},
+    {"word":"Sidecar","hint":"Goggles","decoy":"Motorcycle","difficulty":"hard","definition":"Small one-wheeled passenger pod attached beside a motorcycle"},
+    {"word":"Penny Farthing","hint":"Victorian","decoy":"Unicycle","difficulty":"hard","definition":"Old bicycle with a huge front wheel and tiny back wheel","decoyDefinition":"One-wheeled pedal vehicle ridden by balancing"},
+    {"word":"E-Bike","hint":"Battery","decoy":"Moped","difficulty":"medium","definition":"Bike with an electric motor that helps you pedal","decoyDefinition":"Light low-powered motorbike for short city trips"},
+    {"word":"Party Bus","hint":"Night Out","decoy":"Limousine","difficulty":"medium"},
+    {"word":"Soapbox Car","hint":"Downhill Race","decoy":"Go Kart","difficulty":"hard","definition":"Homemade car with no engine, raced down hills by kids","decoyDefinition":"Small low open vehicle driven on tracks for fun"},
+    {"word":"Riding Mower","hint":"Big Lawn","decoy":"Golf Cart","difficulty":"hard","definition":"Small machine you sit on and drive to cut large lawns"},
+    {"word":"Ocean Liner","hint":"Transatlantic","decoy":"Cruise Ship","difficulty":"medium","definition":"Big passenger ship that crosses the ocean"},
+    {"word":"Dragon Boat","hint":"Drummer","decoy":"Canoe","difficulty":"hard","definition":"Long narrow canoe raced by a paddling team to a drumbeat","decoyDefinition":"Narrow open vessel moved with a single-bladed paddle"},
+    {"word":"Maglev","hint":"Floating","decoy":"Bullet Train","difficulty":"hard","definition":"Fast train that floats above the track using magnets","decoyDefinition":"Very fast passenger train, first built in Japan"},
+    {"word":"Mine Cart","hint":"Gold Rush","decoy":"Roller Coaster","difficulty":"hard","definition":"Small rail cart for carrying rock out of a mine"},
+    {"word":"Orient Express","hint":"Detective Novel","decoy":"Steam Engine","difficulty":"hard","definition":"Famous luxury train between Paris and Istanbul","decoyDefinition":"Old train engine powered by steam from burning coal"},
+    {"word":"Steering Wheel","hint":"Road Rage","decoy":"Handlebars","difficulty":"easy","definition":"Wheel a driver turns to steer the car","decoyDefinition":"Bar on a bike you hold to control direction"},
+    {"word":"Seat Belt","hint":"Turbulence","decoy":"Airbag","difficulty":"easy"},
+    {"word":"Airbag","hint":"Crash Test","decoy":"Seat Belt","difficulty":"easy"},
+    {"word":"Windshield","hint":"Bug Splat","decoy":"Sunroof","difficulty":"easy","definition":"Big front glass window of a car","decoyDefinition":"Window in a car roof that opens to let in light and air"},
+    {"word":"Windshield Wiper","hint":"Rainstorm","decoy":"Headlights","difficulty":"easy","definition":"Moving arm that clears rain from a car's front glass","decoyDefinition":"Bright front lights of a car for seeing at night"},
+    {"word":"Headlights","hint":"Night Drive","decoy":"Turn Signal","difficulty":"easy","definition":"Bright front lights of a car for seeing at night","decoyDefinition":"Blinking light showing which way a car will go"},
+    {"word":"Turn Signal","hint":"Lane Change","decoy":"Brake Lights","difficulty":"medium","definition":"Blinking light showing which way a car will go","decoyDefinition":"Red rear lamps that glow when a car slows down"},
+    {"word":"Car Horn","hint":"Traffic Jam","decoy":"Siren","difficulty":"easy"},
+    {"word":"Rearview Mirror","hint":"Fuzzy Dice","decoy":"Windshield","difficulty":"medium","definition":"Mirror inside a car for seeing the road behind you","decoyDefinition":"Big front glass window of a car"},
+    {"word":"Sunroof","hint":"Stargazing","decoy":"Convertible","difficulty":"medium","definition":"Window in a car roof that opens to let in light and air","decoyDefinition":"Car whose roof folds down for open-air driving"},
+    {"word":"Gear Shift","hint":"Manual","decoy":"Handbrake","difficulty":"medium","definition":"Stick a driver moves to change gears","decoyDefinition":"Lever that holds a parked car still"},
+    {"word":"Handbrake","hint":"Hill Start","decoy":"Gear Shift","difficulty":"medium","definition":"Lever that holds a parked car still","decoyDefinition":"Stick a driver moves to change gears"},
+    {"word":"Spare Tire","hint":"Puncture","decoy":"Hubcap","difficulty":"easy","definition":"Extra tire kept in the car in case of a flat","decoyDefinition":"Round metal cover on the center of a car wheel"},
+    {"word":"Hubcap","hint":"Pothole","decoy":"Spare Tire","difficulty":"hard","definition":"Round metal cover on the center of a car wheel","decoyDefinition":"Extra tire kept in the car in case of a flat"},
+    {"word":"Engine","hint":"Oil Change","decoy":"Car Battery","difficulty":"easy"},
+    {"word":"Exhaust Pipe","hint":"Pollution","decoy":"Muffler","difficulty":"medium","definition":"Pipe at the back of a car that lets out fumes","decoyDefinition":"Part under a car that makes the engine quieter"},
+    {"word":"Car Battery","hint":"Jump Start","decoy":"Spark Plug","difficulty":"medium","decoyDefinition":"Engine part that makes a spark to light the fuel"},
+    {"word":"Gas Pedal","hint":"Lead Foot","decoy":"Brakes","difficulty":"medium","definition":"Pedal you press with your foot to go faster"},
+    {"word":"Brakes","hint":"Screeching","decoy":"Gas Pedal","difficulty":"easy","decoyDefinition":"Pedal you press with your foot to go faster"},
+    {"word":"Speedometer","hint":"Dashboard","decoy":"Fuel Gauge","difficulty":"medium","definition":"Dial showing how fast a vehicle is going","decoyDefinition":"Dial showing how much gas is left in the tank"},
+    {"word":"Fuel Gauge","hint":"Running Low","decoy":"Speedometer","difficulty":"medium","definition":"Dial showing how much gas is left in the tank","decoyDefinition":"Dial showing how fast a vehicle is going"},
+    {"word":"Odometer","hint":"Used Car Sale","decoy":"Speedometer","difficulty":"hard","definition":"Counter showing total distance a vehicle has traveled","decoyDefinition":"Dial showing how fast a vehicle is going"},
+    {"word":"Glove Box","hint":"Insurance Papers","decoy":"Cup Holder","difficulty":"medium","definition":"Small storage compartment in front of the passenger seat"},
+    {"word":"Cup Holder","hint":"Drive Thru","decoy":"Glove Box","difficulty":"medium","decoyDefinition":"Small storage compartment in front of the passenger seat"},
+    {"word":"License Plate","hint":"Registration","decoy":"Bumper Sticker","difficulty":"easy","definition":"Metal plate on a car showing its official number","decoyDefinition":"Sticker with a message on the back bumper of a car"},
+    {"word":"Bumper Sticker","hint":"Slogan","decoy":"License Plate","difficulty":"medium","definition":"Sticker with a message on the back bumper of a car","decoyDefinition":"Metal plate on a car showing its official number"},
+    {"word":"Car Seat","hint":"Baby Shower","decoy":"Stroller","difficulty":"medium","definition":"Safety seat that holds a baby or child in a car","decoyDefinition":"Small wheeled chair for pushing a baby around"},
+    {"word":"Cruise Control","hint":"Long Highway","decoy":"Autopilot","difficulty":"hard","definition":"Setting that keeps a car at a steady speed automatically","decoyDefinition":"System that flies a plane automatically"},
+    {"word":"Autopilot","hint":"Long Flight","decoy":"Cruise Control","difficulty":"hard","definition":"System that flies a plane automatically","decoyDefinition":"Setting that keeps a car at a steady speed automatically"},
+    {"word":"Cockpit","hint":"Captain","decoy":"Dashboard","difficulty":"medium","definition":"Front area of a plane where the pilots sit","decoyDefinition":"Panel of dials and controls in front of a driver"},
+    {"word":"Propeller","hint":"Spin","decoy":"Jet Engine","difficulty":"easy","definition":"Spinning blades that push a plane or boat forward","decoyDefinition":"Engine that blasts hot gas backward to push a plane"},
+    {"word":"Jet Engine","hint":"Thrust","decoy":"Propeller","difficulty":"medium","definition":"Engine that blasts hot gas backward to push a plane","decoyDefinition":"Spinning blades that push a plane or boat forward"},
+    {"word":"Landing Gear","hint":"Touchdown","decoy":"Propeller","difficulty":"hard","definition":"Wheels under a plane for taking off and touching down","decoyDefinition":"Spinning blades that push a plane or boat forward"},
+    {"word":"Ejection Seat","hint":"Fighter Pilot","decoy":"Parachute","difficulty":"hard","definition":"Pilot's seat that shoots out of a jet in an emergency"},
+    {"word":"Sail","hint":"Canvas","decoy":"Mast","difficulty":"easy","decoyDefinition":"Tall upright pole in the middle of a ship"},
+    {"word":"Anchor","hint":"Tattoo","decoy":"Rudder","difficulty":"easy","decoyDefinition":"Flat blade at the back of a boat, used for steering"},
+    {"word":"Rudder","hint":"Steering","decoy":"Propeller","difficulty":"hard","definition":"Flat blade at the back of a boat, used for steering","decoyDefinition":"Spinning blades that push a plane or boat forward"},
+    {"word":"Mast","hint":"Lookout","decoy":"Sail","difficulty":"hard","definition":"Tall pole on a boat that holds up the sails"},
+    {"word":"Life Jacket","hint":"Safety Demo","decoy":"Lifeboat","difficulty":"easy","decoyDefinition":"Small emergency boat for escaping a sinking ship"},
+    {"word":"Oar","hint":"Blisters","decoy":"Paddle","difficulty":"medium","definition":"Long pole with a flat blade for rowing a boat","decoyDefinition":"Short pole with a flat blade for moving a canoe"},
+    {"word":"Periscope","hint":"Spying","decoy":"Sonar","difficulty":"hard","definition":"Tube with mirrors to see above water from a submarine","decoyDefinition":"System using sound echoes to find things underwater"},
+    {"word":"Handlebars","hint":"Mustache","decoy":"Steering Wheel","difficulty":"medium","definition":"Bar on a bike you hold to steer","decoyDefinition":"Wheel a driver turns to steer the car"},
+    {"word":"Kickstand","hint":"Lean","decoy":"Training Wheels","difficulty":"hard","definition":"Metal leg that holds a parked bike upright","decoyDefinition":"Small side wheels that stop a child's bike falling over"},
+    {"word":"Training Wheels","hint":"Wobbly","decoy":"Tricycle","difficulty":"easy","definition":"Small side wheels that stop a child's bike falling over","decoyDefinition":"Three-wheeled pedal vehicle, often for small children"},
+    {"word":"Bike Lock","hint":"Lamp Post","decoy":"Kickstand","difficulty":"medium","decoyDefinition":"Metal leg that holds a parked bicycle upright"},
+    {"word":"Traffic Light","hint":"Intersection","decoy":"Stop Sign","difficulty":"easy"},
+    {"word":"Stop Sign","hint":"Crossroads","decoy":"Traffic Light","difficulty":"easy"},
+    {"word":"Speed Bump","hint":"School Zone","decoy":"Pothole","difficulty":"easy","definition":"Raised strip across a road that makes cars slow down","decoyDefinition":"Hole in the road surface that jolts cars"},
+    {"word":"Pothole","hint":"Road Repair","decoy":"Speed Bump","difficulty":"medium","definition":"Hole in the road surface that jolts cars","decoyDefinition":"Raised strip across a road that makes cars slow down"},
+    {"word":"Roundabout","hint":"Missed Exit","decoy":"Traffic Light","difficulty":"medium","definition":"Circular junction where traffic goes around a center"},
+    {"word":"Crosswalk","hint":"Pedestrians","decoy":"Traffic Light","difficulty":"easy","definition":"Striped area on a road where people walk across"},
+    {"word":"Traffic Cone","hint":"Detour","decoy":"Speed Bump","difficulty":"easy","decoyDefinition":"Raised strip across a road that makes cars slow down"},
+    {"word":"Parking Meter","hint":"Loose Change","decoy":"Speed Camera","difficulty":"medium","definition":"Roadside machine you pay to leave your car in a spot"},
+    {"word":"Speed Camera","hint":"Flash","decoy":"Traffic Light","difficulty":"medium"},
+    {"word":"Toll Booth","hint":"Exact Change","decoy":"Parking Meter","difficulty":"hard","definition":"Roadside stop where drivers pay to use a road or bridge","decoyDefinition":"Roadside machine you pay to leave your car in a spot"},
+    {"word":"Railroad Crossing","hint":"Flashing Lights","decoy":"Traffic Light","difficulty":"medium","definition":"Place where a road meets train tracks, with barriers"}
   ]
 }
